@@ -1,0 +1,64 @@
+# Queues and Deques
+
+A queue is first-in, first-out (FIFO). A deque supports adding and removing
+items at both ends. In Python, `collections.deque` provides O(1) end operations.
+Time bounds include work to produce results; extra-space bounds exclude
+returned output.
+
+## 1. FIFO queues for streams and level-order traversal
+
+Process items in the order they arrive. Queues are also the standard structure
+for breadth-first search (BFS), which explores one level at a time.
+
+- Video: [Breadth First Search](https://www.youtube.com/watch?v=PV_1eeXr9Bw) — Aditya Verma
+
+```python
+from collections import deque
+
+queue = deque([start])
+visited = {start}
+while queue:
+    current = queue.popleft()
+    for neighbor in neighbors(current):
+        if neighbor not in visited:
+            visited.add(neighbor)
+            queue.append(neighbor)
+```
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space |
+|---|---|---:|---:|
+| [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | O(1) amortized per call | O(window size) |
+| [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | O(1) per operation | O(k) |
+
+## 2. Monotonic deque
+
+Keep candidate indices in increasing or decreasing value order. Remove expired
+indices from the front and dominated candidates from the back.
+
+- Video: [Maximum of All Subarrays of Size K](https://www.youtube.com/watch?v=xFJXtB5vSmM) — Aditya Verma
+
+```python
+from collections import deque
+
+candidates = deque()
+for right, value in enumerate(nums):
+    while candidates and nums[candidates[-1]] <= value:
+        candidates.pop()
+    candidates.append(right)
+    if candidates[0] <= right - window_size:
+        candidates.popleft()
+    if right >= window_size - 1:
+        record(nums[candidates[0]])
+```
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space |
+|---|---|---:|---:|
+| [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) (NC150) | Hard | O(n) | O(k), excluding output |
+| [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium | O(n) | O(n) |
+| [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard | O(n) | O(n) |
+
+- Local queue/deque examples: [Hit Counter](../solved/hit_counter.py) and
+  [Topological Sort](../solved/topological_sort.py).
+
+For level-order traversal, see [Trees and BSTs](trees_and_bsts.md); for grid
+BFS, see [Graphs](graphs.md).

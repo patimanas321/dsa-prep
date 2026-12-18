@@ -1,0 +1,294 @@
+# Arrays
+
+These are core interview patterns, ordered from fundamentals to more specialized
+problems. The practice lists are suggestions, not a requirement to solve them
+all at once.
+
+Each pattern has a base template; adapt its conditions and updates to the
+specific problem.
+
+Time bounds below are standard optimal targets; extra-space bounds exclude
+returned output. Hash-map operations are expected O(1). For sort-based
+problems, Python's sorting implementation may use O(n) temporary space.
+
+## 1. Hashing and frequency maps
+
+Use a set or dictionary to remember values or counts, often reducing repeated
+searches to one pass.
+
+- Video: [Two Sum](https://www.youtube.com/watch?v=KLlXCFG5TnA) — NeetCode
+
+Frequency-map template:
+
+```python
+counts = {}
+for value in nums:
+    counts[value] = counts.get(value, 0) + 1
+```
+
+For focused practice on hash-map and set patterns, see
+[Hash Maps and Sets](hash_maps_and_sets.md).
+
+## 2. Two pointers
+
+Move two indices through the array to find pairs or maintain a range. This is
+especially useful with sorted input.
+
+- Video: [3Sum](https://www.youtube.com/watch?v=jzZsG8n2R9A) — NeetCode
+
+Base algorithm for a sorted two-sum search:
+
+```python
+left, right = 0, len(nums) - 1
+while left < right:
+    current_sum = nums[left] + nums[right]
+    if current_sum == target:
+        return [left, right]
+    if current_sum < target:
+        left += 1
+    else:
+        right -= 1
+```
+
+For other problems, change the condition that decides which pointer moves.
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space |
+|---|---|---:|---:|
+| [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) (NC150) | Medium | O(n) | O(1) |
+| [3Sum](https://leetcode.com/problems/3sum/) (NC150) | Medium | O(n^2) | O(1), excluding sort workspace |
+| [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) (NC150) | Medium | O(n) | O(1) |
+
+## 3. Sliding window
+
+Maintain a contiguous range. Use a fixed window for an exact size; use a
+variable window when the problem's conditions let you expand or shrink it
+safely.
+
+- Videos: [Fixed-size window](https://www.youtube.com/watch?v=KtpqeN0Goro) and
+  [variable-size window](https://www.youtube.com/watch?v=cyu_nuW5utA) — Aditya Verma
+
+Fixed-size window:
+
+```python
+window_sum = sum(nums[i] for i in range(k))
+best = window_sum
+for right in range(k, len(nums)):
+    window_sum += nums[right] - nums[right - k]
+    best = max(best, window_sum)
+```
+
+Variable-size window:
+
+```python
+left = 0
+for right, value in enumerate(nums):
+    add_to_window(value)
+    while window_is_invalid():
+        remove_from_window(nums[left])
+        left += 1
+    update_answer(left, right)
+```
+
+The validity condition and window updates depend on the problem. The variable
+template needs a condition that makes expanding and shrinking safe.
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space |
+|---|---|---:|---:|
+| [Max Sum Subarray of Size K (GFG)](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Easy | O(n) | O(1) |
+| [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | O(n) | O(1) |
+| [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | O(n) | O(1) |
+
+## 4. Prefix and suffix accumulations
+
+Precompute or maintain cumulative values to answer range questions or combine
+the contribution from each side of an index.
+
+- Video: [Subarray Sum Equals K](https://www.youtube.com/watch?v=fFVZt-6sgyo) — NeetCode
+
+Prefix array for range sums:
+
+```python
+prefix = [0] * (len(nums) + 1)
+for i, value in enumerate(nums):
+    prefix[i + 1] = prefix[i] + value
+
+range_sum = prefix[right + 1] - prefix[left]
+```
+
+For counting subarrays with sum `k`, keep frequencies of earlier prefix sums:
+
+```python
+counts = {0: 1}
+prefix_sum = answer = 0
+for value in nums:
+    prefix_sum += value
+    answer += counts.get(prefix_sum - k, 0)
+    counts[prefix_sum] = counts.get(prefix_sum, 0) + 1
+```
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space |
+|---|---|---:|---:|
+| [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) (NC150) | Medium | O(n) | O(1), excluding output |
+| [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | O(n) expected | O(min(n, k)) |
+| [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) (NC150) | Hard | O(n) | O(1) |
+
+For the prefix-frequency solution to target-sum subarrays, see
+[Hash Maps and Sets](hash_maps_and_sets.md).
+
+- Local solutions: [Product of Array Except Self](../solved/product_of_array_except_self.py),
+  [Trapping Rain Water](../solved/trapping_rain_water.py). The local Trapping
+  Rain Water solution uses O(n) extra space; the O(1) target uses two pointers.
+
+## 5. Kadane's algorithm
+
+Track the best-sum subarray ending at the current position; discard a negative
+running prefix when it cannot help a future subarray.
+
+- Video: [Maximum Subarray](https://www.youtube.com/watch?v=5WZl3MMT0Eg) — NeetCode
+
+Base algorithm:
+
+```python
+current = best = nums[0]
+for value in nums[1:]:
+    current = max(value, current + value)
+    best = max(best, current)
+```
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space |
+|---|---|---:|---:|
+| [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) (NC150) | Medium | O(n) | O(1) |
+| [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | O(n) | O(1) |
+| [Maximum Subarray Sum with One Deletion](https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/) | Medium | O(n) | O(1) |
+
+## 6. Binary search
+
+Use the sorted order, or a monotonic yes/no condition, to discard half of the
+remaining search space at each step.
+
+- Video: [Binary Search](https://www.youtube.com/watch?v=s4DPM8ct1pI) — NeetCode
+- Video: [Binary Search on Answer](https://www.youtube.com/watch?v=IZP_8-JZqhM) — Aditya Verma
+
+Base algorithm for an exact match in a sorted array:
+
+```python
+left, right = 0, len(nums) - 1
+while left <= right:
+    mid = left + (right - left) // 2
+    if nums[mid] == target:
+        return mid
+    if nums[mid] < target:
+        left = mid + 1
+    else:
+        right = mid - 1
+return -1
+```
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space |
+|---|---|---:|---:|
+| [Binary Search](https://leetcode.com/problems/binary-search/) (NC150) | Easy | O(log n) | O(1) |
+| [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) (NC150) | Medium | O(log(rows * cols)) | O(1) |
+| [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) |
+| [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) |
+| [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) (NC150) | Medium | O(n log M) | O(1) |
+| [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) (NC150) | Medium | O(log n) per get | O(n) stored values |
+
+- Local solution: [Search in Rotated Sorted Array](../solved/search_in_rotated_sorted_array.py)
+
+For Time Based Key-Value Store, each `set` is O(1) amortized; the stated O(log n)
+is for `get`, which binary-searches that key's sorted timestamps.
+
+## 7. Sorting and intervals
+
+Sort intervals by their start or end, then scan once to merge overlaps or
+select non-overlapping ranges.
+
+- Video: [Merge Intervals](https://www.youtube.com/watch?v=44H3cEC2fFM) — NeetCode
+
+Base algorithm:
+
+```python
+merged = []
+for start, end in sorted(intervals):
+    if not merged or start > merged[-1][1]:
+        merged.append([start, end])
+    else:
+        merged[-1][1] = max(merged[-1][1], end)
+```
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space |
+|---|---|---:|---:|
+| [Merge Intervals](https://leetcode.com/problems/merge-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace |
+| [Insert Interval](https://leetcode.com/problems/insert-interval/) (NC150) | Medium | O(n) | O(1), excluding output |
+| [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace |
+| [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) (NC150) | Easy | O(n log n) | O(n) for Python sort workspace |
+| [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) (NC150) | Medium | O(n log n) | O(n) |
+
+## 8. Matrix traversal
+
+Treat rows and columns as boundaries. Update those boundaries as you traverse
+or transform the matrix.
+
+- Video: [Spiral Matrix](https://www.youtube.com/watch?v=BJnMZNwUk1M) — NeetCode
+
+For spiral traversal, keep four boundaries and shrink each after visiting it:
+
+```python
+def spiral_order(matrix):
+    rows, cols = len(matrix), len(matrix[0])
+    result = []
+    top, bottom = 0, rows - 1
+    left, right = 0, cols - 1
+
+    while top <= bottom and left <= right:
+        for col in range(left, right + 1):
+            result.append(matrix[top][col])
+        top += 1
+
+        for row in range(top, bottom + 1):
+            result.append(matrix[row][right])
+        right -= 1
+
+        if top <= bottom:
+            for col in range(right, left - 1, -1):
+                result.append(matrix[bottom][col])
+            bottom -= 1
+
+        if left <= right:
+            for row in range(bottom, top - 1, -1):
+                result.append(matrix[row][left])
+            left += 1
+
+    return result
+```
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space |
+|---|---|---:|---:|
+| [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) (NC150) | Medium | O(rows * cols) | O(1), excluding output |
+| [Rotate Image](https://leetcode.com/problems/rotate-image/) (NC150) | Medium | O(n^2) | O(1) |
+| [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) (NC150) | Medium | O(rows * cols) | O(1) |
+
+## 9. Cyclic sort and index placement
+
+When values are constrained to a range related to the array length, place each
+value at its matching index to find missing or duplicate values.
+
+- Video: [Missing Number](https://www.youtube.com/watch?v=WnPLSRLSANE) — NeetCode
+
+For values in `1..n`, place each value at index `value - 1`:
+
+```python
+i = 0
+while i < len(nums):
+    correct = nums[i] - 1
+    if 1 <= nums[i] <= len(nums) and nums[i] != nums[correct]:
+        nums[i], nums[correct] = nums[correct], nums[i]
+    else:
+        i += 1
+```
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space |
+|---|---|---:|---:|
+| [Missing Number](https://leetcode.com/problems/missing-number/) (NC150) | Easy | O(n) | O(1) |
+| [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | O(n) | O(1), modifying input |
+| [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | O(n) | O(1), modifying input |
