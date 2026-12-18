@@ -29,13 +29,14 @@ def dfs(node):
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) (NC150) | Easy | O(n) | O(h) |
 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) (NC150) | Easy | O(n) | O(h) |
 | [Same Tree](https://leetcode.com/problems/same-tree/) (NC150) | Easy | O(min(n, m)) | O(h) |
-| [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) (NC150) | Easy | O(n * m) worst case | O(h) |
+| [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) (NC150) | Easy | O(n * m) worst case | O(h_root + h_subRoot) |
 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | O(n) | O(h) |
 | [Count Good Nodes in Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/) (NC150) | Medium | O(n) | O(h) |
 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) (NC150) | Medium | O(n) | O(n) |
 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) (NC150) | Hard | O(n) | O(h) |
 
 - Local solution: [Lowest Common Ancestor of a Binary Tree](../solved/lowest_common_ancestor_of_a_binary_tree.py)
+- Local solution: [Subtree of Another Tree](../solved/subtree_of_another_tree.py).
 
 ## 2. Level-order BFS
 
