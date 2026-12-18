@@ -30,11 +30,13 @@ for value in values:
 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) (NC150) | Easy | O(log k) per add | O(k) |
 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) (NC150) | Easy | O(n log n) | O(n) |
 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) (NC150) | Medium | O(n log c) with a heap | O(c) |
+| [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | O(n + u + k log u) | O(u) |
 
-Here, `u` is the number of distinct values. Some problems have other
-approaches with different time/space tradeoffs; for example, bucket selection
-can solve Top K Frequent Elements in O(n) time and O(n) space.
-For Task Scheduler, `c` is the number of distinct task types.
+Here, `u` is the number of distinct values or words and `k` is the requested
+result count. Top K Frequent Words must order ties lexicographically. Some
+problems have other approaches with different time/space tradeoffs; for
+example, bucket selection can solve Top K Frequent Elements in O(n) time and
+O(n) space. For Task Scheduler, `c` is the number of distinct task types.
 
 ## 2. Two heaps for a changing median
 

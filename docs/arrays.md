@@ -292,3 +292,33 @@ while i < len(nums):
 | [Missing Number](https://leetcode.com/problems/missing-number/) (NC150) | Easy | O(n) | O(1) |
 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | O(n) | O(1), modifying input |
 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | O(n) | O(1), modifying input |
+
+## 10. In-place permutation
+
+Find the rightmost position that can be increased, swap it with the next
+larger suffix value, then reverse the suffix into ascending order.
+
+```python
+pivot = len(nums) - 2
+while pivot >= 0 and nums[pivot] >= nums[pivot + 1]:
+    pivot -= 1
+
+if pivot >= 0:
+    successor = len(nums) - 1
+    while nums[successor] <= nums[pivot]:
+        successor -= 1
+    nums[pivot], nums[successor] = nums[successor], nums[pivot]
+
+left, right = pivot + 1, len(nums) - 1
+while left < right:
+    nums[left], nums[right] = nums[right], nums[left]
+    left += 1
+    right -= 1
+```
+
+If the input is already the greatest permutation, the entire array is reversed
+to its smallest permutation.
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space |
+|---|---|---:|---:|
+| [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | O(n) | O(1), modifying input |

@@ -37,8 +37,12 @@ return not stack
 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) (NC150) | Easy | O(n) | O(n) |
 | [Minimum Remove to Make Valid Parentheses](https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/) | Medium | O(n) | O(n) |
 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | O(n) | O(n) |
+| [Decode String](https://leetcode.com/problems/decode-string/) | Medium | O(n + L) | O(n + L) |
 
 - Local solution: [Valid Parentheses](../solved/valid_parentheses.py)
+
+For Decode String, `n` is the encoded length and `L` is the decoded output
+length.
 
 ## 2. Monotonic stack
 

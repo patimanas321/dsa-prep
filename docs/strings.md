@@ -180,8 +180,9 @@ node.is_word = True
 Start with `root = TrieNode()`. Search follows the same child links; exact-word
 search also checks `is_word`.
 
-For trie operations and wildcard search, see [Tries](tries.md). Grid
-backtracking practice is in [Backtracking](backtracking.md).
+For trie operations and wildcard search, see
+[Miscellaneous: Tries](miscellaneous.md#5-insert-exact-search-and-prefix-search).
+Grid backtracking practice is in [Backtracking](backtracking.md).
 
 ## 7. Dynamic programming on strings
 

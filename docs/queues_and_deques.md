@@ -29,6 +29,9 @@ while queue:
 |---|---|---:|---:|
 | [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | O(1) amortized per call | O(window size) |
 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | O(1) per operation | O(k) |
+| [Design Hit Counter](https://leetcode.com/problems/design-hit-counter/) | Medium | O(1) amortized per call | O(300) for the fixed window |
+
+- Local solution: [Hit Counter](../solved/hit_counter.py)
 
 ## 2. Monotonic deque
 
