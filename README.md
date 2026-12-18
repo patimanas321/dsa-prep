@@ -234,11 +234,11 @@ python3 main.py
 python3 -m unittest discover -s tests -v
 ```
 
-The Kth Largest practice scaffold is intentionally incomplete. Run its focused
-test bed with:
+Run the Kth Largest examples and focused tests with:
 
 ```bash
-python3 -m unittest discover -s practice/tests -t . -v
+python3 -m solved.kth_largest_element
+python3 -m unittest discover -s tests -p 'test_kth_largest_element.py' -v
 ```
 
 Solved examples are in `solved/`; their tests are in `tests/`.

@@ -32,8 +32,7 @@ for value in values:
 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) (NC150) | Medium | O(n log c) with a heap | O(c) |
 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | O(n + u + k log u) | O(u) |
 
-- Practice scaffold: [Kth Largest Element in an Array](../practice/kth_largest_element.py).
-  Its focused tests are separate from the main suite; see the command in the README.
+- Local solution: [Kth Largest Element in an Array](../solved/kth_largest_element.py).
 
 Here, `u` is the number of distinct values or words and `k` is the requested
 result count. Top K Frequent Words must order ties lexicographically. Some

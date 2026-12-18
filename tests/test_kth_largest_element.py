@@ -1,6 +1,6 @@
 import unittest
 
-from practice.kth_largest_element import find_kth_largest
+from solved.kth_largest_element import find_kth_largest
 
 
 class KthLargestElementTests(unittest.TestCase):
