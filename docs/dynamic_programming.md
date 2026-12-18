@@ -51,6 +51,9 @@ for value in values:
 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) (NC150) | Medium | O(n) | O(1) |
 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) (NC150) | Medium | O(n log n) | O(n) |
 
+- Local solution: [Climbing Stairs](../solved/climbing_stairs.py).
+- Local solution: [Coin Change](../solved/coin_change.py).
+
 ## 3. Grid DP
 
 Use one state per cell. Each cell's value is combined from its allowed

@@ -241,4 +241,11 @@ python3 -m solved.kth_largest_element
 python3 -m unittest discover -s tests -p 'test_kth_largest_element.py' -v
 ```
 
+The Meeting Rooms II template is intentionally incomplete. Run its isolated
+tests with:
+
+```bash
+python3 -m unittest discover -s practice/tests -t . -p 'test_meeting_rooms_ii.py' -v
+```
+
 Solved examples are in `solved/`; their tests are in `tests/`.

@@ -224,6 +224,8 @@ for start, end in sorted(intervals):
 | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) (NC150) | Easy | O(n log n) | O(n) for Python sort workspace |
 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) (NC150) | Medium | O(n log n) | O(n) |
 
+- Local template: [Meeting Rooms II](../solved/meeting_rooms_ii.py).
+
 ## 8. Matrix traversal
 
 Treat rows and columns as boundaries. Update those boundaries as you traverse
