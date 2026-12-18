@@ -85,3 +85,5 @@ while node:
 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) (NC150) | Medium | O(n) | O(h) |
 | [Lowest Common Ancestor of a BST](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) (NC150) | Medium | O(h) | O(1) |
 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) (NC150) | Medium | O(h + k) | O(h) |
+
+- Local template: [Validate Binary Search Tree](../solved/validate_binary_search_tree.py).
