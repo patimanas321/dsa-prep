@@ -22,15 +22,15 @@ for value in values:
         heapq.heappop(heap)
 ```
 
-| Practice problem | Difficulty | Heap-approach time | Heap extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) (NC150) | Medium | O(n log k) | O(k) | [Code](../practice/kth_largest_element.py) |
-| [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) (NC150) | Medium | O(n + u log k) with a heap | O(u) |  |
-| [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) (NC150) | Medium | O(n log k) | O(k) |  |
-| [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) (NC150) | Easy | O(log k) per add | O(k) |  |
-| [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) (NC150) | Easy | O(n log n) | O(n) |  |
-| [Task Scheduler](https://leetcode.com/problems/task-scheduler/) (NC150) | Medium | O(n log c) with a heap | O(c) |  |
-| [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | O(n + u + k log u) | O(u) |  |
+| Practice problem | Difficulty | Heap-approach time | Heap extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) (NC150) | Medium | O(n log k) | O(k) |  | [Code](../practice/kth_largest_element.py) |
+| [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) (NC150) | Medium | O(n + u log k) with a heap | O(u) | [Top K Frequent Elements](https://www.youtube.com/watch?v=YPTqKIgVk-k) |  |
+| [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) (NC150) | Medium | O(n log k) | O(k) |  |  |
+| [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) (NC150) | Easy | O(log k) per add | O(k) |  |  |
+| [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) (NC150) | Easy | O(n log n) | O(n) |  |  |
+| [Task Scheduler](https://leetcode.com/problems/task-scheduler/) (NC150) | Medium | O(n log c) with a heap | O(c) |  |  |
+| [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | O(n + u + k log u) | O(u) |  |  |
 
 Here, `u` is the number of distinct values or words and `k` is the requested
 result count. Top K Frequent Words must order ties lexicographically. Some
@@ -57,9 +57,9 @@ if len(upper) > len(lower):
     heapq.heappush(lower, -heapq.heappop(upper))
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) (NC150) | Hard | O(log n) per add; O(1) per median | O(n) | [Code](../practice/median_finder.py) |
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) (NC150) | Hard | O(log n) per add; O(1) per median | O(n) | [Find Median from Data Stream](https://www.youtube.com/watch?v=itmhHWaHupI) | [Code](../practice/median_finder.py) |
 
 ## 3. K-way merge
 
@@ -86,8 +86,8 @@ while heap:
         heapq.heappush(heap, (next_value, source_index, next_index))
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) (NC150) | Hard | O(N log k) | O(k) |  |
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) (NC150) | Hard | O(N log k) | O(k) | [Merge K Sorted Lists](https://www.youtube.com/watch?v=q5a5OiGbT6Q) |  |
 
 Here, `N` is the total number of nodes and `k` is the number of lists.

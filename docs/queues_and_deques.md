@@ -25,11 +25,11 @@ while queue:
             queue.append(neighbor)
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | O(1) amortized per call | O(window size) |  |
-| [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | O(1) per operation | O(k) |  |
-| [Design Hit Counter](https://leetcode.com/problems/design-hit-counter/) | Medium | O(1) amortized per call | O(300) for the fixed window | [Code](../practice/hit_counter.py) |
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | O(1) amortized per call | O(window size) |  |  |
+| [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | O(1) per operation | O(k) |  |  |
+| [Design Hit Counter](https://leetcode.com/problems/design-hit-counter/) | Medium | O(1) amortized per call | O(300) for the fixed window |  | [Code](../practice/hit_counter.py) |
 
 ## 2. Monotonic deque
 
@@ -52,11 +52,11 @@ for right, value in enumerate(nums):
         record(nums[candidates[0]])
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) (NC150) | Hard | O(n) | O(k), excluding output |  |
-| [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium | O(n) | O(n) |  |
-| [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard | O(n) | O(n) |  |
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) (NC150) | Hard | O(n) | O(k), excluding output | [Maximum of All Subarrays of Size K](https://www.youtube.com/watch?v=xFJXtB5vSmM) |  |
+| [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium | O(n) | O(n) |  |  |
+| [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard | O(n) | O(n) |  |  |
 
 For level-order traversal, see [Trees and BSTs](trees_and_bsts.md); for grid
 BFS, see [Graphs](graphs.md).

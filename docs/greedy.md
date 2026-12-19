@@ -33,10 +33,10 @@ for index in range(len(nums) - 1):
 return jumps
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [Jump Game](https://leetcode.com/problems/jump-game/) (NC150) | Medium | O(n) | O(1) |  |
-| [Jump Game II](https://leetcode.com/problems/jump-game-ii/) (NC150) | Medium | O(n) | O(1) |  |
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Jump Game](https://leetcode.com/problems/jump-game/) (NC150) | Medium | O(n) | O(1) | [Jump Game](https://www.youtube.com/watch?v=Yan0cv2cLy8) |  |
+| [Jump Game II](https://leetcode.com/problems/jump-game-ii/) (NC150) | Medium | O(n) | O(1) |  |  |
 
 ## 2. Greedy choices with a scan
 
@@ -72,13 +72,13 @@ for index, (fuel, expense) in enumerate(zip(gas, costs)):
 return start if total >= 0 else -1
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) (NC150) | Easy | O(n) | O(1) |  |
-| [Gas Station](https://leetcode.com/problems/gas-station/) (NC150) | Medium | O(n) | O(1) |  |
-| [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) (NC150) | Medium | O(n) | O(1) |  |
-| [Partition Labels](https://leetcode.com/problems/partition-labels/) (NC150) | Medium | O(n) | O(min(n, Sigma)) |  |
-| [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) (NC150) | Medium | O(n) | O(1) |  |
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) (NC150) | Easy | O(n) | O(1) |  |  |
+| [Gas Station](https://leetcode.com/problems/gas-station/) (NC150) | Medium | O(n) | O(1) | [Gas Station](https://www.youtube.com/watch?v=lJwbPZGo05A) |  |
+| [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) (NC150) | Medium | O(n) | O(1) |  |  |
+| [Partition Labels](https://leetcode.com/problems/partition-labels/) (NC150) | Medium | O(n) | O(min(n, Sigma)) |  |  |
+| [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) (NC150) | Medium | O(n) | O(1) |  |  |
 
 The [Maximum Subarray](arrays.md) problem is also part of the selected
 NeetCode list and is practiced with Kadane's algorithm in the Arrays guide.

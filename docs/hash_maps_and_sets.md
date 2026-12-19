@@ -20,12 +20,12 @@ for value in values:
 
 For pair-sum problems, look up the complement before storing the current value.
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [Two Sum](https://leetcode.com/problems/two-sum/) (NC150) | Easy | O(n) expected | O(n) |  |
-| [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) (NC150) | Easy | O(n) expected | O(n) |  |
-| [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) (NC150) | Medium | O(n) expected | O(n) |  |
-| [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) (NC150) | Medium | O(1) for the fixed 9x9 board | O(1) |  |
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Two Sum](https://leetcode.com/problems/two-sum/) (NC150) | Easy | O(n) expected | O(n) | [Two Sum](https://www.youtube.com/watch?v=KLlXCFG5TnA) |  |
+| [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) (NC150) | Easy | O(n) expected | O(n) |  |  |
+| [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) (NC150) | Medium | O(n) expected | O(n) |  |  |
+| [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) (NC150) | Medium | O(1) for the fixed 9x9 board | O(1) |  |  |
 
 ## 2. Frequency maps
 
@@ -40,9 +40,9 @@ for value in values:
     counts[value] = counts.get(value, 0) + 1
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | O(n + m) | O(1) for a fixed alphabet |  |
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | O(n + m) | O(1) for a fixed alphabet |  |  |
 
 String anagram practice is in [Strings](strings.md); heap-based top-K practice
 is in [Heaps and Priority Queues](heaps_and_priority_queues.md).
@@ -62,9 +62,9 @@ for word in words:
     groups.setdefault(key, []).append(word)
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [Group Anagrams](https://leetcode.com/problems/group-anagrams/) (NC150) | Medium | O(N * K) | O(N) signature metadata | [Code](../practice/group_anagrams.py) |
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Group Anagrams](https://leetcode.com/problems/group-anagrams/) (NC150) | Medium | O(N * K) | O(N) signature metadata | [Group Anagrams](https://www.youtube.com/watch?v=vzdNOK2oB2E) | [Code](../practice/group_anagrams.py) |
 
 ## 4. Prefix-sum frequencies
 
@@ -82,9 +82,9 @@ for value in nums:
     counts[prefix_sum] = counts.get(prefix_sum, 0) + 1
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | O(n) expected | O(n) |  |
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | O(n) expected | O(n) | [Subarray Sum Equals K](https://www.youtube.com/watch?v=fFVZt-6sgyo) |  |
 
 ## 5. Hash map plus linked list
 
@@ -102,6 +102,6 @@ attach_after_head(node)
 On insertion, add the new node after the head and store it in the map. If the
 capacity is exceeded, remove the node before the tail and delete its map entry.
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [LRU Cache](https://leetcode.com/problems/lru-cache/) (NC150) | Medium | O(1) expected per operation | O(capacity) | [Code](../practice/lru_cache.py) |
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [LRU Cache](https://leetcode.com/problems/lru-cache/) (NC150) | Medium | O(1) expected per operation | O(capacity) | [LRU Cache](https://www.youtube.com/watch?v=7ABFKPK2hD4) | [Code](../practice/lru_cache.py) |

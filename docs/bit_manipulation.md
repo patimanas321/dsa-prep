@@ -17,9 +17,9 @@ for value in nums:
     answer ^= value
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [Single Number](https://leetcode.com/problems/single-number/) (NC150) | Easy | O(n) | O(1) |  |
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Single Number](https://leetcode.com/problems/single-number/) (NC150) | Easy | O(n) | O(1) | [Single Number](https://www.youtube.com/watch?v=qMPX1AOa83k) |  |
 
 ## 2. Read and transform bits
 
@@ -52,12 +52,12 @@ for value in range(1, n + 1):
     bits[value] = bits[value >> 1] + (value & 1)
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Local file |
-| --- | --- | ---: | ---: | --- |
-| [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) (NC150) | Easy | O(w) | O(1) |  |
-| [Reverse Bits](https://leetcode.com/problems/reverse-bits/) (NC150) | Easy | O(w) | O(1) |  |
-| [Counting Bits](https://leetcode.com/problems/counting-bits/) (NC150) | Easy | O(n) | O(1), excluding the result |  |
-| [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) (NC150) | Medium | O(w) | O(1) |  |
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) (NC150) | Easy | O(w) | O(1) | [Number of 1 Bits](https://www.youtube.com/watch?v=5Km3utixwZs) |  |
+| [Reverse Bits](https://leetcode.com/problems/reverse-bits/) (NC150) | Easy | O(w) | O(1) |  |  |
+| [Counting Bits](https://leetcode.com/problems/counting-bits/) (NC150) | Easy | O(n) | O(1), excluding the result |  |  |
+| [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) (NC150) | Medium | O(w) | O(1) |  |  |
 
 For addition without `+`, XOR gives the partial sum and AND shifted left gives
 the carry. Mask intermediate values to the fixed word width.
