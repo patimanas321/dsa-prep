@@ -1,6 +1,6 @@
 import unittest
 
-from solved.validate_binary_search_tree import Solution, TreeNode
+from practice.validate_binary_search_tree import Solution, TreeNode
 
 
 class ValidateBinarySearchTreeTests(unittest.TestCase):

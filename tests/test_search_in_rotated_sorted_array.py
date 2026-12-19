@@ -1,6 +1,6 @@
 import unittest
 
-from solved.search_in_rotated_sorted_array import Solution
+from practice.search_in_rotated_sorted_array import Solution
 
 
 class SearchInRotatedSortedArrayTests(unittest.TestCase):

@@ -1,6 +1,6 @@
 import unittest
 
-from solved.topological_sort import Solution
+from practice.topological_sort import Solution
 
 
 class TopologicalSortTests(unittest.TestCase):

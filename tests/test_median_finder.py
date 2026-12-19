@@ -1,6 +1,6 @@
 import unittest
 
-from solved.median_finder import MedianFinder
+from practice.median_finder import MedianFinder
 
 
 class MedianFinderTests(unittest.TestCase):

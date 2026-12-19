@@ -1,6 +1,6 @@
 import unittest
 
-from solved.lowest_common_ancestor_of_a_binary_tree import Solution, TreeNode
+from practice.lowest_common_ancestor_of_a_binary_tree import Solution, TreeNode
 
 
 class LowestCommonAncestorTests(unittest.TestCase):

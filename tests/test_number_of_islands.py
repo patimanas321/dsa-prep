@@ -1,6 +1,6 @@
 import unittest
 
-from solved.number_of_islands import Solution
+from practice.number_of_islands import Solution
 
 
 class NumberOfIslandsTests(unittest.TestCase):

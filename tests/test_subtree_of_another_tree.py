@@ -1,6 +1,6 @@
 import unittest
 
-from solved.subtree_of_another_tree import Solution, TreeNode
+from practice.subtree_of_another_tree import Solution, TreeNode
 
 
 class SubtreeOfAnotherTreeTests(unittest.TestCase):

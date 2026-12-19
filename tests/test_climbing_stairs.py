@@ -1,6 +1,6 @@
 import unittest
 
-from solved.climbing_stairs import Solution
+from practice.climbing_stairs import Solution
 
 
 class ClimbingStairsTests(unittest.TestCase):

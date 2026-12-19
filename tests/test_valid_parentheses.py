@@ -1,6 +1,6 @@
 import unittest
 
-from solved.valid_parentheses import Solution
+from practice.valid_parentheses import Solution
 
 
 class ValidParenthesesTests(unittest.TestCase):

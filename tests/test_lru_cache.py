@@ -1,7 +1,7 @@
 from concurrent.futures import ThreadPoolExecutor
 import unittest
 
-from solved.lru_cache import LRUCache
+from practice.lru_cache import LRUCache
 
 
 class LRUCacheTests(unittest.TestCase):

@@ -1,6 +1,6 @@
 import unittest
 
-from solved.trapping_rain_water import Solution
+from practice.trapping_rain_water import Solution
 
 
 class TrappingRainWaterTests(unittest.TestCase):

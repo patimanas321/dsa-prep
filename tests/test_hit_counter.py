@@ -1,7 +1,7 @@
 from concurrent.futures import ThreadPoolExecutor
 import unittest
 
-from solved.hit_counter import HitCounter
+from practice.hit_counter import HitCounter
 
 
 class HitCounterTests(unittest.TestCase):

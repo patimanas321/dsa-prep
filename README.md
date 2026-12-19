@@ -222,7 +222,7 @@ Two Sorted Arrays exercise.
 - Video links prioritize [NeetCode](https://www.youtube.com/@NeetCode) and
   [Aditya Verma](https://www.youtube.com/@TheAdityaVerma) when a matching
   lesson is available.
-- Each guide has per-question complexity and local solution links where
+- Each problem table has per-question complexity and local code links where
   available.
 
 ## Run and test
@@ -237,7 +237,7 @@ python3 -m unittest discover -s tests -v
 Run the Kth Largest examples and focused tests with:
 
 ```bash
-python3 -m solved.kth_largest_element
+python3 -m practice.kth_largest_element
 python3 -m unittest discover -s tests -p 'test_kth_largest_element.py' -v
 ```
 
@@ -260,4 +260,5 @@ The Merge Two Sorted Lists playground is intentionally incomplete. Run it with:
 python3 -m practice.merge_two_sorted_lists
 ```
 
-Solved examples are in `solved/`; their tests are in `tests/`.
+All problem files, including completed solutions and unfinished playgrounds, are in `practice/`.
+Tests are in `tests/` and `practice/tests/`.

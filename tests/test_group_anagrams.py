@@ -1,6 +1,6 @@
 import unittest
 
-from solved.group_anagrams import Solution
+from practice.group_anagrams import Solution
 
 
 def normalize_groups(groups: list[list[str]]) -> list[tuple[str, ...]]:

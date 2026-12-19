@@ -1,6 +1,6 @@
 import unittest
 
-from solved.word_break import Solution
+from practice.word_break import Solution
 
 
 class WordBreakTests(unittest.TestCase):

@@ -1,6 +1,6 @@
 import unittest
 
-from solved.coin_change import Solution
+from practice.coin_change import Solution
 
 
 class CoinChangeTests(unittest.TestCase):

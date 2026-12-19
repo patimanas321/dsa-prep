@@ -1,6 +1,6 @@
 import unittest
 
-from solved.product_of_array_except_self import Solution
+from practice.product_of_array_except_self import Solution
 
 
 class ProductExceptSelfTests(unittest.TestCase):

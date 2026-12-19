@@ -1,6 +1,6 @@
 import unittest
 
-from solved.meeting_rooms_ii import Solution
+from practice.meeting_rooms_ii import Solution
 
 
 class MeetingRoomsIITests(unittest.TestCase):

@@ -1,6 +1,6 @@
 import unittest
 
-from solved.longest_substring_without_repeating_characters import Solution
+from practice.longest_substring_without_repeating_characters import Solution
 
 
 class LongestSubstringTests(unittest.TestCase):
