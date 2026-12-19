@@ -178,4 +178,4 @@ implementation has amortized O(1) operations.
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Implement Stack Using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | O(n) push, O(1) pop | O(n) | [Implement Stack Using Queues](https://www.youtube.com/watch?v=rW4vm0-DLYc) |  |
-| [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | O(1) amortized per operation | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=eanwa3ht3YQ) |  |
+| [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | O(1) amortized per operation | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=eanwa3ht3YQ) | [Code](../practice/implement_queue_using_stacks.py) |
