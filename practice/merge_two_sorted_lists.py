@@ -12,7 +12,28 @@ class Solution:
     def mergeTwoLists(
         self, list1: ListNode | None, list2: ListNode | None
     ) -> ListNode | None:
-        raise NotImplementedError("Implement mergeTwoLists")
+        res = ListNode()
+        current = res
+        firstPointer = list1
+        secondPointer = list2
+
+        while firstPointer is not None or secondPointer is not None:
+            if firstPointer is None:
+                current.next = secondPointer
+                secondPointer = secondPointer.next
+            elif secondPointer is None:
+                current.next = firstPointer
+                firstPointer = firstPointer.next
+            elif firstPointer.val < secondPointer.val:
+                current.next = firstPointer
+                firstPointer = firstPointer.next
+            else:
+                current.next = secondPointer
+                secondPointer = secondPointer.next
+
+            current = current.next
+
+        return res.next
 
 
 def build_list(values: list[int]) -> ListNode | None:
