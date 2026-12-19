@@ -38,7 +38,7 @@ Use a queue instead of a stack for BFS and shortest paths in unweighted graphs.
 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) (NC150) | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=iJGr1OtmH0c) |  |
 | [Clone Graph](https://leetcode.com/problems/clone-graph/) (NC150) | Medium | O(V + E) | O(V) | [NeetCode](https://www.youtube.com/watch?v=mQeF6bN8hMk) |  |
 | [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) (NC150) | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=e69C6xhiSQE) |  |
-| [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) (NC150) | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=y704fEOx0s0) |  |
+| [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) (NC150) | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=y704fEOx0s0) | [Code](../practice/rotting_oranges.py) |
 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) (NC150) | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=s-VkcjHqkGI) |  |
 | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) (NC150) | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=9z2BunfoZ5Y) |  |
 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) (NC150) | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=8f1XPm4WOUc) |  |

@@ -30,7 +30,7 @@ for value in values:
 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) (NC150) | Easy | O(log k) per add | O(k) | [NeetCode](https://www.youtube.com/watch?v=hOjcdrqMoQ8) |  |
 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) (NC150) | Easy | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=B-QCq79-Vfw) |  |
 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) (NC150) | Medium | O(n log c) with a heap | O(c) | [NeetCode](https://www.youtube.com/watch?v=s8p8ukTyA2I) |  |
-| [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | O(n + u + k log u) | O(u) | [Cracking FAANG](https://www.youtube.com/watch?v=x9MGKyY7GqU) |  |
+| [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | O(n + u + k log u) | O(u) | [Cracking FAANG](https://www.youtube.com/watch?v=x9MGKyY7GqU) | [Code](../practice/top_k_frequent_words.py) |
 
 Here, `u` is the number of distinct values or words and `k` is the requested
 result count. Top K Frequent Words must order ties lexicographically. Some
