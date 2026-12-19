@@ -181,7 +181,7 @@ Two Sorted Arrays exercise.
 | 147 | [Backtracking](docs/backtracking.md) | [Subsets II](https://leetcode.com/problems/subsets-ii/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=Vn2v6ajA7U0) |  |
 | 148 | [Backtracking](docs/backtracking.md) | [Combination Sum](https://leetcode.com/problems/combination-sum/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=GBKI9VSKdGg) |  |
 | 149 | [Backtracking](docs/backtracking.md) | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) (NC150) | Medium | [NeetCodeIO](https://www.youtube.com/watch?v=FOyRpNUSFeA) |  |
-| 150 | [Backtracking](docs/backtracking.md) | [Permutations](https://leetcode.com/problems/permutations/) (NC150) | Medium | [Permutations: Backtracking](https://www.youtube.com/watch?v=FZe0UqISmUw) |  |
+| 150 | [Backtracking](docs/backtracking.md) | [Permutations](https://leetcode.com/problems/permutations/) (NC150) | Medium | [Permutations: Backtracking](https://www.youtube.com/watch?v=FZe0UqISmUw) | [Code](practice/permutations.py) |
 | 151 | [Backtracking](docs/backtracking.md) | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=s9fokUqJ76A) |  |
 | 152 | [Backtracking](docs/backtracking.md) | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=0snEunUacZY) |  |
 | 153 | [Backtracking](docs/backtracking.md) | [Word Search](https://leetcode.com/problems/word-search/) (NC150) | Medium | [Word Search: Backtracking](https://www.youtube.com/watch?v=pfiQ_PS1g8E) |  |

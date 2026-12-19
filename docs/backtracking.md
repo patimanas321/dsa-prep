@@ -59,7 +59,7 @@ def search(path, used):
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Permutations](https://leetcode.com/problems/permutations/) (NC150) | Medium | O(n * n!) | O(n) | [Permutations: Backtracking](https://www.youtube.com/watch?v=FZe0UqISmUw) |  |
+| [Permutations](https://leetcode.com/problems/permutations/) (NC150) | Medium | O(n * n!) | O(n) | [Permutations: Backtracking](https://www.youtube.com/watch?v=FZe0UqISmUw) | [Code](../practice/permutations.py) |
 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) (NC150) | Medium | O(C_n * n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=s9fokUqJ76A) |  |
 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) (NC150) | Medium | O(4^n * n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=0snEunUacZY) |  |
 
