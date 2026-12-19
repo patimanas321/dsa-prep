@@ -4,6 +4,7 @@ find which half is sorted. If the target is in that half, use ordinary binary
 search there; otherwise discard that half.
 """
 
+# Problem: https://leetcode.com/problems/search-in-rotated-sorted-array/
 
 class Solution:
     def search(self, nums: list[int], target: int) -> int:

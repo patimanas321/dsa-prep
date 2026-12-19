@@ -6,6 +6,7 @@ This avoids division and uses O(n) time with O(1) extra space, excluding the
 output list.
 """
 
+# Problem: https://leetcode.com/problems/product-of-array-except-self/
 
 class Solution:
     def productExceptSelf(self, nums: list[int]) -> list[int]:

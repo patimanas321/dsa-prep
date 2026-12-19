@@ -5,6 +5,8 @@ the next. It is useful for generating combinations and searching constrained
 paths. Time bounds include work to generate results; extra-space bounds
 exclude returned output.
 
+- Video playlist: [Backtracking by Aditya Verma](https://www.youtube.com/playlist?list=PL_z_8CaSLPWdbOTog8Jxk9XOjzUs3egMP).
+
 ## 1. Subsets and combinations
 
 Advance the start index after choosing an item to avoid generating the same
@@ -32,6 +34,8 @@ reuse or skip the current candidate according to the problem's rules.
 | [Subsets II](https://leetcode.com/problems/subsets-ii/) (NC150) | Medium | O(n * 2^n) | O(n) |
 | [Combination Sum](https://leetcode.com/problems/combination-sum/) (NC150) | Medium | O(candidates^(target / minimum candidate)) worst case | O(target / minimum candidate) |
 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) (NC150) | Medium | O(2^n) worst case | O(n) |
+
+- Local playground: [Subsets](../practice/subsets.py).
 
 ## 2. Permutations and constrained construction
 

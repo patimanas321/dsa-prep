@@ -1,3 +1,4 @@
+# Problem: https://leetcode.com/problems/trapping-rain-water/
 class Solution:
     def trap(self, heights: list[int]) -> int:
         n = len(heights)

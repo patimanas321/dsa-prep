@@ -248,4 +248,16 @@ tests with:
 python3 -m unittest discover -s practice/tests -t . -p 'test_meeting_rooms_ii.py' -v
 ```
 
+The Subsets playground is intentionally incomplete. Run it with:
+
+```bash
+python3 -m practice.subsets
+```
+
+The Merge Two Sorted Lists playground is intentionally incomplete. Run it with:
+
+```bash
+python3 -m practice.merge_two_sorted_lists
+```
+
 Solved examples are in `solved/`; their tests are in `tests/`.

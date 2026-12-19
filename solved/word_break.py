@@ -1,3 +1,4 @@
+# Problem: https://leetcode.com/problems/word-break/
 class Solution:
     # RECURSIVE SOLUTION
     # def wordBreak(self, s: str, wordDict: list[str]) -> bool:

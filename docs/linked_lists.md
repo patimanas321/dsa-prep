@@ -78,6 +78,8 @@ return dummy.next
 | [Reorder List](https://leetcode.com/problems/reorder-list/) (NC150) | Medium | O(n) | O(1) |
 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) (NC150) | Medium | O(max(n, m)) | O(1), excluding output |
 
+- Local playground: [Merge Two Sorted Lists](../practice/merge_two_sorted_lists.py).
+
 ## 4. Weaving nodes to copy a list with random pointers
 
 Interleave each copied node after its original, assign copied random pointers
