@@ -16,7 +16,7 @@ minima.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) (NC150, optional) | Hard | O(log(min(m, n))) | O(1) |  |  |
+| [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) (NC150, optional) | Hard | O(log(min(m, n))) | O(1) | [NeetCode](https://www.youtube.com/watch?v=q6IEA26hvXc) |  |
 
 `m` and `n` are the lengths of the two arrays.
 
@@ -28,7 +28,7 @@ among those used least often.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | O(1) expected per operation | O(capacity) |  |  |
+| [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | O(1) expected per operation | O(capacity) | [NeetCodeIO](https://www.youtube.com/watch?v=bLEIHn-DgoA) |  |
 
 ## 3. Per-message time tracking
 
@@ -38,7 +38,7 @@ timestamp.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) | Easy | O(1) expected per request | O(u) |  |  |
+| [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) | Easy | O(1) expected per request | O(u) | [Cracking FAANG](https://www.youtube.com/watch?v=A31NcxUuuU4) |  |
 
 `u` is the number of distinct messages seen.
 
@@ -51,7 +51,7 @@ limits are shared across service instances.
 
 | Practice problem | Difficulty | Time | Extra space | Solution video | Local file |
 | --- | --- | --- | --- | --- | --- |
-| [Custom Rate Limiter Middleware (API-style)](#custom-rate-limiter-middleware) | Hard | Depends on the selected policy | Depends on the key and storage model |  |  |
+| [Custom Rate Limiter Middleware (API-style)](#custom-rate-limiter-middleware) | Hard | Depends on the selected policy | Depends on the key and storage model | [Shubh Patel](https://www.youtube.com/watch?v=7y0KWxaUn-E) |  |
 
 ### Custom Rate Limiter Middleware
 
@@ -141,8 +141,8 @@ def union(a, b):
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | O(n^2 * alpha(n)) | O(n) |  |  |
-| [Accounts Merge](https://leetcode.com/problems/accounts-merge/) | Medium | O(E * alpha(E) + E log E) | O(E) |  |  |
+| [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | O(n^2 * alpha(n)) | O(n) | [take U forward](https://www.youtube.com/watch?v=ACzkVtewUYA) |  |
+| [Accounts Merge](https://leetcode.com/problems/accounts-merge/) | Medium | O(E * alpha(E) + E log E) | O(E) | [NeetCodeIO](https://www.youtube.com/watch?v=6st4IxEF-90) |  |
 
 `E` is the total number of email entries.
 
@@ -164,8 +164,8 @@ The tree is complete after accepting `n - 1` edges.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Redundant Connection](https://leetcode.com/problems/redundant-connection/) (NC150) | Medium | O(n * alpha(n)) | O(n) |  |  |
-| [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) (NC150) | Medium | O(n^2) with Prim; O(n^2 log n) with Kruskal | O(n) with Prim; O(n^2) with Kruskal |  |  |
+| [Redundant Connection](https://leetcode.com/problems/redundant-connection/) (NC150) | Medium | O(n * alpha(n)) | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=1lNK80tOTfc) |  |
+| [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) (NC150) | Medium | O(n^2) with Prim; O(n^2 log n) with Kruskal | O(n) with Prim; O(n^2) with Kruskal | [NeetCode](https://www.youtube.com/watch?v=f7JOBJIC-NA) |  |
 
 ## 9. Number properties and cycles
 
@@ -186,7 +186,7 @@ while True:
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Happy Number](https://leetcode.com/problems/happy-number/) (NC150) | Easy | O(log n) | O(1) | [Happy Number](https://www.youtube.com/watch?v=ljz85bxOYJ0) |  |
-| [Reverse Integer](https://leetcode.com/problems/reverse-integer/) (NC150) | Medium | O(log n) | O(1) |  |  |
+| [Reverse Integer](https://leetcode.com/problems/reverse-integer/) (NC150) | Medium | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=HAgLH58IgJQ) |  |
 
 ```python
 sign = -1 if value < 0 else 1
@@ -245,9 +245,9 @@ while exponent:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Plus One](https://leetcode.com/problems/plus-one/) (NC150) | Easy | O(n) | O(1), modifying input |  |  |
+| [Plus One](https://leetcode.com/problems/plus-one/) (NC150) | Easy | O(n) | O(1), modifying input | [NeetCode](https://www.youtube.com/watch?v=jIaA8boiG1s) |  |
 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) (NC150) | Medium | O(log abs(n)) | O(1) | [Pow(x, n)](https://www.youtube.com/watch?v=g9YQyYi4IQQ) |  |
-| [Multiply Strings](https://leetcode.com/problems/multiply-strings/) (NC150) | Medium | O(n * m) | O(n + m) for the temporary digit buffer |  |  |
+| [Multiply Strings](https://leetcode.com/problems/multiply-strings/) (NC150) | Medium | O(n * m) | O(n + m) for the temporary digit buffer | [NeetCode](https://www.youtube.com/watch?v=1vZswirL8Y8) |  |
 
 `n` and `m` are the lengths of the input strings.
 

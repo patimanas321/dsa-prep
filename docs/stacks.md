@@ -35,9 +35,9 @@ return not stack
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) (NC150) | Easy | O(n) | O(n) | [Valid Parentheses](https://www.youtube.com/watch?v=WTzjTskDFMg) | [Code](../practice/valid_parentheses.py) |
-| [Minimum Remove to Make Valid Parentheses](https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/) | Medium | O(n) | O(n) |  |  |
-| [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | O(n) | O(n) |  |  |
-| [Decode String](https://leetcode.com/problems/decode-string/) | Medium | O(n + L) | O(n + L) |  |  |
+| [Minimum Remove to Make Valid Parentheses](https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/) | Medium | O(n) | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=mgQ4O9iUEbg) |  |
+| [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | O(n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=qYlHrAKJfyA) |  |
+| [Decode String](https://leetcode.com/problems/decode-string/) | Medium | O(n + L) | O(n + L) | [NeetCode](https://www.youtube.com/watch?v=qB0zZpBJlh8) |  |
 
 For Decode String, `n` is the encoded length and `L` is the decoded output
 length.
@@ -66,9 +66,9 @@ Reverse the comparison for next-smaller problems.
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) (NC150) | Medium | O(n) | O(n) | [Daily Temperatures](https://www.youtube.com/watch?v=cTBiBSnjO3c) |  |
-| [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | O(n + m) | O(n) |  |  |
-| [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | O(n) | O(n) |  |  |
-| [Car Fleet](https://leetcode.com/problems/car-fleet/) (NC150) | Medium | O(n log n) | O(n) |  |  |
+| [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | O(n + m) | O(n) | [NeetCode](https://www.youtube.com/watch?v=68a1Dc_qVq4) |  |
+| [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | O(n) | O(n) | [take U forward](https://www.youtube.com/watch?v=7PrncD7v9YQ) |  |
+| [Car Fleet](https://leetcode.com/problems/car-fleet/) (NC150) | Medium | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=Pr6T-3yB9RM) |  |
 
 ## 3. Boundaries and histogram problems
 
@@ -95,8 +95,8 @@ for right in range(len(heights) + 1):
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) (NC150) | Hard | O(n) | O(n) | [Maximum Area Histogram](https://www.youtube.com/watch?v=J2X70jj_I1o)<br>[Largest Rectangle in Histogram](https://www.youtube.com/watch?v=zx5Sw9130L0) |  |
-| [Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums/) | Medium | O(n) | O(n) |  |  |
-| [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Hard | O(r * c) | O(c) |  |  |
+| [Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums/) | Medium | O(n) | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=aX1F2-DrBkQ) |  |
+| [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Hard | O(r * c) | O(c) | [take U forward](https://www.youtube.com/watch?v=ttVu6G7Ayik) |  |
 
 ## 4. Expression evaluation
 
@@ -121,8 +121,8 @@ answer = stack[-1]
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) (NC150) | Medium | O(n) | O(n) | [Evaluate Reverse Polish Notation](https://www.youtube.com/watch?v=iu0082c4HDE) |  |
-| [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Hard | O(n) | O(n) |  |  |
-| [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | Medium | O(n) | O(1) |  |  |
+| [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Hard | O(n) | O(n) | [Cracking FAANG](https://www.youtube.com/watch?v=zsJ-J08Qgdk) |  |
+| [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | Medium | O(n) | O(1) | [Cracking FAANG](https://www.youtube.com/watch?v=W3Rg4HVSZ9k) |  |
 
 ## 5. Stack with auxiliary state
 
@@ -147,7 +147,7 @@ def get_min():
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Min Stack](https://leetcode.com/problems/min-stack/) (NC150) | Medium | O(1) per operation | O(n) | [Design Min Stack](https://www.youtube.com/watch?v=qkLl7nAwDPo) |  |
-| [Design a Stack With Increment Operation](https://leetcode.com/problems/design-a-stack-with-increment-operation/) | Medium | O(1) amortized per operation | O(n) |  |  |
+| [Design a Stack With Increment Operation](https://leetcode.com/problems/design-a-stack-with-increment-operation/) | Medium | O(1) amortized per operation | O(n) | [NeetCoders](https://www.youtube.com/watch?v=riiRy5YdjVA) |  |
 
 ## 6. Implementing one structure using another
 
@@ -178,4 +178,4 @@ implementation has amortized O(1) operations.
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Implement Stack Using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | O(n) push, O(1) pop | O(n) | [Implement Stack Using Queues](https://www.youtube.com/watch?v=rW4vm0-DLYc) |  |
-| [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | O(1) amortized per operation | O(n) |  |  |
+| [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | O(1) amortized per operation | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=eanwa3ht3YQ) |  |

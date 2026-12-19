@@ -54,9 +54,9 @@ For other problems, change the condition that decides which pointer moves.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) (NC150) | Medium | O(n) | O(1) |  |  |
+| [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=cQ1Oz4ckceM) |  |
 | [3Sum](https://leetcode.com/problems/3sum/) (NC150) | Medium | O(n^2) | O(1), excluding sort workspace | [3Sum](https://www.youtube.com/watch?v=jzZsG8n2R9A) |  |
-| [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) (NC150) | Medium | O(n) | O(1) |  |  |
+| [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=UuiTKBwPgAo) |  |
 
 ## 3. Sliding window
 
@@ -94,9 +94,9 @@ template needs a condition that makes expanding and shrinking safe.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Max Sum Subarray of Size K (GFG)](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Easy | O(n) | O(1) |  |  |
-| [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | O(n) | O(1) |  |  |
-| [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | O(n) | O(1) |  |  |
+| [Max Sum Subarray of Size K (GFG)](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Easy | O(n) | O(1) | [ShashCode](https://www.youtube.com/watch?v=rGl2Z6fuAas) |  |
+| [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | O(n) | O(1) | [Greg Hogg](https://www.youtube.com/watch?v=UdUUnoiLkPg) |  |
+| [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=aYqYMIqZx5s) |  |
 
 ## 4. Prefix and suffix accumulations
 
@@ -128,9 +128,9 @@ for value in nums:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) (NC150) | Medium | O(n) | O(1), excluding output |  | [Code](../practice/product_of_array_except_self.py) |
-| [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | O(n) expected | O(min(n, k)) |  |  |
-| [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) (NC150) | Hard | O(n) | O(1) |  | [Code](../practice/trapping_rain_water.py) |
+| [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) (NC150) | Medium | O(n) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=bNvIQI2wAjk) | [Code](../practice/product_of_array_except_self.py) |
+| [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | O(n) expected | O(min(n, k)) | [NeetCodeIO](https://www.youtube.com/watch?v=bcXy-T4Sc3E) |  |
+| [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) (NC150) | Hard | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=ZI2z5pq0TqA) | [Code](../practice/trapping_rain_water.py) |
 
 For the prefix-frequency solution to target-sum subarrays, see
 [Hash Maps and Sets](hash_maps_and_sets.md).
@@ -157,8 +157,8 @@ for value in nums[1:]:
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) (NC150) | Medium | O(n) | O(1) | [Maximum Subarray](https://www.youtube.com/watch?v=5WZl3MMT0Eg) |  |
-| [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | O(n) | O(1) |  |  |
-| [Maximum Subarray Sum with One Deletion](https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/) | Medium | O(n) | O(1) |  |  |
+| [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | O(n) | O(1) | [NeetCodeIO](https://www.youtube.com/watch?v=fxT9KjakYPM) |  |
+| [Maximum Subarray Sum with One Deletion](https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/) | Medium | O(n) | O(1) | [Cracking FAANG](https://www.youtube.com/watch?v=fTkkeDvqeIo) |  |
 
 ## 6. Binary search
 
@@ -186,11 +186,11 @@ return -1
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Binary Search](https://leetcode.com/problems/binary-search/) (NC150) | Easy | O(log n) | O(1) | [Binary Search](https://www.youtube.com/watch?v=s4DPM8ct1pI) |  |
-| [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) (NC150) | Medium | O(log(rows * cols)) | O(1) |  |  |
-| [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) |  | [Code](../practice/search_in_rotated_sorted_array.py) |
-| [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) |  |  |
-| [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) (NC150) | Medium | O(n log M) | O(1) |  |  |
-| [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) (NC150) | Medium | O(log n) per get | O(n) stored values |  |  |
+| [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) (NC150) | Medium | O(log(rows * cols)) | O(1) | [NeetCode](https://www.youtube.com/watch?v=Ber2pi2C0j0) |  |
+| [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=U8XENwh8Oy8) | [Code](../practice/search_in_rotated_sorted_array.py) |
+| [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=nIVW4P8b1VA) |  |
+| [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) (NC150) | Medium | O(n log M) | O(1) | [NeetCode](https://www.youtube.com/watch?v=U2SozAs9RzA) |  |
+| [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) (NC150) | Medium | O(log n) per get | O(n) stored values | [NeetCode](https://www.youtube.com/watch?v=fu2cD_6E8Hw) |  |
 
 For Time Based Key-Value Store, each `set` is O(1) amortized; the stated O(log n)
 is for `get`, which binary-searches that key's sorted timestamps.
@@ -216,10 +216,10 @@ for start, end in sorted(intervals):
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace | [Merge Intervals](https://www.youtube.com/watch?v=44H3cEC2fFM) |  |
-| [Insert Interval](https://leetcode.com/problems/insert-interval/) (NC150) | Medium | O(n) | O(1), excluding output |  |  |
-| [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace |  |  |
-| [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) (NC150) | Easy | O(n log n) | O(n) for Python sort workspace |  |  |
-| [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) (NC150) | Medium | O(n log n) | O(n) |  | [Code](../practice/meeting_rooms_ii.py) |
+| [Insert Interval](https://leetcode.com/problems/insert-interval/) (NC150) | Medium | O(n) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=A8NUOmlwOlM) |  |
+| [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=nONCGxWoUfM) |  |
+| [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) (NC150) | Easy | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=PaJxqZVPhbg) |  |
+| [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) (NC150) | Medium | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=FdzJmTCVyJU) | [Code](../practice/meeting_rooms_ii.py) |
 
 ## 8. Matrix traversal
 
@@ -262,8 +262,8 @@ def spiral_order(matrix):
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) (NC150) | Medium | O(rows * cols) | O(1), excluding output | [Spiral Matrix](https://www.youtube.com/watch?v=BJnMZNwUk1M) |  |
-| [Rotate Image](https://leetcode.com/problems/rotate-image/) (NC150) | Medium | O(n^2) | O(1) |  |  |
-| [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) (NC150) | Medium | O(rows * cols) | O(1) |  |  |
+| [Rotate Image](https://leetcode.com/problems/rotate-image/) (NC150) | Medium | O(n^2) | O(1) | [NeetCode](https://www.youtube.com/watch?v=fMSJSS7eO1w) |  |
+| [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) (NC150) | Medium | O(rows * cols) | O(1) | [NeetCode](https://www.youtube.com/watch?v=T41rL0L3Pnw) |  |
 
 ## 9. Cyclic sort and index placement
 
@@ -287,8 +287,8 @@ while i < len(nums):
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Missing Number](https://leetcode.com/problems/missing-number/) (NC150) | Easy | O(n) | O(1) | [Missing Number](https://www.youtube.com/watch?v=WnPLSRLSANE) |  |
-| [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | O(n) | O(1), modifying input |  |  |
-| [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | O(n) | O(1), modifying input |  |  |
+| [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | O(n) | O(1), modifying input | [NeetCode](https://www.youtube.com/watch?v=8i-f24YFWC4) |  |
+| [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | O(n) | O(1), modifying input | [NeetCode](https://www.youtube.com/watch?v=8g78yfzMlao) |  |
 
 ## 10. In-place permutation
 
@@ -318,4 +318,4 @@ to its smallest permutation.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | O(n) | O(1), modifying input |  |  |
+| [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | O(n) | O(1), modifying input | [take U forward](https://www.youtube.com/watch?v=JDOXKqF60RQ) |  |

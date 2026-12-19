@@ -42,14 +42,14 @@ for value in values:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) (NC150) | Easy | O(n) | O(1) |  | [Code](../practice/climbing_stairs.py) |
-| [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) (NC150) | Easy | O(n) | O(1) |  |  |
+| [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=Y0lT9Fck7qI) | [Code](../practice/climbing_stairs.py) |
+| [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=ktmzAZWkEZ0) |  |
 | [House Robber](https://leetcode.com/problems/house-robber/) (NC150) | Medium | O(n) | O(1) | [House Robber](https://www.youtube.com/watch?v=73r3KWiEvyk) |  |
-| [House Robber II](https://leetcode.com/problems/house-robber-ii/) (NC150) | Medium | O(n) | O(1) |  |  |
-| [Coin Change](https://leetcode.com/problems/coin-change/) (NC150) | Medium | O(amount * number of coins) | O(amount) |  | [Code](../practice/coin_change.py) |
-| [Decode Ways](https://leetcode.com/problems/decode-ways/) (NC150) | Medium | O(n) | O(1) |  |  |
-| [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) (NC150) | Medium | O(n) | O(1) |  |  |
-| [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) (NC150) | Medium | O(n log n) | O(n) |  |  |
+| [House Robber II](https://leetcode.com/problems/house-robber-ii/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=rWAJCfYYOvM) |  |
+| [Coin Change](https://leetcode.com/problems/coin-change/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [NeetCode](https://www.youtube.com/watch?v=H9bfqozjoqs) | [Code](../practice/coin_change.py) |
+| [Decode Ways](https://leetcode.com/problems/decode-ways/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=6aEyTjOwlJU) |  |
+| [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=lXVy6YWFcRM) |  |
+| [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) (NC150) | Medium | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=cjWnW0hdF1Y) |  |
 
 ## 3. Grid DP
 
@@ -75,8 +75,8 @@ for row in range(rows):
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Unique Paths](https://leetcode.com/problems/unique-paths/) (NC150) | Medium | O(rows * cols) | O(min(rows, cols)) | [Unique Paths](https://www.youtube.com/watch?v=IlEsdxuD4lY) |  |
-| [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | O(rows * cols) | O(min(rows, cols)) |  |  |
-| [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | O(rows * cols) | O(min(rows, cols)) |  |  |
+| [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | O(rows * cols) | O(min(rows, cols)) | [NeetCodeIO](https://www.youtube.com/watch?v=d3UOz7zdE4I) |  |
+| [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | O(rows * cols) | O(min(rows, cols)) | [NeetCode](https://www.youtube.com/watch?v=pGMsrvt0fpk) |  |
 
 ## 4. Knapsack and subset-sum DP
 
@@ -95,7 +95,7 @@ for value in values:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) (NC150) | Medium | O(n * target) | O(target) |  |  |
+| [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) (NC150) | Medium | O(n * target) | O(target) | [NeetCode](https://www.youtube.com/watch?v=IsvocB5BJhw) |  |
 
 ## 5. DP on strings and subsequences
 
@@ -114,12 +114,12 @@ else:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Word Break](https://leetcode.com/problems/word-break/) (NC150) | Medium | O(n * L + S) with a trie | O(n + S) with a trie |  | [Code](../practice/word_break.py) |
+| [Word Break](https://leetcode.com/problems/word-break/) (NC150) | Medium | O(n * L + S) with a trie | O(n + S) with a trie | [NeetCode](https://www.youtube.com/watch?v=Sx9NNgInc3A) | [Code](../practice/word_break.py) |
 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) (NC150) | Medium | O(n * m) | O(min(n, m)) | [Longest Common Subsequence](https://www.youtube.com/watch?v=Ua0GhsJSlWM)<br>[LCS Top-Down DP](https://www.youtube.com/watch?v=hR3s9rGlMTU) |  |
-| [Edit Distance](https://leetcode.com/problems/edit-distance/) (NC150) | Medium | O(n * m) | O(min(n, m)) |  |  |
-| [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) (NC150) | Medium | O(n) | O(1) |  |  |
-| [Coin Change II](https://leetcode.com/problems/coin-change-ii/) (NC150) | Medium | O(amount * number of coins) | O(amount) |  |  |
-| [Target Sum](https://leetcode.com/problems/target-sum/) (NC150) | Medium | O(n * sum) | O(sum) |  |  |
-| [Interleaving String](https://leetcode.com/problems/interleaving-string/) (NC150) | Medium | O(n * m) | O(min(n, m)) |  |  |
+| [Edit Distance](https://leetcode.com/problems/edit-distance/) (NC150) | Medium | O(n * m) | O(min(n, m)) | [NeetCode](https://www.youtube.com/watch?v=XYi2-LPrwm4) |  |
+| [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=I7j0F7AHpb8) |  |
+| [Coin Change II](https://leetcode.com/problems/coin-change-ii/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [Destination Engineer (Formally Destination FAANG)](https://www.youtube.com/watch?v=khIBdTrRggk) |  |
+| [Target Sum](https://leetcode.com/problems/target-sum/) (NC150) | Medium | O(n * sum) | O(sum) | [NeetCode](https://www.youtube.com/watch?v=g0npyaQtAQM) |  |
+| [Interleaving String](https://leetcode.com/problems/interleaving-string/) (NC150) | Medium | O(n * m) | O(min(n, m)) | [Tushar Roy - Coding Made Simple](https://www.youtube.com/watch?v=ih2OZ9-M3OM) |  |
 
 The Word Break dictionary-scan DP takes O(n * N * L) time and O(n) DP space.

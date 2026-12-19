@@ -31,9 +31,9 @@ reuse or skip the current candidate according to the problem's rules.
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Subsets](https://leetcode.com/problems/subsets/) (NC150) | Medium | O(n * 2^n) | O(n) | [Subsets: Backtracking](https://www.youtube.com/watch?v=REOH22Xwdkk) | [Code](../practice/subsets.py) |
-| [Subsets II](https://leetcode.com/problems/subsets-ii/) (NC150) | Medium | O(n * 2^n) | O(n) |  |  |
-| [Combination Sum](https://leetcode.com/problems/combination-sum/) (NC150) | Medium | O(candidates^(target / minimum candidate)) worst case | O(target / minimum candidate) |  |  |
-| [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) (NC150) | Medium | O(2^n) worst case | O(n) |  |  |
+| [Subsets II](https://leetcode.com/problems/subsets-ii/) (NC150) | Medium | O(n * 2^n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=Vn2v6ajA7U0) |  |
+| [Combination Sum](https://leetcode.com/problems/combination-sum/) (NC150) | Medium | O(candidates^(target / minimum candidate)) worst case | O(target / minimum candidate) | [NeetCode](https://www.youtube.com/watch?v=GBKI9VSKdGg) |  |
+| [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) (NC150) | Medium | O(2^n) worst case | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=FOyRpNUSFeA) |  |
 
 ## 2. Permutations and constrained construction
 
@@ -60,8 +60,8 @@ def search(path, used):
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Permutations](https://leetcode.com/problems/permutations/) (NC150) | Medium | O(n * n!) | O(n) | [Permutations: Backtracking](https://www.youtube.com/watch?v=FZe0UqISmUw) |  |
-| [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) (NC150) | Medium | O(C_n * n) | O(n) |  |  |
-| [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) (NC150) | Medium | O(4^n * n) | O(n) |  |  |
+| [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) (NC150) | Medium | O(C_n * n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=s9fokUqJ76A) |  |
+| [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) (NC150) | Medium | O(4^n * n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=0snEunUacZY) |  |
 
 `C_n` is the nth Catalan number, the number of valid parenthesis strings.
 
@@ -75,4 +75,4 @@ that mark when returning so other paths can use the cell.
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Word Search](https://leetcode.com/problems/word-search/) (NC150) | Medium | O(rows * cols * 3^L) worst case | O(L) | [Word Search: Backtracking](https://www.youtube.com/watch?v=pfiQ_PS1g8E) |  |
-| [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) (NC150) | Medium | O(n * 2^n) worst case | O(n) |  |  |
+| [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) (NC150) | Medium | O(n * 2^n) worst case | O(n) | [NeetCode](https://www.youtube.com/watch?v=3jvWodd7ht0) |  |

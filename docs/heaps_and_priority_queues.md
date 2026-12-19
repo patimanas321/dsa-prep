@@ -24,13 +24,13 @@ for value in values:
 
 | Practice problem | Difficulty | Heap-approach time | Heap extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) (NC150) | Medium | O(n log k) | O(k) |  | [Code](../practice/kth_largest_element.py) |
+| [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) (NC150) | Medium | O(n log k) | O(k) | [NeetCode](https://www.youtube.com/watch?v=XEmy13g1Qxc) | [Code](../practice/kth_largest_element.py) |
 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) (NC150) | Medium | O(n + u log k) with a heap | O(u) | [Top K Frequent Elements](https://www.youtube.com/watch?v=YPTqKIgVk-k) |  |
-| [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) (NC150) | Medium | O(n log k) | O(k) |  |  |
-| [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) (NC150) | Easy | O(log k) per add | O(k) |  |  |
-| [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) (NC150) | Easy | O(n log n) | O(n) |  |  |
-| [Task Scheduler](https://leetcode.com/problems/task-scheduler/) (NC150) | Medium | O(n log c) with a heap | O(c) |  |  |
-| [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | O(n + u + k log u) | O(u) |  |  |
+| [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) (NC150) | Medium | O(n log k) | O(k) | [NeetCode](https://www.youtube.com/watch?v=rI2EBUEMfTk) |  |
+| [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) (NC150) | Easy | O(log k) per add | O(k) | [NeetCode](https://www.youtube.com/watch?v=hOjcdrqMoQ8) |  |
+| [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) (NC150) | Easy | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=B-QCq79-Vfw) |  |
+| [Task Scheduler](https://leetcode.com/problems/task-scheduler/) (NC150) | Medium | O(n log c) with a heap | O(c) | [NeetCode](https://www.youtube.com/watch?v=s8p8ukTyA2I) |  |
+| [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | O(n + u + k log u) | O(u) | [Cracking FAANG](https://www.youtube.com/watch?v=x9MGKyY7GqU) |  |
 
 Here, `u` is the number of distinct values or words and `k` is the requested
 result count. Top K Frequent Words must order ties lexicographically. Some

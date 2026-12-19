@@ -23,9 +23,9 @@ For pair-sum problems, look up the complement before storing the current value.
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Two Sum](https://leetcode.com/problems/two-sum/) (NC150) | Easy | O(n) expected | O(n) | [Two Sum](https://www.youtube.com/watch?v=KLlXCFG5TnA) |  |
-| [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) (NC150) | Easy | O(n) expected | O(n) |  |  |
-| [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) (NC150) | Medium | O(n) expected | O(n) |  |  |
-| [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) (NC150) | Medium | O(1) for the fixed 9x9 board | O(1) |  |  |
+| [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) (NC150) | Easy | O(n) expected | O(n) | [NeetCode](https://www.youtube.com/watch?v=3OamzN90kPg) |  |
+| [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) (NC150) | Medium | O(n) expected | O(n) | [NeetCode](https://www.youtube.com/watch?v=P6RZZMu_maU) |  |
+| [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) (NC150) | Medium | O(1) for the fixed 9x9 board | O(1) | [NeetCode](https://www.youtube.com/watch?v=TjFXEUCMqI8) |  |
 
 ## 2. Frequency maps
 
@@ -42,7 +42,7 @@ for value in values:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | O(n + m) | O(1) for a fixed alphabet |  |  |
+| [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | O(n + m) | O(1) for a fixed alphabet | [Greg Hogg](https://www.youtube.com/watch?v=i3bvxJyUB40) |  |
 
 String anagram practice is in [Strings](strings.md); heap-based top-K practice
 is in [Heaps and Priority Queues](heaps_and_priority_queues.md).
