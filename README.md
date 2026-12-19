@@ -32,8 +32,8 @@ Two Sorted Arrays exercise.
 
 | S.No. | Category | Question | Difficulty | Solution video | Local file |
 | ---: | --- | --- | ---: | --- | --- |
-| 1 | [Arrays](docs/arrays.md) | [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=cQ1Oz4ckceM) |  |
-| 2 | [Arrays](docs/arrays.md) | [3Sum](https://leetcode.com/problems/3sum/) (NC150) | Medium | [3Sum](https://www.youtube.com/watch?v=jzZsG8n2R9A) |  |
+| 1 | [Arrays](docs/arrays.md) | [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=cQ1Oz4ckceM) | [Code](practice/two_sum_ii.py) |
+| 2 | [Arrays](docs/arrays.md) | [3Sum](https://leetcode.com/problems/3sum/) (NC150) | Medium | [3Sum](https://www.youtube.com/watch?v=jzZsG8n2R9A) | [Code](practice/three_sum.py) |
 | 3 | [Arrays](docs/arrays.md) | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=UuiTKBwPgAo) |  |
 | 4 | [Arrays](docs/arrays.md) | [Max Sum Subarray of Size K (GFG)](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Easy | [ShashCode](https://www.youtube.com/watch?v=rGl2Z6fuAas) |  |
 | 5 | [Arrays](docs/arrays.md) | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [Greg Hogg](https://www.youtube.com/watch?v=UdUUnoiLkPg) |  |
@@ -61,7 +61,7 @@ Two Sorted Arrays exercise.
 | 27 | [Arrays](docs/arrays.md) | [Missing Number](https://leetcode.com/problems/missing-number/) (NC150) | Easy | [Missing Number](https://www.youtube.com/watch?v=WnPLSRLSANE) |  |
 | 28 | [Arrays](docs/arrays.md) | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | [NeetCode](https://www.youtube.com/watch?v=8i-f24YFWC4) |  |
 | 29 | [Arrays](docs/arrays.md) | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | [NeetCode](https://www.youtube.com/watch?v=8g78yfzMlao) |  |
-| 30 | [Arrays](docs/arrays.md) | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | [take U forward](https://www.youtube.com/watch?v=JDOXKqF60RQ) |  |
+| 30 | [Arrays](docs/arrays.md) | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | [take U forward](https://www.youtube.com/watch?v=JDOXKqF60RQ) | [Code](practice/next_permutation.py) |
 | 31 | [Strings](docs/strings.md) | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) (NC150) | Easy | [Valid Anagram](https://www.youtube.com/watch?v=9UtInBqnCgA) |  |
 | 32 | [Strings](docs/strings.md) | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | [NeetCode](https://www.youtube.com/watch?v=G8xtZy0fDKg) |  |
 | 33 | [Strings](docs/strings.md) | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) (NC150) | Easy | [Valid Palindrome](https://www.youtube.com/watch?v=jJXJ16kPFWg) |  |
@@ -93,7 +93,7 @@ Two Sorted Arrays exercise.
 | 59 | [Stacks](docs/stacks.md) | [Design a Stack With Increment Operation](https://leetcode.com/problems/design-a-stack-with-increment-operation/) | Medium | [NeetCoders](https://www.youtube.com/watch?v=riiRy5YdjVA) |  |
 | 60 | [Stacks](docs/stacks.md) | [Implement Stack Using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | [Implement Stack Using Queues](https://www.youtube.com/watch?v=rW4vm0-DLYc) |  |
 | 61 | [Stacks](docs/stacks.md) | [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | [NeetCodeIO](https://www.youtube.com/watch?v=eanwa3ht3YQ) |  |
-| 62 | [Hash Maps and Sets](docs/hash_maps_and_sets.md) | [Two Sum](https://leetcode.com/problems/two-sum/) (NC150) | Easy | [Two Sum](https://www.youtube.com/watch?v=KLlXCFG5TnA) |  |
+| 62 | [Hash Maps and Sets](docs/hash_maps_and_sets.md) | [Two Sum](https://leetcode.com/problems/two-sum/) (NC150) | Easy | [Two Sum](https://www.youtube.com/watch?v=KLlXCFG5TnA) | [Code](practice/two_sum.py) |
 | 63 | [Hash Maps and Sets](docs/hash_maps_and_sets.md) | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=3OamzN90kPg) |  |
 | 64 | [Hash Maps and Sets](docs/hash_maps_and_sets.md) | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=P6RZZMu_maU) |  |
 | 65 | [Hash Maps and Sets](docs/hash_maps_and_sets.md) | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=TjFXEUCMqI8) |  |
@@ -119,7 +119,7 @@ Two Sorted Arrays exercise.
 | 85 | [Linked Lists](docs/linked_lists.md) | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=wgFPrzTjm7s) |  |
 | 86 | [Linked Lists](docs/linked_lists.md) | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) (NC150) | Medium | [Copy List with Random Pointer](https://www.youtube.com/watch?v=5Y2EiZST97Y) |  |
 | 87 | [Trees and BSTs](docs/trees_and_bsts.md) | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) (NC150) | Easy | [Maximum Depth of Binary Tree](https://www.youtube.com/watch?v=hTM3phVI6YQ) |  |
-| 88 | [Trees and BSTs](docs/trees_and_bsts.md) | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) (NC150) | Easy | [NeetCodeIO](https://www.youtube.com/watch?v=K81C31ytOZE) |  |
+| 88 | [Trees and BSTs](docs/trees_and_bsts.md) | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) (NC150) | Easy | [NeetCodeIO](https://www.youtube.com/watch?v=K81C31ytOZE) | [Code](practice/diameter_of_binary_tree.py) |
 | 89 | [Trees and BSTs](docs/trees_and_bsts.md) | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=OnSn2XEQ4MY) |  |
 | 90 | [Trees and BSTs](docs/trees_and_bsts.md) | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=QfJsau0ItOY) |  |
 | 91 | [Trees and BSTs](docs/trees_and_bsts.md) | [Same Tree](https://leetcode.com/problems/same-tree/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=vRbbcKXCxOw) |  |

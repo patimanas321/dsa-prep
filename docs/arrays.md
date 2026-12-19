@@ -54,8 +54,8 @@ For other problems, change the condition that decides which pointer moves.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=cQ1Oz4ckceM) |  |
-| [3Sum](https://leetcode.com/problems/3sum/) (NC150) | Medium | O(n^2) | O(1), excluding sort workspace | [3Sum](https://www.youtube.com/watch?v=jzZsG8n2R9A) |  |
+| [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=cQ1Oz4ckceM) | [Code](../practice/two_sum_ii.py) |
+| [3Sum](https://leetcode.com/problems/3sum/) (NC150) | Medium | O(n^2) | O(1), excluding sort workspace | [3Sum](https://www.youtube.com/watch?v=jzZsG8n2R9A) | [Code](../practice/three_sum.py) |
 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=UuiTKBwPgAo) |  |
 
 ## 3. Sliding window
@@ -318,4 +318,4 @@ to its smallest permutation.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | O(n) | O(1), modifying input | [take U forward](https://www.youtube.com/watch?v=JDOXKqF60RQ) |  |
+| [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | O(n) | O(1), modifying input | [take U forward](https://www.youtube.com/watch?v=JDOXKqF60RQ) | [Code](../practice/next_permutation.py) |

@@ -25,7 +25,7 @@ def dfs(node):
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) (NC150) | Easy | O(n) | O(h) | [Maximum Depth of Binary Tree](https://www.youtube.com/watch?v=hTM3phVI6YQ) |  |
-| [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) (NC150) | Easy | O(n) | O(h) | [NeetCodeIO](https://www.youtube.com/watch?v=K81C31ytOZE) |  |
+| [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) (NC150) | Easy | O(n) | O(h) | [NeetCodeIO](https://www.youtube.com/watch?v=K81C31ytOZE) | [Code](../practice/diameter_of_binary_tree.py) |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) (NC150) | Easy | O(n) | O(h) | [NeetCode](https://www.youtube.com/watch?v=OnSn2XEQ4MY) |  |
 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) (NC150) | Easy | O(n) | O(h) | [NeetCode](https://www.youtube.com/watch?v=QfJsau0ItOY) |  |
 | [Same Tree](https://leetcode.com/problems/same-tree/) (NC150) | Easy | O(min(n, m)) | O(h) | [NeetCode](https://www.youtube.com/watch?v=vRbbcKXCxOw) |  |
