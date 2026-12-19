@@ -34,7 +34,7 @@ Two Sorted Arrays exercise.
 | ---: | --- | --- | ---: | --- | --- |
 | 1 | [Arrays](docs/arrays.md) | [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=cQ1Oz4ckceM) | [Code](practice/two_sum_ii.py) |
 | 2 | [Arrays](docs/arrays.md) | [3Sum](https://leetcode.com/problems/3sum/) (NC150) | Medium | [3Sum](https://www.youtube.com/watch?v=jzZsG8n2R9A) | [Code](practice/three_sum.py) |
-| 3 | [Arrays](docs/arrays.md) | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=UuiTKBwPgAo) |  |
+| 3 | [Arrays](docs/arrays.md) | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=UuiTKBwPgAo) | [Code](practice/container_with_most_water.py) |
 | 4 | [Arrays](docs/arrays.md) | [Max Sum Subarray of Size K (GFG)](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Easy | [ShashCode](https://www.youtube.com/watch?v=rGl2Z6fuAas) |  |
 | 5 | [Arrays](docs/arrays.md) | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [Greg Hogg](https://www.youtube.com/watch?v=UdUUnoiLkPg) |  |
 | 6 | [Arrays](docs/arrays.md) | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | [NeetCode](https://www.youtube.com/watch?v=aYqYMIqZx5s) |  |
@@ -55,7 +55,7 @@ Two Sorted Arrays exercise.
 | 21 | [Arrays](docs/arrays.md) | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=nONCGxWoUfM) |  |
 | 22 | [Arrays](docs/arrays.md) | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=PaJxqZVPhbg) |  |
 | 23 | [Arrays](docs/arrays.md) | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=FdzJmTCVyJU) | [Code](practice/meeting_rooms_ii.py) |
-| 24 | [Arrays](docs/arrays.md) | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) (NC150) | Medium | [Spiral Matrix](https://www.youtube.com/watch?v=BJnMZNwUk1M) |  |
+| 24 | [Arrays](docs/arrays.md) | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) (NC150) | Medium | [Spiral Matrix](https://www.youtube.com/watch?v=BJnMZNwUk1M) | [Code](practice/spiral_matrix.py) |
 | 25 | [Arrays](docs/arrays.md) | [Rotate Image](https://leetcode.com/problems/rotate-image/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=fMSJSS7eO1w) |  |
 | 26 | [Arrays](docs/arrays.md) | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=T41rL0L3Pnw) |  |
 | 27 | [Arrays](docs/arrays.md) | [Missing Number](https://leetcode.com/problems/missing-number/) (NC150) | Easy | [Missing Number](https://www.youtube.com/watch?v=WnPLSRLSANE) |  |
@@ -184,7 +184,7 @@ Two Sorted Arrays exercise.
 | 150 | [Backtracking](docs/backtracking.md) | [Permutations](https://leetcode.com/problems/permutations/) (NC150) | Medium | [Permutations: Backtracking](https://www.youtube.com/watch?v=FZe0UqISmUw) | [Code](practice/permutations.py) |
 | 151 | [Backtracking](docs/backtracking.md) | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=s9fokUqJ76A) |  |
 | 152 | [Backtracking](docs/backtracking.md) | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=0snEunUacZY) |  |
-| 153 | [Backtracking](docs/backtracking.md) | [Word Search](https://leetcode.com/problems/word-search/) (NC150) | Medium | [Word Search: Backtracking](https://www.youtube.com/watch?v=pfiQ_PS1g8E) |  |
+| 153 | [Backtracking](docs/backtracking.md) | [Word Search](https://leetcode.com/problems/word-search/) (NC150) | Medium | [Word Search: Backtracking](https://www.youtube.com/watch?v=pfiQ_PS1g8E) | [Code](practice/word_search.py) |
 | 154 | [Backtracking](docs/backtracking.md) | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=3jvWodd7ht0) |  |
 | 155 | [Greedy Algorithms](docs/greedy.md) | [Jump Game](https://leetcode.com/problems/jump-game/) (NC150) | Medium | [Jump Game](https://www.youtube.com/watch?v=Yan0cv2cLy8) |  |
 | 156 | [Greedy Algorithms](docs/greedy.md) | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=dJ7sWiOoK7g) |  |

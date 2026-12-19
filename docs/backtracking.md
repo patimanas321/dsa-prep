@@ -74,5 +74,5 @@ that mark when returning so other paths can use the cell.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Word Search](https://leetcode.com/problems/word-search/) (NC150) | Medium | O(rows * cols * 3^L) worst case | O(L) | [Word Search: Backtracking](https://www.youtube.com/watch?v=pfiQ_PS1g8E) |  |
+| [Word Search](https://leetcode.com/problems/word-search/) (NC150) | Medium | O(rows * cols * 3^L) worst case | O(L) | [Word Search: Backtracking](https://www.youtube.com/watch?v=pfiQ_PS1g8E) | [Code](../practice/word_search.py) |
 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) (NC150) | Medium | O(n * 2^n) worst case | O(n) | [NeetCode](https://www.youtube.com/watch?v=3jvWodd7ht0) |  |

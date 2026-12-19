@@ -56,7 +56,7 @@ For other problems, change the condition that decides which pointer moves.
 | --- | --- | ---: | ---: | --- | --- |
 | [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=cQ1Oz4ckceM) | [Code](../practice/two_sum_ii.py) |
 | [3Sum](https://leetcode.com/problems/3sum/) (NC150) | Medium | O(n^2) | O(1), excluding sort workspace | [3Sum](https://www.youtube.com/watch?v=jzZsG8n2R9A) | [Code](../practice/three_sum.py) |
-| [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=UuiTKBwPgAo) |  |
+| [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=UuiTKBwPgAo) | [Code](../practice/container_with_most_water.py) |
 
 ## 3. Sliding window
 
@@ -135,8 +135,7 @@ for value in nums:
 For the prefix-frequency solution to target-sum subarrays, see
 [Hash Maps and Sets](hash_maps_and_sets.md).
 
-The local Trapping Rain Water solution uses O(n) extra space; the O(1) target
-uses two pointers.
+The local solution uses two pointers and O(1) extra space.
 
 ## 5. Kadane's algorithm
 
@@ -261,7 +260,7 @@ def spiral_order(matrix):
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) (NC150) | Medium | O(rows * cols) | O(1), excluding output | [Spiral Matrix](https://www.youtube.com/watch?v=BJnMZNwUk1M) |  |
+| [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) (NC150) | Medium | O(rows * cols) | O(1), excluding output | [Spiral Matrix](https://www.youtube.com/watch?v=BJnMZNwUk1M) | [Code](../practice/spiral_matrix.py) |
 | [Rotate Image](https://leetcode.com/problems/rotate-image/) (NC150) | Medium | O(n^2) | O(1) | [NeetCode](https://www.youtube.com/watch?v=fMSJSS7eO1w) |  |
 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) (NC150) | Medium | O(rows * cols) | O(1) | [NeetCode](https://www.youtube.com/watch?v=T41rL0L3Pnw) |  |
 
