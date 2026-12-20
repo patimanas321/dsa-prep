@@ -43,7 +43,7 @@ supplemental practice, not additions to the numbered problem list.
 
 | Approach | How it works | Best fit | Local example |
 | --- | --- | --- | --- |
-| Per-message cooldown | Store the last accepted time for each message. | A message can be logged only once per cooldown interval. | [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) |
+| Per-message cooldown | Store the last accepted time for each message. | A message can be logged only once per cooldown interval. | [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/); [local solution](../practice/logger_rate_limiter.py) |
 | Sliding-window log | Keep accepted request timestamps in a queue per client; expire timestamps outside the rolling window. | Enforce at most N requests in any rolling T seconds. | [Sliding-window implementation](../practice/sliding_window_rate_limiter.py) |
 | Token bucket | Refill tokens over time up to a capacity; consume one token per accepted request. | Control sustained rate while allowing bursts up to the bucket capacity. | [Token-bucket implementation](../practice/token_bucket_rate_limiter.py) |
 
@@ -56,7 +56,7 @@ Logger Rate Limiter.
 
 | Problem | Connection |
 | --- | --- |
-| [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) (Easy) | Per-message cooldown using last-accepted timestamps. |
+| [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) (Easy) | Per-message cooldown using last-accepted timestamps; see [local solution](../practice/logger_rate_limiter.py). |
 | [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) (Easy) | Count calls in a rolling time window using a queue. |
 | [Design Hit Counter](https://leetcode.com/problems/design-hit-counter/) (Medium) | Count hits in a fixed recent-time window; see [local implementation](../practice/hit_counter.py). |
 | [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) (Easy) | A related FIFO data-structure exercise, not a rate limiter; see [guide and code](stacks.md#6-implementing-one-structure-using-another). |
