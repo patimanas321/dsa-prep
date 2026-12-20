@@ -21,8 +21,8 @@ expectations, and links to local solutions where available.
 | [Backtracking](docs/backtracking.md) | 3 | 9 |
 | [Greedy Algorithms](docs/greedy.md) | 2 | 7 |
 | [Bit Manipulation](docs/bit_manipulation.md) | 2 | 5 |
-| [Miscellaneous](docs/miscellaneous.md) | 10 | 15 |
-| **Total (14 guides)** | **68** | **181** |
+| [Miscellaneous](docs/miscellaneous.md) | 9 | 14 |
+| **Total (14 guides)** | **67** | **180** |
 
 ## Complete practice list
 
@@ -201,18 +201,17 @@ Two Sorted Arrays exercise.
 | 167 | [Miscellaneous](docs/miscellaneous.md) | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) (NC150, optional) | Hard | [NeetCode](https://www.youtube.com/watch?v=q6IEA26hvXc) |  |
 | 168 | [Miscellaneous](docs/miscellaneous.md) | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | [NeetCodeIO](https://www.youtube.com/watch?v=bLEIHn-DgoA) |  |
 | 169 | [Miscellaneous](docs/miscellaneous.md) | [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) | Easy | [Cracking FAANG](https://www.youtube.com/watch?v=A31NcxUuuU4) |  |
-| 170 | [Miscellaneous](docs/miscellaneous.md) | [Custom Rate Limiter Middleware (API-style)](docs/miscellaneous.md#custom-rate-limiter-middleware) | Hard | [Shubh Patel](https://www.youtube.com/watch?v=7y0KWxaUn-E) |  |
-| 171 | [Miscellaneous](docs/miscellaneous.md) | [Implement Trie](https://leetcode.com/problems/implement-trie-prefix-tree/) (NC150) | Medium | [Implement Trie: Insert, Search, StartsWith](https://www.youtube.com/watch?v=oobqoCJlHA0) |  |
-| 172 | [Miscellaneous](docs/miscellaneous.md) | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) (NC150) | Medium | [Design Add and Search Words with Trie DFS](https://www.youtube.com/watch?v=BTf05gs_8iU) | [Code](practice/design_add_and_search_words_data_structure.py) |
-| 173 | [Miscellaneous](docs/miscellaneous.md) | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | [take U forward](https://www.youtube.com/watch?v=ACzkVtewUYA) |  |
-| 174 | [Miscellaneous](docs/miscellaneous.md) | [Accounts Merge](https://leetcode.com/problems/accounts-merge/) | Medium | [NeetCodeIO](https://www.youtube.com/watch?v=6st4IxEF-90) |  |
-| 175 | [Miscellaneous](docs/miscellaneous.md) | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) (NC150) | Medium | [NeetCodeIO](https://www.youtube.com/watch?v=1lNK80tOTfc) |  |
-| 176 | [Miscellaneous](docs/miscellaneous.md) | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=f7JOBJIC-NA) |  |
-| 177 | [Miscellaneous](docs/miscellaneous.md) | [Happy Number](https://leetcode.com/problems/happy-number/) (NC150) | Easy | [Happy Number](https://www.youtube.com/watch?v=ljz85bxOYJ0) |  |
-| 178 | [Miscellaneous](docs/miscellaneous.md) | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=HAgLH58IgJQ) |  |
-| 179 | [Miscellaneous](docs/miscellaneous.md) | [Plus One](https://leetcode.com/problems/plus-one/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=jIaA8boiG1s) |  |
-| 180 | [Miscellaneous](docs/miscellaneous.md) | [Pow(x, n)](https://leetcode.com/problems/powx-n/) (NC150) | Medium | [Pow(x, n)](https://www.youtube.com/watch?v=g9YQyYi4IQQ) |  |
-| 181 | [Miscellaneous](docs/miscellaneous.md) | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=1vZswirL8Y8) |  |
+| 170 | [Miscellaneous](docs/miscellaneous.md) | [Implement Trie](https://leetcode.com/problems/implement-trie-prefix-tree/) (NC150) | Medium | [Implement Trie: Insert, Search, StartsWith](https://www.youtube.com/watch?v=oobqoCJlHA0) |  |
+| 171 | [Miscellaneous](docs/miscellaneous.md) | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) (NC150) | Medium | [Design Add and Search Words with Trie DFS](https://www.youtube.com/watch?v=BTf05gs_8iU) | [Code](practice/design_add_and_search_words_data_structure.py) |
+| 172 | [Miscellaneous](docs/miscellaneous.md) | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | [take U forward](https://www.youtube.com/watch?v=ACzkVtewUYA) |  |
+| 173 | [Miscellaneous](docs/miscellaneous.md) | [Accounts Merge](https://leetcode.com/problems/accounts-merge/) | Medium | [NeetCodeIO](https://www.youtube.com/watch?v=6st4IxEF-90) |  |
+| 174 | [Miscellaneous](docs/miscellaneous.md) | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) (NC150) | Medium | [NeetCodeIO](https://www.youtube.com/watch?v=1lNK80tOTfc) |  |
+| 175 | [Miscellaneous](docs/miscellaneous.md) | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=f7JOBJIC-NA) |  |
+| 176 | [Miscellaneous](docs/miscellaneous.md) | [Happy Number](https://leetcode.com/problems/happy-number/) (NC150) | Easy | [Happy Number](https://www.youtube.com/watch?v=ljz85bxOYJ0) |  |
+| 177 | [Miscellaneous](docs/miscellaneous.md) | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=HAgLH58IgJQ) |  |
+| 178 | [Miscellaneous](docs/miscellaneous.md) | [Plus One](https://leetcode.com/problems/plus-one/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=jIaA8boiG1s) |  |
+| 179 | [Miscellaneous](docs/miscellaneous.md) | [Pow(x, n)](https://leetcode.com/problems/powx-n/) (NC150) | Medium | [Pow(x, n)](https://www.youtube.com/watch?v=g9YQyYi4IQQ) |  |
+| 180 | [Miscellaneous](docs/miscellaneous.md) | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=1vZswirL8Y8) |  |
 
 ## Notes
 

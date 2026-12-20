@@ -1,8 +1,9 @@
 # High-Priority Interview Revision List
 
 This is a selective, cross-category checklist for commonly asked problems
-that look similar by wording or input but need different approaches. The master
-question list is unchanged. Read the cue, then open the problem and solve it.
+that look similar by wording or input but need different approaches. This
+checklist is separate from the numbered master list. Read the cue, then open
+the problem and solve it.
 
 Each problem has its own row with difficulty, a recall cue, a YouTube link, and
 a local file when one exists. A linked file may be an unfinished practice

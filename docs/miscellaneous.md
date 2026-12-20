@@ -36,42 +36,32 @@ among those used least often.
 | --- | --- | ---: | ---: | --- | --- |
 | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | O(1) expected per operation | O(capacity) | [NeetCodeIO](https://www.youtube.com/watch?v=bLEIHn-DgoA) |  |
 
-## 3. Per-message time tracking
+## 3. Rate limiting and time-window questions
 
-**Use it when:** Repeated messages should be accepted only after a minimum
-interval, with each message tracked independently.
+These approaches solve related but different problems. The examples below are
+supplemental practice, not additions to the numbered problem list.
 
-Remember the last accepted timestamp for each message. Accept it only when the
-minimum interval has elapsed; otherwise reject it without updating the
-timestamp.
+| Approach | How it works | Best fit | Local example |
+| --- | --- | --- | --- |
+| Per-message cooldown | Store the last accepted time for each message. | A message can be logged only once per cooldown interval. | [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) |
+| Sliding-window log | Keep accepted request timestamps in a queue per client; expire timestamps outside the rolling window. | Enforce at most N requests in any rolling T seconds. | [Sliding-window implementation](../practice/sliding_window_rate_limiter.py) |
+| Token bucket | Refill tokens over time up to a capacity; consume one token per accepted request. | Control sustained rate while allowing bursts up to the bucket capacity. | [Token-bucket implementation](../practice/token_bucket_rate_limiter.py) |
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) | Easy | O(1) expected per request | O(u) | [Cracking FAANG](https://www.youtube.com/watch?v=A31NcxUuuU4) |  |
+The sliding-window log gives an exact rolling-window limit, while the token
+bucket uses constant state and allows a different traffic pattern. They are
+not interchangeable. `u` is the number of distinct messages tracked by the
+Logger Rate Limiter.
 
-`u` is the number of distinct messages seen.
+### Related interview questions
 
-## 4. Rate-limiter middleware design
+| Problem | Connection |
+| --- | --- |
+| [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) (Easy) | Per-message cooldown using last-accepted timestamps. |
+| [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) (Easy) | Count calls in a rolling time window using a queue. |
+| [Design Hit Counter](https://leetcode.com/problems/design-hit-counter/) (Medium) | Count hits in a fixed recent-time window; see [local implementation](../practice/hit_counter.py). |
+| [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) (Easy) | A related FIFO data-structure exercise, not a rate limiter; see [guide and code](stacks.md#6-implementing-one-structure-using-another). |
 
-**Use it when:** A service must limit request frequency per client or key, and
-the policy, storage, concurrency, and response behavior must be designed.
-
-Clarify the policy (for example, fixed window, sliding window, or token bucket),
-the key used to identify a client, and the expected response before designing
-the middleware. Consider concurrency, clock behavior, storage, and whether
-limits are shared across service instances.
-
-| Practice problem | Difficulty | Time | Extra space | Solution video | Local file |
-| --- | --- | --- | --- | --- | --- |
-| [Custom Rate Limiter Middleware (API-style)](#custom-rate-limiter-middleware) | Hard | Depends on the selected policy | Depends on the key and storage model | [Shubh Patel](https://www.youtube.com/watch?v=7y0KWxaUn-E) |  |
-
-### Custom Rate Limiter Middleware
-
-Use this as an open-ended design exercise: specify the request/response
-contract, choose and justify a rate-limiting policy, then describe its state
-model and how it behaves under concurrent requests.
-
-## 5. Insert, exact search, and prefix search
+## 4. Insert, exact search, and prefix search
 
 **Use it when:** A changing dictionary needs insertion, exact-word lookup, and
 prefix lookup across many words.
@@ -103,7 +93,7 @@ node.is_word = True
 
 `S` is the total number of characters inserted; `L` is the query length.
 
-## 6. Wildcard search
+## 5. Wildcard search
 
 **Use it when:** A trie lookup pattern includes characters that can match
 multiple possible letters, such as `.` matching any one letter.
@@ -128,7 +118,7 @@ def search(node, pattern, index):
 | --- | --- | ---: | ---: | --- | --- |
 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) (NC150) | Medium | O(26^L) worst-case search | O(S) | [Design Add and Search Words with Trie DFS](https://www.youtube.com/watch?v=BTf05gs_8iU) | [Code](../practice/design_add_and_search_words_data_structure.py) |
 
-## 7. Connectivity and component merging
+## 6. Connectivity and component merging
 
 **Use it when:** Connectivity queries arrive as edges are added, and you need
 to merge or compare connected components efficiently.
@@ -167,7 +157,7 @@ def union(a, b):
 
 `E` is the total number of email entries.
 
-## 8. Cycle detection and minimum spanning trees
+## 7. Cycle detection and minimum spanning trees
 
 **Use it when:** You need to detect whether an undirected edge joins already
 connected vertices, especially while building a minimum spanning tree.
@@ -191,7 +181,7 @@ The tree is complete after accepting `n - 1` edges.
 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) (NC150) | Medium | O(n * alpha(n)) | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=1lNK80tOTfc) |  |
 | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) (NC150) | Medium | O(n^2) with Prim; O(n^2 log n) with Kruskal | O(n) with Prim; O(n^2) with Kruskal | [NeetCode](https://www.youtube.com/watch?v=f7JOBJIC-NA) |  |
 
-## 9. Number properties and cycles
+## 8. Number properties and cycles
 
 **Use it when:** Repeatedly transforming a number may revisit a previous value,
 or the task asks about its digit-based properties.
@@ -226,7 +216,7 @@ reversed_value *= sign
 return reversed_value if -(2**31) <= reversed_value < 2**31 else 0
 ```
 
-## 10. Arithmetic and exponentiation
+## 9. Arithmetic and exponentiation
 
 **Use it when:** The task involves decimal carry operations or a large
 exponent, where repeated multiplication would be too slow.
