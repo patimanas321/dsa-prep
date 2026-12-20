@@ -7,6 +7,9 @@ bounds exclude returned output.
 
 ## 1. Top-down memoization and bottom-up tabulation
 
+**Use it when:** Different choices lead to the same smaller states, and each
+state's answer can be reused to build the final answer.
+
 Start with a recursive state. Memoization caches its result; tabulation computes
 the same states in dependency order.
 
@@ -26,6 +29,9 @@ Before creating a table, list the values that change between recursive calls;
 those values determine the DP dimensions.
 
 ## 2. One-dimensional DP
+
+**Use it when:** The answer at each position depends on a small number of
+previous positions, such as counting ways or minimizing cost.
 
 Use one index when the subproblem is determined by one position. If the current
 state depends only on a few previous states, keep just those values.
@@ -47,11 +53,14 @@ for value in values:
 | [House Robber](https://leetcode.com/problems/house-robber/) (NC150) | Medium | O(n) | O(1) | [House Robber](https://www.youtube.com/watch?v=73r3KWiEvyk) |  |
 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=rWAJCfYYOvM) |  |
 | [Coin Change](https://leetcode.com/problems/coin-change/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [NeetCode](https://www.youtube.com/watch?v=H9bfqozjoqs) | [Code](../practice/coin_change.py) |
-| [Decode Ways](https://leetcode.com/problems/decode-ways/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=6aEyTjOwlJU) |  |
+| [Decode Ways](https://leetcode.com/problems/decode-ways/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=6aEyTjOwlJU) | [Code](../practice/decode_ways.py) |
 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=lXVy6YWFcRM) |  |
-| [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) (NC150) | Medium | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=cjWnW0hdF1Y) |  |
+| [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) (NC150) | Medium | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=cjWnW0hdF1Y) | [Code](../practice/longest_increasing_subsequence.py) |
 
 ## 3. Grid DP
+
+**Use it when:** You count paths or optimize a cost while moving through a grid
+with transitions from neighboring cells.
 
 Use one state per cell. Each cell's value is combined from its allowed
 predecessor cells; process rows and columns in dependency order.
@@ -80,6 +89,9 @@ for row in range(rows):
 
 ## 4. Knapsack and subset-sum DP
 
+**Use it when:** You choose items to reach a target or stay within a capacity,
+and choices have limits on how often they can be used.
+
 Track which totals are achievable. For 0/1 choices, iterate totals downward so
 each input item is used at most once.
 
@@ -98,6 +110,9 @@ for value in values:
 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) (NC150) | Medium | O(n * target) | O(target) | [NeetCode](https://www.youtube.com/watch?v=IsvocB5BJhw) |  |
 
 ## 5. DP on strings and subsequences
+
+**Use it when:** A string problem asks about segmentation, subsequences, edits,
+or matches whose answers depend on positions in one or two strings.
 
 String DP often needs one index per string. Define what each prefix or suffix
 means, then write transitions for matching and non-matching characters.

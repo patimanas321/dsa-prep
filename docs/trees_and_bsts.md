@@ -8,6 +8,9 @@ returned output.
 
 ## 1. Recursive DFS
 
+**Use it when:** The answer for a node can be built from answers for its
+children, such as subtree properties or root-to-leaf paths.
+
 Use a base case for an empty node, solve the child subproblems, then combine
 their results at the current node.
 
@@ -37,6 +40,9 @@ def dfs(node):
 
 ## 2. Level-order BFS
 
+**Use it when:** The problem asks for nodes or values by depth, or for the
+shortest path in an unweighted tree.
+
 Use a queue to process all nodes at one depth before moving to the next.
 
 - Video: [Binary Tree Level Order Traversal](https://www.youtube.com/watch?v=6ZnyEApgFYg) — NeetCode
@@ -61,6 +67,9 @@ while queue:
 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) (NC150) | Medium | O(n) | O(w), excluding output | [NeetCode](https://www.youtube.com/watch?v=d4zLyf32e3I) |  |
 
 ## 3. Use BST ordering
+
+**Use it when:** The tree is a valid BST and comparisons can rule out one
+entire subtree while searching or validating.
 
 Compare the target with the current value and continue into only the branch
 that can contain it.

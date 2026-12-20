@@ -6,6 +6,9 @@ results; extra-space bounds exclude returned output.
 
 ## 1. Reachability and range expansion
 
+**Use it when:** Each move extends the farthest reachable position, and you
+need to determine reachability or the fewest range-expanding moves.
+
 Track the farthest position reachable so far. For minimum jumps, process one
 reachable range at a time and extend the next range.
 
@@ -39,6 +42,9 @@ return jumps
 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=dJ7sWiOoK7g) |  |
 
 ## 2. Greedy choices with a scan
+
+**Use it when:** A locally optimal choice or reset appears sufficient, and you
+can prove it never rules out a better global answer.
 
 Track a compact state, such as a running minimum or balance, and prove that a
 local choice or reset cannot block a better answer.

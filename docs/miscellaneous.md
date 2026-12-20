@@ -9,6 +9,9 @@ returned output.
 
 ## 1. Binary search on a partition
 
+**Use it when:** You need a median or order statistic from two sorted arrays
+without merging them.
+
 For two sorted arrays, binary-search a partition in the smaller array. Choose
 the matching partition in the other array so the left side contains half the
 values; adjust until both left-side maxima are no greater than the right-side
@@ -22,6 +25,9 @@ minima.
 
 ## 2. Frequency-aware cache eviction
 
+**Use it when:** A cache must evict the least-frequently used key and break
+frequency ties by recency, with fast get and put operations.
+
 LFU eviction needs both a key-to-node map and frequency-to-recency lists.
 Track the minimum frequency so eviction removes the least-recently-used key
 among those used least often.
@@ -31,6 +37,9 @@ among those used least often.
 | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | O(1) expected per operation | O(capacity) | [NeetCodeIO](https://www.youtube.com/watch?v=bLEIHn-DgoA) |  |
 
 ## 3. Per-message time tracking
+
+**Use it when:** Repeated messages should be accepted only after a minimum
+interval, with each message tracked independently.
 
 Remember the last accepted timestamp for each message. Accept it only when the
 minimum interval has elapsed; otherwise reject it without updating the
@@ -43,6 +52,9 @@ timestamp.
 `u` is the number of distinct messages seen.
 
 ## 4. Rate-limiter middleware design
+
+**Use it when:** A service must limit request frequency per client or key, and
+the policy, storage, concurrency, and response behavior must be designed.
 
 Clarify the policy (for example, fixed window, sliding window, or token bucket),
 the key used to identify a client, and the expected response before designing
@@ -60,6 +72,9 @@ contract, choose and justify a rate-limiting policy, then describe its state
 model and how it behaves under concurrent requests.
 
 ## 5. Insert, exact search, and prefix search
+
+**Use it when:** A changing dictionary needs insertion, exact-word lookup, and
+prefix lookup across many words.
 
 A trie (prefix tree) stores words by shared prefixes. Follow or create one
 child per character, and mark the final node as a complete word so a prefix is
@@ -90,6 +105,9 @@ node.is_word = True
 
 ## 6. Wildcard search
 
+**Use it when:** A trie lookup pattern includes characters that can match
+multiple possible letters, such as `.` matching any one letter.
+
 When a pattern character can match many children, recursively explore those
 branches and stop when one completes the pattern.
 
@@ -111,6 +129,9 @@ def search(node, pattern, index):
 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) (NC150) | Medium | O(26^L) worst-case search | O(S) | [Design Add and Search Words with Trie DFS](https://www.youtube.com/watch?v=BTf05gs_8iU) | [Code](../practice/design_add_and_search_words_data_structure.py) |
 
 ## 7. Connectivity and component merging
+
+**Use it when:** Connectivity queries arrive as edges are added, and you need
+to merge or compare connected components efficiently.
 
 Union-Find keeps track of connected components as pairs of items are joined.
 With path compression and union by size or rank, operations are nearly
@@ -148,6 +169,9 @@ def union(a, b):
 
 ## 8. Cycle detection and minimum spanning trees
 
+**Use it when:** You need to detect whether an undirected edge joins already
+connected vertices, especially while building a minimum spanning tree.
+
 In an undirected graph, an edge whose endpoints already have the same
 representative creates a cycle. Kruskal's algorithm uses this check while
 processing edges from lowest weight to highest.
@@ -168,6 +192,9 @@ The tree is complete after accepting `n - 1` edges.
 | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) (NC150) | Medium | O(n^2) with Prim; O(n^2 log n) with Kruskal | O(n) with Prim; O(n^2) with Kruskal | [NeetCode](https://www.youtube.com/watch?v=f7JOBJIC-NA) |  |
 
 ## 9. Number properties and cycles
+
+**Use it when:** Repeatedly transforming a number may revisit a previous value,
+or the task asks about its digit-based properties.
 
 For iterative number transforms, detect cycles with a set or use Floyd's
 slow/fast-pointer method to keep extra space constant.
@@ -200,6 +227,9 @@ return reversed_value if -(2**31) <= reversed_value < 2**31 else 0
 ```
 
 ## 10. Arithmetic and exponentiation
+
+**Use it when:** The task involves decimal carry operations or a large
+exponent, where repeated multiplication would be too slow.
 
 Process digits from right to left when carrying, and use exponentiation by
 squaring to reduce the number of multiplications.

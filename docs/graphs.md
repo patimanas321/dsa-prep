@@ -8,6 +8,9 @@ returned output.
 
 ## 1. Adjacency lists with DFS or BFS
 
+**Use it when:** The input is a network and you need to explore reachability,
+connected components, or shortest paths in an unweighted graph.
+
 Store neighbors for each node. Mark nodes visited when adding them to a stack
 or queue so they are not processed repeatedly.
 For an undirected graph, add each edge in both directions.
@@ -49,6 +52,9 @@ For Word Ladder, `N` is the number of words and `L` is their length.
 
 ## 2. Topological ordering with Kahn's algorithm
 
+**Use it when:** Tasks have prerequisite relationships and you need a valid
+execution order or to detect circular dependencies.
+
 For a directed acyclic graph, repeatedly take nodes with indegree zero and
 remove their outgoing edges. If not all nodes are processed, a cycle exists.
 
@@ -74,6 +80,9 @@ while queue:
 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) (NC150) | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=Akt3glAwyfY) | [Code](../practice/topological_sort.py) |
 
 ## 3. Dijkstra's algorithm
+
+**Use it when:** You need shortest paths from a source and every edge weight is
+nonnegative.
 
 For nonnegative edge weights, use a min-heap to process the unvisited node
 with the smallest known distance.
@@ -105,6 +114,9 @@ while heap:
 Do not use Dijkstra when edges can have negative weights.
 
 ## 4. Bounded shortest paths with Bellman-Ford
+
+**Use it when:** You need shortest paths with negative edge weights or a limit
+on the number of edges or stops in a path.
 
 When a path may use at most a fixed number of edges, relax all edges once per
 round using a snapshot of the previous distances.

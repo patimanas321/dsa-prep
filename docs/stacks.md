@@ -13,6 +13,9 @@ operation.
 
 ## 1. Matching and nested structures
 
+**Use it when:** Symbols or operations must be matched in last-opened,
+first-closed order, as with balanced delimiters or nested structures.
+
 Push an expected closing symbol or opening position, then pop when a matching
 pair is completed.
 
@@ -44,6 +47,9 @@ length.
 
 ## 2. Monotonic stack
 
+**Use it when:** Each item needs its next greater or smaller value, and newer
+items can resolve earlier items that have not found a boundary yet.
+
 Keep values or indices in increasing or decreasing order. Pop entries when a
 new value resolves the next-greater or next-smaller question for them.
 
@@ -71,6 +77,9 @@ Reverse the comparison for next-smaller problems.
 | [Car Fleet](https://leetcode.com/problems/car-fleet/) (NC150) | Medium | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=Pr6T-3yB9RM) |  |
 
 ## 3. Boundaries and histogram problems
+
+**Use it when:** A value's contribution or rectangle width extends until a
+nearest smaller or greater element blocks it.
 
 Use a monotonic stack to find the nearest smaller or greater boundary for each
 element, then calculate its contribution over a range.
@@ -100,6 +109,9 @@ for right in range(len(heights) + 1):
 
 ## 4. Expression evaluation
 
+**Use it when:** Tokens must be evaluated in a defined order, such as postfix
+expressions or operators with precedence.
+
 Use a stack to hold operands or operators while respecting evaluation order.
 
 - Video: [Evaluate Reverse Polish Notation](https://www.youtube.com/watch?v=iu0082c4HDE) — NeetCode
@@ -126,6 +138,9 @@ answer = stack[-1]
 
 ## 5. Stack with auxiliary state
 
+**Use it when:** A stack must support an extra query, such as retrieving its
+minimum or maximum, in O(1).
+
 Store extra information alongside stack values so operations such as retrieving
 the current minimum stay constant-time.
 
@@ -150,6 +165,9 @@ def get_min():
 | [Design a Stack With Increment Operation](https://leetcode.com/problems/design-a-stack-with-increment-operation/) | Medium | O(1) amortized per operation | O(n) | [NeetCoders](https://www.youtube.com/watch?v=riiRy5YdjVA) |  |
 
 ## 6. Implementing one structure using another
+
+**Use it when:** A problem requires queue or stack behavior but only provides
+the other structure's operations.
 
 Use two stacks to provide queue behavior, or a queue to provide stack behavior.
 

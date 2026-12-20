@@ -7,6 +7,9 @@ returned output.
 
 ## 1. FIFO queues for streams and level-order traversal
 
+**Use it when:** Items must be processed in arrival order, or a graph or tree
+must be explored breadth-first, one level at a time.
+
 Process items in the order they arrive. Queues are also the standard structure
 for breadth-first search (BFS), which explores one level at a time.
 
@@ -32,6 +35,9 @@ while queue:
 | [Design Hit Counter](https://leetcode.com/problems/design-hit-counter/) | Medium | O(1) amortized per call | O(300) for the fixed window | [Cracking FAANG](https://www.youtube.com/watch?v=MKihMUdG3O8) | [Code](../practice/hit_counter.py) |
 
 ## 2. Monotonic deque
+
+**Use it when:** You need a minimum or maximum for each sliding window while
+values expire from the window.
 
 Keep candidate indices in increasing or decreasing value order. Remove expired
 indices from the front and dominated candidates from the back.

@@ -6,6 +6,9 @@ work to produce results; extra-space bounds exclude returned output.
 
 ## 1. XOR for paired values
 
+**Use it when:** Values cancel in pairs under XOR, leaving a unique or
+unpaired value to identify.
+
 Because `x ^ x == 0` and `x ^ 0 == x`, XORing all values leaves the one value
 that appears only once.
 
@@ -22,6 +25,9 @@ for value in nums:
 | [Single Number](https://leetcode.com/problems/single-number/) (NC150) | Easy | O(n) | O(1) | [Single Number](https://www.youtube.com/watch?v=qMPX1AOa83k) |  |
 
 ## 2. Read and transform bits
+
+**Use it when:** The task asks about individual bits, bit flags, or fixed-width
+integer representations.
 
 Use shifts and masks to inspect one bit at a time. For fixed-width problems,
 process exactly the specified number of bits.

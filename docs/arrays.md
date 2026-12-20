@@ -13,6 +13,9 @@ problems, Python's sorting implementation may use O(n) temporary space.
 
 ## 1. Hashing and frequency maps
 
+**Use it when:** A one-pass membership or count lookup can replace repeated
+searches, such as detecting duplicates or matching values.
+
 Use a set or dictionary to remember values or counts, often reducing repeated
 searches to one pass.
 
@@ -30,6 +33,9 @@ For focused practice on hash-map and set patterns, see
 [Hash Maps and Sets](hash_maps_and_sets.md).
 
 ## 2. Two pointers
+
+**Use it when:** The input is sorted or two ends of a range can move toward each
+other to find a pair, partition, or valid range.
 
 Move two indices through the array to find pairs or maintain a range. This is
 especially useful with sorted input.
@@ -59,6 +65,9 @@ For other problems, change the condition that decides which pointer moves.
 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=UuiTKBwPgAo) | [Code](../practice/container_with_most_water.py) |
 
 ## 3. Sliding window
+
+**Use it when:** The target is a contiguous subarray and a window's validity can
+be maintained as its endpoints move.
 
 Maintain a contiguous range. Use a fixed window for an exact size; use a
 variable window when the problem's conditions let you expand or shrink it
@@ -100,6 +109,9 @@ template needs a condition that makes expanding and shrinking safe.
 
 ## 4. Prefix and suffix accumulations
 
+**Use it when:** Range queries or per-index answers need accumulated
+contributions from elements before or after that index.
+
 Precompute or maintain cumulative values to answer range questions or combine
 the contribution from each side of an index.
 
@@ -139,6 +151,9 @@ The local solution uses two pointers and O(1) extra space.
 
 ## 5. Kadane's algorithm
 
+**Use it when:** You need the best-sum contiguous subarray of variable length,
+and negative values mean a sliding window cannot be shrunk by a simple rule.
+
 Track the best-sum subarray ending at the current position; discard a negative
 running prefix when it cannot help a future subarray.
 
@@ -155,11 +170,14 @@ for value in nums[1:]:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) (NC150) | Medium | O(n) | O(1) | [Maximum Subarray](https://www.youtube.com/watch?v=5WZl3MMT0Eg) |  |
+| [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) (NC150) | Medium | O(n) | O(1) | [Maximum Subarray](https://www.youtube.com/watch?v=5WZl3MMT0Eg) | [Code](../practice/maximum_subarray.py) |
 | [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | O(n) | O(1) | [NeetCodeIO](https://www.youtube.com/watch?v=fxT9KjakYPM) |  |
 | [Maximum Subarray Sum with One Deletion](https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/) | Medium | O(n) | O(1) | [Cracking FAANG](https://www.youtube.com/watch?v=fTkkeDvqeIo) |  |
 
 ## 6. Binary search
+
+**Use it when:** The input is sorted or a yes/no feasibility test changes
+monotonically, so half the candidates can be discarded each step.
 
 Use the sorted order, or a monotonic yes/no condition, to discard half of the
 remaining search space at each step.
@@ -196,6 +214,9 @@ is for `get`, which binary-searches that key's sorted timestamps.
 
 ## 7. Sorting and intervals
 
+**Use it when:** The task involves overlapping ranges or selecting compatible
+intervals, and sorting makes neighboring decisions sufficient.
+
 Sort intervals by their start or end, then scan once to merge overlaps or
 select non-overlapping ranges.
 
@@ -221,6 +242,9 @@ for start, end in sorted(intervals):
 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) (NC150) | Medium | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=FdzJmTCVyJU) | [Code](../practice/meeting_rooms_ii.py) |
 
 ## 8. Matrix traversal
+
+**Use it when:** A matrix must be visited or transformed in a required order,
+such as by rows, diagonals, layers, or boundaries.
 
 Treat rows and columns as boundaries. Update those boundaries as you traverse
 or transform the matrix.
@@ -266,6 +290,9 @@ def spiral_order(matrix):
 
 ## 9. Cyclic sort and index placement
 
+**Use it when:** Values belong to a small range tied to the array length, and
+you need missing or duplicate values with little extra space.
+
 When values are constrained to a range related to the array length, place each
 value at its matching index to find missing or duplicate values.
 
@@ -290,6 +317,9 @@ while i < len(nums):
 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | O(n) | O(1), modifying input | [NeetCode](https://www.youtube.com/watch?v=8g78yfzMlao) |  |
 
 ## 10. In-place permutation
+
+**Use it when:** You need the next or previous lexicographic arrangement of the
+same elements without allocating another array.
 
 Find the rightmost position that can be increased, swap it with the next
 larger suffix value, then reverse the suffix into ascending order.

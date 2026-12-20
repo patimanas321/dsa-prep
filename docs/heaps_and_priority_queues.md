@@ -7,6 +7,9 @@ bounds exclude returned output. The tables describe the heap-based approach.
 
 ## 1. Keep the best K candidates
 
+**Use it when:** You need the largest or smallest K items without fully sorting
+all candidates, especially in a stream.
+
 Maintain a heap of at most K items. The root is the candidate to remove when a
 better item arrives.
 
@@ -40,6 +43,9 @@ O(n) space. For Task Scheduler, `c` is the number of distinct task types.
 
 ## 2. Two heaps for a changing median
 
+**Use it when:** Values arrive over time and you need the median after each
+insertion.
+
 Keep the lower half in a max-heap and the upper half in a min-heap. Balance
 their sizes so their roots give the middle value(s).
 
@@ -62,6 +68,9 @@ if len(upper) > len(lower):
 | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) (NC150) | Hard | O(log n) per add; O(1) per median | O(n) | [Find Median from Data Stream](https://www.youtube.com/watch?v=itmhHWaHupI) | [Code](../practice/median_finder.py) |
 
 ## 3. K-way merge
+
+**Use it when:** Several already-sorted sequences must be combined into one
+sorted sequence without scanning every source at each step.
 
 Put the first unprocessed item from each sorted source into a min-heap. Each
 pop gives the next globally smallest item; then add the next item from that

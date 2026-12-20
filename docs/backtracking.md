@@ -9,6 +9,9 @@ exclude returned output.
 
 ## 1. Subsets and combinations
 
+**Use it when:** You need to explore possible selections where order does not
+matter, often with a target size or sum.
+
 Advance the start index after choosing an item to avoid generating the same
 combination in a different order.
 
@@ -36,6 +39,9 @@ reuse or skip the current candidate according to the problem's rules.
 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) (NC150) | Medium | O(2^n) worst case | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=FOyRpNUSFeA) |  |
 
 ## 2. Permutations and constrained construction
+
+**Use it when:** The order of choices matters, or a solution is built step by
+step under constraints that can prune partial candidates.
 
 Track which choices are already used when order matters. Prune a branch as
 soon as its partial solution cannot meet the constraints.
@@ -66,6 +72,9 @@ def search(path, used):
 `C_n` is the nth Catalan number, the number of valid parenthesis strings.
 
 ## 3. Backtracking over grids and strings
+
+**Use it when:** You search for a valid path or arrangement by making local
+choices, with some positions unavailable for reuse along that path.
 
 Build a path one step at a time, mark the current choice as visited, and undo
 that mark when returning so other paths can use the cell.

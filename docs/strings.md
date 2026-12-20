@@ -13,6 +13,9 @@ dictionary characters.
 
 ## 1. Character counts and signatures
 
+**Use it when:** Strings must be compared or grouped by their character
+multiset, regardless of character order.
+
 Count characters or build a canonical key to group strings that have the same
 contents, such as anagrams.
 
@@ -36,6 +39,9 @@ For grouping strings by a canonical character-count key, see the
 [Hash Maps and Sets](hash_maps_and_sets.md) guide.
 
 ## 2. Two pointers and palindrome checks
+
+**Use it when:** You compare characters from both ends, often to verify a
+palindrome or apply rules that skip characters.
 
 Compare characters from opposite ends, or skip characters according to the
 problem's rules.
@@ -63,6 +69,9 @@ or `right - 1`.
 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=JrxRYBwG6EI) |  |
 
 ## 3. Sliding window
+
+**Use it when:** You need a contiguous substring satisfying a condition that
+can be tracked with counts or membership as the window moves.
 
 Maintain a substring while tracking character counts or membership. Move the
 left edge when the current window violates the required condition.
@@ -92,6 +101,9 @@ The window state and invalidity condition depend on the problem.
 
 ## 4. Expand around center
 
+**Use it when:** You need palindromic substrings and can treat each character
+or gap as a possible center.
+
 For palindrome substrings, expand outward from each character and each gap
 between characters.
 
@@ -117,6 +129,9 @@ for center in range(len(s)):
 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) (NC150) | Medium | O(n^2) | O(1) | [NeetCode](https://www.youtube.com/watch?v=4RACzI5-du8) |  |
 
 ## 5. String matching and KMP
+
+**Use it when:** You need to find a pattern in text efficiently, especially
+when partial matches can share reusable prefixes.
 
 Use a prefix table to avoid rechecking characters after a partial match fails.
 
@@ -159,6 +174,9 @@ return -1
 
 ## 6. Tries and prefixes
 
+**Use it when:** Many words share prefixes and operations include prefix
+queries, dictionary lookup, or incremental word insertion.
+
 A trie shares common prefixes between words and supports efficient prefix
 searches.
 
@@ -183,6 +201,9 @@ For trie operations and wildcard search, see
 Grid backtracking practice is in [Backtracking](backtracking.md).
 
 ## 7. Dynamic programming on strings
+
+**Use it when:** A string task asks whether a string can be segmented, or asks
+for an optimal/counting result over subsequences or edits.
 
 Define states over one or two string positions to solve segmentation,
 subsequence, or edit problems.
@@ -217,6 +238,9 @@ the local Word Break solution), see
 [Dynamic Programming](dynamic_programming.md).
 
 ## 8. Length-prefixed encoding
+
+**Use it when:** You must serialize multiple arbitrary strings unambiguously,
+even when the strings contain delimiter characters.
 
 Prefix each string with its length and a delimiter. Length prefixes allow the
 decoder to distinguish delimiters inside the original strings.

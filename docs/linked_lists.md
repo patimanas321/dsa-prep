@@ -7,6 +7,9 @@ returned output.
 
 ## 1. Reverse links with three pointers
 
+**Use it when:** You need to reverse a whole list or a section in place while
+preserving access to the unprocessed nodes.
+
 Keep the previous, current, and next nodes so rewiring does not lose the
 unvisited suffix.
 
@@ -29,6 +32,9 @@ new_head = previous
 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=RF_M9tX4Eag) |  |
 
 ## 2. Fast and slow pointers
+
+**Use it when:** You need a midpoint or cycle information without storing
+visited nodes.
 
 Move pointers at different speeds to find a midpoint or detect a cycle without
 storing visited nodes.
@@ -53,6 +59,9 @@ For Find the Duplicate Number, treat each array value as the next index in an
 implicit linked list; Floyd's cycle detection finds the repeated value.
 
 ## 3. Dummy nodes and list merging
+
+**Use it when:** The result head may change, or you need to merge sorted lists
+by relinking their existing nodes.
 
 A sentinel node simplifies edge cases when the result head may change. Reuse
 nodes as you merge sorted lists.
@@ -80,6 +89,9 @@ return dummy.next
 
 ## 4. Weaving nodes to copy a list with random pointers
 
+**Use it when:** You must clone a linked structure with arbitrary cross-links
+and want to avoid a separate node-to-copy map.
+
 Interleave each copied node after its original, assign copied random pointers
 through the adjacent originals, then split the two lists apart.
 
@@ -100,6 +112,9 @@ split the interleaved nodes into the original and copied lists
 In the Add Two Numbers row above, `n` and `m` are the two list lengths.
 
 ## 5. Doubly linked list plus hash map
+
+**Use it when:** Operations need both O(1) lookup by key and O(1) movement or
+removal of a node, as in an LRU cache.
 
 Use the map to find a node by key and the doubly linked list to move or remove
 it in O(1).
