@@ -22,14 +22,28 @@ the same states in dependency order.
 
 - Video: [Dynamic Programming Introduction](https://www.youtube.com/watch?v=nqowUJzG-iM) — Aditya Verma
 
-```python
-from functools import cache
+For example, the memoized Stock Cooldown solution caches each day and
+holding state:
 
-@cache
-def solve(state):
-    if is_base_case(state):
-        return base_value
-    return combine(solve(next_state) for next_state in transitions(state))
+```python
+from functools import lru_cache
+
+def maxProfitRecursiveMemoized(self, prices: list[int]) -> int:
+    @lru_cache(maxsize=None)
+    def recurse(i: int, holding: bool) -> int:
+        if i >= len(prices):
+            return 0
+
+        wait = recurse(i + 1, holding)
+
+        if holding:
+            sell = prices[i] + recurse(i + 2, False)
+            return max(wait, sell)
+        else:
+            buy = -prices[i] + recurse(i + 1, True)
+            return max(wait, buy)
+
+    return recurse(0, False)
 ```
 
 Before creating a table, list the values that change between recursive calls;
@@ -46,12 +60,20 @@ state depends only on a few previous states, keep just those values.
 
 - Video: [House Robber](https://www.youtube.com/watch?v=73r3KWiEvyk) — NeetCode
 
+For example, the constant-space Climbing Stairs implementation keeps the
+previous two answers:
+
 ```python
-previous_two = base_two
-previous_one = base_one
-for value in values:
-    current = transition(value, previous_one, previous_two)
-    previous_two, previous_one = previous_one, current
+def climbStairsOptimized(self, n: int) -> int:
+    prev2 = 1
+    prev1 = 1
+
+    for i in range(2, n + 1):
+        current = prev1 + prev2
+        prev2 = prev1
+        prev1 = current
+
+    return prev1
 ```
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
@@ -80,12 +102,22 @@ used at most once.
 
 - Video: [0/1 Knapsack: Top-Down DP](https://www.youtube.com/watch?v=ntCGbPMeqgg) — Aditya Verma
 
+For example, the 1D Subset Sum implementation explicitly chooses whether to
+take or skip each number:
+
 ```python
-possible = [False] * (target + 1)
-possible[0] = True
-for value in values:
-    for total in range(target, value - 1, -1):
-        possible[total] |= possible[total - value]
+def isSubsetSum(self, arr: list[int], target: int) -> bool:
+    dp = [False] * (target + 1)
+    dp[0] = True
+
+    for num in arr:
+        # Go backwards so this number cannot be used more than once.
+        for t in range(target, num - 1, -1):
+            skip = dp[t]
+            take = dp[t - num]
+            dp[t] = take or skip
+
+    return dp[target]
 ```
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
@@ -109,22 +141,28 @@ with transitions from neighboring cells.
 
 Use one state per cell. Each cell's value is combined from its allowed
 predecessor cells; process rows and columns in dependency order.
-The rolling-array version below uses O(cols) space; use the shorter grid
-dimension for the array when the recurrence allows it.
+The local grid solutions use 2D tables. A rolling array can reduce space;
+use the shorter grid dimension when the recurrence allows it.
 
 - Video: [Unique Paths](https://www.youtube.com/watch?v=IlEsdxuD4lY) — NeetCode
 
+The local Unique Paths implementation uses a padded grid:
+
 ```python
-dp = [unreachable] * cols
-for row in range(rows):
-    for col in range(cols):
-        if row == 0 and col == 0:
-            dp[col] = base_value
-        else:
-            from_above = dp[col]
-            from_left = dp[col - 1] if col > 0 else unreachable
-            dp[col] = transition(from_above, from_left, row, col)
+def uniquePaths(self, m: int, n: int) -> int:
+    dp = [[0] * (n + 1) for _ in range(m + 1)]
+    # Seed above the start so dp[1][1] gets one path; dp[1][0] also works.
+    dp[0][1] = 1
+
+    for i in range(1, m + 1):
+        for j in range(1, n + 1):
+            dp[i][j] = dp[i - 1][j] + dp[i][j - 1]
+
+    return dp[m][n]
 ```
+
+This implementation uses O(rows * cols) space; the table lists optimal
+space when using a rolling array.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
@@ -142,6 +180,8 @@ means, then write transitions for matching and non-matching characters.
 
 - Videos: [Longest Common Subsequence](https://www.youtube.com/watch?v=Ua0GhsJSlWM) — NeetCode;
   [LCS Top-Down DP](https://www.youtube.com/watch?v=hR3s9rGlMTU) — Aditya Verma
+
+For illustration, the Longest Common Subsequence recurrence is:
 
 ```text
 if first[i - 1] == second[j - 1]:
