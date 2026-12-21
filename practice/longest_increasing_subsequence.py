@@ -8,6 +8,7 @@ class Solution:
     def lengthOfLISRecursive(self, nums: list[int]) -> int:
         n = len(nums)
 
+        # Find the longest increasing subsequence starting at this index.
         @lru_cache(maxsize=None)
         def recurse(index: int) -> int:
             currMax = 1
@@ -17,16 +18,23 @@ class Solution:
 
             return currMax
 
-        return max((recurse(i) for i in range(n)), default=0)
+        # The longest subsequence can start at any index.
+        longest = 0
+        for i in range(n):
+            longest = max(longest, recurse(i))
+
+        return longest
 
     # Bottom-up DP: O(n^2) time, O(n) space.
     def lengthOfLIS(self, nums: list[int]) -> int:
         n = len(nums)
         dp = [1] * n
 
+        # Work backward so the lengths for later indices are already known.
         for i in range(n - 2, -1, -1):
             for j in range(i + 1, n):
                 if nums[i] < nums[j]:
+                    # Extend the subsequence starting at j with nums[i].
                     dp[i] = max(dp[i], 1 + dp[j])
 
         return max(dp, default=0)
