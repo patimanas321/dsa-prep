@@ -15,7 +15,7 @@ class Solution:
                 
                 dp[i][w] = max(take, skip)
         
-        return dp[n][w]
+        return dp[n][W]
 
 
 if __name__ == "__main__":
