@@ -36,6 +36,13 @@ class Solution:
     def decode(self, s: str) -> Optional[str]:
         return self.mapping.get(s, None)
 
+    def isValid(self, s: str) -> bool:
+        if len(s) == 1:
+            return "1" <= s <= "9"
+        if len(s) == 2:
+            return "10" <= s <= "26" and "0" <= s[1] <= "9"
+        return False
+
     # Recursive
     # def numDecodings(self, s: str) -> int:
     #     n = len(s)
@@ -56,6 +63,7 @@ class Solution:
 
     #     return recurse(0)
 
+    # Use isValid(...) instead of checking decode(...) is not None.
     def numDecodings(self, s: str) -> int:
         n = len(s)
         dp = [0] * (n + 1)
@@ -71,7 +79,6 @@ class Solution:
             dp[i] = ways
 
         return dp[n]
-
 
 def main() -> None:
     examples = (
