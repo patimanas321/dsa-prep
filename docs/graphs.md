@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 1 | 9 | 0 |
+| 1 | 11 | 0 |
 
 Counts and tables cover core practice; related variants and advanced exercises
 are in [optional practice](optional_practice.md).
@@ -116,6 +116,11 @@ while heap:
 | Practice problem | What it asks | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | --- | ---: | ---: | --- | --- |
 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) (NC150) | Find the latest shortest-path arrival time from a source. | Medium | O((V + E) log V) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=EaphyqKU4PQ) |  |
+| [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Minimize the largest height difference along a grid path. | Medium | O(rows * cols * log(rows * cols)) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=XQlxCCx2vI4) |  |
+| [Number of Ways to Arrive at Destination](https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/) | Count the shortest paths to the destination. | Medium | O((V + E) log V) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=VFCzKOH1hnk) |  |
+
+For Minimum Effort, a path's cost is its largest edge rather than a sum.
+For Number of Ways, also track how many paths achieve each shortest distance.
 
 Do not use Dijkstra when edges can have negative weights.
 

@@ -125,7 +125,6 @@ its video explains the related unbounded-array search.
 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=s-VkcjHqkGI) |  |
 | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=9z2BunfoZ5Y) |  |
 | [Word Ladder](https://leetcode.com/problems/word-ladder/) (NC150) | Hard | [NeetCode](https://www.youtube.com/watch?v=h9iTnkgv05E) |  |
-| [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | [NeetCode](https://www.youtube.com/watch?v=XQlxCCx2vI4) |  |
 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=5eIK3zUdYmE) |  |
 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | [Aditya Verma](https://www.youtube.com/watch?v=fYJFjbNhTZg) |  |
 | [Steps by Knight](https://practice.geeksforgeeks.org/problems/steps-by-knight5927/1) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=aS4DwjqfMfI) |  |
