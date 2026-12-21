@@ -43,26 +43,6 @@ class Solution:
             return "10" <= s <= "26" and "0" <= s[1] <= "9"
         return False
 
-    # Recursive
-    # def numDecodings(self, s: str) -> int:
-    #     n = len(s)
-
-    #     @lru_cache(maxsize=None)
-    #     def recurse(i: int) -> int:
-    #         if i == n:
-    #             return 1
-
-    #         ways = 0
-    #         if self.decode(s[i]) is not None:
-    #             ways = recurse(i + 1)
-
-    #         if i + 1 < n and self.decode(s[i:i + 2]) is not None:
-    #             ways = ways + recurse(i + 2)
-
-    #         return ways
-
-    #     return recurse(0)
-
     # Use isValid(...) instead of checking decode(...) is not None.
     def numDecodings(self, s: str) -> int:
         n = len(s)
@@ -79,6 +59,48 @@ class Solution:
             dp[i] = ways
 
         return dp[n]
+
+
+class SolutionOptimal(Solution):
+    # Keep only the previous two counts. Time: O(n), space: O(1).
+    def numDecodings(self, s: str) -> int:
+        prev2 = 0
+        prev1 = 1
+
+        for i in range(1, len(s) + 1):
+            ways = 0
+            if self.decode(s[i - 1]) is not None:
+                ways = prev1
+
+            if i >= 2 and self.decode(s[i - 2: i]) is not None:
+                ways = ways + prev2
+
+            prev2 = prev1
+            prev1 = ways
+
+        return prev1
+
+
+class SolutionRecursive(Solution):
+    def numDecodings(self, s: str) -> int:
+        n = len(s)
+
+        @lru_cache(maxsize=None)
+        def recurse(i: int) -> int:
+            if i == n:
+                return 1
+
+            ways = 0
+            if self.decode(s[i]) is not None:
+                ways = recurse(i + 1)
+
+            if i + 1 < n and self.decode(s[i:i + 2]) is not None:
+                ways = ways + recurse(i + 2)
+
+            return ways
+
+        return recurse(0)
+
 
 def main() -> None:
     examples = (

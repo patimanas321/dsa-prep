@@ -1,6 +1,6 @@
 import unittest
 
-from practice.word_break import Solution
+from practice.word_break import Solution, SolutionRecursive
 
 
 class WordBreakTests(unittest.TestCase):
@@ -21,6 +21,12 @@ class WordBreakTests(unittest.TestCase):
 
     def test_valid_segmentation_does_not_depend_on_first_match(self) -> None:
         self.assertTrue(Solution().wordBreak("aaaaaaa", ["aaaa", "aaa"]))
+
+    def test_recursive_solution(self) -> None:
+        solution = SolutionRecursive()
+        self.assertTrue(solution.wordBreak("leetcode", ["leet", "code"]))
+        self.assertTrue(solution.wordBreak("aaaaaaa", ["aaaa", "aaa"]))
+        self.assertFalse(solution.wordBreak("catsandog", ["cats", "dog", "sand", "and", "cat"]))
 
 
 if __name__ == "__main__":

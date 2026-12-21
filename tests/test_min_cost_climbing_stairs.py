@@ -1,13 +1,13 @@
 import unittest
 
-from practice.min_cost_climbing_stairs import Solution
+from practice.min_cost_climbing_stairs import Solution, SolutionOptimal
 
 
 class MinCostClimbingStairsTests(unittest.TestCase):
     def assert_min_cost(self, cost: list[int], expected: int) -> None:
         solution = Solution()
         self.assertEqual(solution.minCostClimbingStairs(cost), expected)
-        self.assertEqual(solution.minCostClimbingStairsOptimized(cost), expected)
+        self.assertEqual(SolutionOptimal().minCostClimbingStairs(cost), expected)
 
     def test_examples(self) -> None:
         self.assert_min_cost([10, 15, 20], 15)

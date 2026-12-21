@@ -1,13 +1,13 @@
 import unittest
 
-from practice.maximum_product_subarray import Solution
+from practice.maximum_product_subarray import Solution, SolutionOptimal
 
 
 class MaximumProductSubarrayTests(unittest.TestCase):
     def assert_max_product(self, nums: list[int], expected: int) -> None:
         solution = Solution()
         self.assertEqual(solution.maxProduct(nums), expected)
-        self.assertEqual(solution.maxProductDP(nums), expected)
+        self.assertEqual(SolutionOptimal().maxProduct(nums), expected)
 
     def test_examples(self) -> None:
         self.assert_max_product([2, 3, -2, 4], 6)

@@ -22,7 +22,7 @@ the same states in dependency order.
 
 - Video: [Dynamic Programming Introduction](https://www.youtube.com/watch?v=nqowUJzG-iM) — Aditya Verma
 
-For example, the memoized Stock Cooldown solution caches each day and
+For example, `SolutionRecursive` in Stock Cooldown caches each day and
 holding state:
 
 ```python
@@ -55,40 +55,57 @@ those values determine the DP dimensions.
 amount, or day, or when a larger DP table can be compressed to one dimension.
 A transition may consider several earlier states.
 
-Use one index when the subproblem is determined by one position. If the current
-state depends only on a few previous states, keep just those values.
+These groups describe the direction used by the local 1D implementations.
+Other valid state definitions may use a different direction. The tables list
+optimal complexities, which may differ from the local 1D version.
 
-- Video: [House Robber](https://www.youtube.com/watch?v=73r3KWiEvyk) — NeetCode
+### Forward by position
 
-For example, the constant-space Climbing Stairs implementation keeps the
-previous two answers:
+Build each answer from earlier positions. The local solutions in this and the
+next table use 1D DP arrays in `Solution`, with an optimized alternative in
+`SolutionOptimal`. Recursive alternatives, where present, are in
+`SolutionRecursive` below them.
+
+For example, the 1D Climbing Stairs implementation stores the answer for
+each step:
 
 ```python
-def climbStairsOptimized(self, n: int) -> int:
-    prev2 = 1
-    prev1 = 1
+def climbStairs(self, n: int) -> int:
+    if n == 0:
+        return 1
+
+    dp = [0] * (n + 1)
+    dp[0] = 1
+    dp[1] = 1
 
     for i in range(2, n + 1):
-        current = prev1 + prev2
-        prev2 = prev1
-        prev1 = current
+        dp[i] = dp[i - 1] + dp[i - 2]
 
-    return prev1
+    return dp[n]
 ```
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=Y0lT9Fck7qI) | [Code](../practice/climbing_stairs.py) |
 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=ktmzAZWkEZ0) | [Code](../practice/min_cost_climbing_stairs.py) |
-| [House Robber](https://leetcode.com/problems/house-robber/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=73r3KWiEvyk) | [Code](../practice/house_robber.py) |
-| [House Robber II](https://leetcode.com/problems/house-robber-ii/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=rWAJCfYYOvM) | [Code](../practice/house_robber_ii.py) |
 | [Decode Ways](https://leetcode.com/problems/decode-ways/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=6aEyTjOwlJU) | [Code](../practice/decode_ways.py) |
 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=lXVy6YWFcRM) | [Code](../practice/maximum_product_subarray.py) |
+
+### Backward by position
+
+Build each answer from later positions that have already been calculated.
+
+- Video: [House Robber](https://www.youtube.com/watch?v=73r3KWiEvyk) — NeetCode
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [House Robber](https://leetcode.com/problems/house-robber/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=73r3KWiEvyk) | [Code](../practice/house_robber.py) |
+| [House Robber II](https://leetcode.com/problems/house-robber-ii/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=rWAJCfYYOvM) | [Code](../practice/house_robber_ii.py) |
 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) (NC150) | Medium | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=cjWnW0hdF1Y) | [Code](../practice/longest_increasing_subsequence.py) |
 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=I7j0F7AHpb8) | [Code](../practice/best_time_to_buy_and_sell_stock_with_cooldown.py) |
 
-The standard O(n^2) LIS DP has one state per position but considers every
-earlier position, so it uses nested loops despite its one-dimensional array.
+The local O(n^2) LIS DP has one state per position but considers each later
+position, so it uses nested loops despite its one-dimensional array.
 
 ### Knapsack, subset sum, and coin change
 
@@ -97,8 +114,12 @@ and choices have limits on how often they can be used.
 
 These problems can use a 1D array even though the 2D state tracks both the
 item and the total. The local solutions put 1D in `Solution` and 2D in
-`Solution2D`. For 0/1 choices, iterate totals downward so each input item is
-used at most once.
+`Solution2D`.
+
+#### Backward by total: use each item once
+
+For 0/1 choices, iterate totals downward so each input item is used at most
+once.
 
 - Video: [0/1 Knapsack: Top-Down DP](https://www.youtube.com/watch?v=ntCGbPMeqgg) — Aditya Verma
 
@@ -125,14 +146,26 @@ def isSubsetSum(self, arr: list[int], target: int) -> bool:
 | [0/1 Knapsack](https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1) | Medium | O(n * capacity) with DP | O(capacity) | [Aditya Verma](https://www.youtube.com/watch?v=ntCGbPMeqgg) | [Code](../practice/knapsack.py) |
 | [Subset Sum](https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1) | Medium | O(n * target) with DP | O(target) | [Aditya Verma](https://www.youtube.com/watch?v=_gPcYovP7wc) | [Code](../practice/subset_sum.py) |
 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) (NC150) | Medium | O(n * target) | O(target) | [NeetCode](https://www.youtube.com/watch?v=IsvocB5BJhw) | [Code](../practice/partition_equal_subset_sum.py) |
-| [Coin Change](https://leetcode.com/problems/coin-change/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [NeetCode](https://www.youtube.com/watch?v=H9bfqozjoqs) | [Code](../practice/coin_change.py) |
-| [Coin Change II](https://leetcode.com/problems/coin-change-ii/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [Destination Engineer (Formally Destination FAANG)](https://www.youtube.com/watch?v=khIBdTrRggk) | [Code](../practice/coin_change_ii.py) |
-| [Target Sum](https://leetcode.com/problems/target-sum/) (NC150) | Medium | O(n * sum) | O(sum) | [NeetCode](https://www.youtube.com/watch?v=g0npyaQtAQM) |  |
 
 `n` is the number of items; `capacity` and `target` are integer
 bounds. For knapsack, maximize value rather than just tracking reachability.
-For Coin Change II, coin types may be reused; processing coin types in the
-outer loop counts combinations rather than orders.
+
+#### Forward by total: allow reuse
+
+The local coin-change solutions build amounts upward, allowing a coin to be
+used again. Coin Change loops over amounts first; Coin Change II loops over
+coin types first to count combinations rather than orders.
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Coin Change](https://leetcode.com/problems/coin-change/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [NeetCode](https://www.youtube.com/watch?v=H9bfqozjoqs) | [Code](../practice/coin_change.py) |
+| [Coin Change II](https://leetcode.com/problems/coin-change-ii/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [Destination Engineer (Formally Destination FAANG)](https://www.youtube.com/watch?v=khIBdTrRggk) | [Code](../practice/coin_change_ii.py) |
+
+#### Related practice
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Target Sum](https://leetcode.com/problems/target-sum/) (NC150) | Medium | O(n * sum) | O(sum) | [NeetCode](https://www.youtube.com/watch?v=g0npyaQtAQM) |  |
 
 ## 3. Grid DP
 

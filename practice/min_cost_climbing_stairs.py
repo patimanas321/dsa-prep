@@ -17,8 +17,10 @@ class Solution:
 
         return dp[n]
 
+
+class SolutionOptimal:
     # Keep only the previous two costs. Time: O(n), space: O(1).
-    def minCostClimbingStairsOptimized(self, cost: list[int]) -> int:
+    def minCostClimbingStairs(self, cost: list[int]) -> int:
         n = len(cost)
         prev2 = cost[0]
         prev1 = cost[1]

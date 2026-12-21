@@ -22,6 +22,30 @@ class Solution:
         return max(rob_line(nums[:-1]), rob_line(nums[1:]))
 
 
+class SolutionOptimal:
+    # Use index ranges rather than slices to keep extra space O(1).
+    def rob(self, nums: list[int]) -> int:
+        if not nums:
+            return 0
+        if len(nums) == 1:
+            return max(0, nums[0])
+
+        def rob_line(start: int, end: int) -> int:
+            next_one = 0
+            next_two = 0
+
+            for i in range(end - 1, start - 1, -1):
+                skip = next_one
+                take = nums[i] + next_two
+                current = max(skip, take)
+                next_two = next_one
+                next_one = current
+
+            return next_one
+
+        return max(rob_line(0, len(nums) - 1), rob_line(1, len(nums)))
+
+
 if __name__ == "__main__":
     examples = (
         ([2, 3, 2], 3),

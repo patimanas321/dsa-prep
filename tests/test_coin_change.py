@@ -1,6 +1,6 @@
 import unittest
 
-from practice.coin_change import Solution, Solution2D
+from practice.coin_change import Solution, Solution2D, SolutionRecursive
 
 
 class CoinChangeTests(unittest.TestCase):
@@ -21,6 +21,19 @@ class CoinChangeTests(unittest.TestCase):
             ([1], 0, 0),
             ([2], 6, 3),
             ([2, 5], 1, -1),
+        )
+        for coins, amount, expected in cases:
+            with self.subTest(coins=coins, amount=amount):
+                self.assertEqual(solution.coinChange(coins, amount), expected)
+
+    def test_recursive_solution(self) -> None:
+        solution = SolutionRecursive()
+        cases = (
+            ([1, 2, 5], 11, 3),
+            ([2], 3, -1),
+            ([1], 0, 0),
+            ([2], 6, 3),
+            ([], 1, -1),
         )
         for coins, amount, expected in cases:
             with self.subTest(coins=coins, amount=amount):

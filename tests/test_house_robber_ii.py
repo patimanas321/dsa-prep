@@ -1,6 +1,6 @@
 import unittest
 
-from practice.house_robber_ii import Solution
+from practice.house_robber_ii import Solution, SolutionOptimal
 
 
 class HouseRobberIITests(unittest.TestCase):
@@ -24,6 +24,21 @@ class HouseRobberIITests(unittest.TestCase):
         solution = Solution()
         self.assertEqual(solution.rob([10, 1, 1, 1]), 11)
         self.assertEqual(solution.rob([1, 1, 1, 10]), 11)
+
+    def test_optimized(self) -> None:
+        cases = (
+            ([], 0),
+            ([5], 5),
+            ([-5], 0),
+            ([2, 7], 7),
+            ([2, 3, 2], 3),
+            ([5, 1, 1, 5], 6),
+            ([10, 1, 1, 1], 11),
+            ([1, 1, 1, 10], 11),
+        )
+        for nums, expected in cases:
+            with self.subTest(nums=nums):
+                self.assertEqual(SolutionOptimal().rob(nums), expected)
 
 
 if __name__ == "__main__":

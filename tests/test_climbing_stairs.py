@@ -1,6 +1,6 @@
 import unittest
 
-from practice.climbing_stairs import Solution
+from practice.climbing_stairs import Solution, SolutionOptimal, SolutionRecursive
 
 
 class ClimbingStairsTests(unittest.TestCase):
@@ -13,10 +13,15 @@ class ClimbingStairsTests(unittest.TestCase):
         self.assertEqual(solution.climbStairs(5), 8)
 
     def test_optimized(self) -> None:
-        solution = Solution()
+        solution = SolutionOptimal()
         for n, expected in ((0, 1), (1, 1), (2, 2), (5, 8), (45, 1836311903)):
             with self.subTest(n=n):
-                self.assertEqual(solution.climbStairsOptimized(n), expected)
+                self.assertEqual(solution.climbStairs(n), expected)
+
+    def test_recursive(self) -> None:
+        for n, expected in ((0, 1), (1, 1), (2, 2), (5, 8)):
+            with self.subTest(n=n):
+                self.assertEqual(SolutionRecursive().climbStairs(n), expected)
 
 
 if __name__ == "__main__":

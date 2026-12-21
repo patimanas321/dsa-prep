@@ -3,6 +3,48 @@ from functools import lru_cache
 
 
 class Solution:
+    # Bottom-up DP: O(n) time and O(n) space.
+    def maxProfit(self, prices: list[int]) -> int:
+        n = len(prices)
+        dp_ready = [0] * (n + 2)
+        dp_holding = [0] * (n + 2)
+
+        for i in range(n - 1, -1, -1):
+            wait = dp_ready[i + 1]
+            buy = -prices[i] + dp_holding[i + 1]
+            dp_ready[i] = max(wait, buy)
+
+            wait = dp_holding[i + 1]
+            sell = prices[i] + dp_ready[i + 2]
+            dp_holding[i] = max(wait, sell)
+
+        return dp_ready[0]
+
+
+class SolutionOptimal:
+    # Keep the states needed for the next two days. Time: O(n), space: O(1).
+    def maxProfit(self, prices: list[int]) -> int:
+        ready_next = 0
+        ready_after_next = 0
+        holding_next = 0
+
+        for i in range(len(prices) - 1, -1, -1):
+            wait = ready_next
+            buy = -prices[i] + holding_next
+            ready = max(wait, buy)
+
+            wait = holding_next
+            sell = prices[i] + ready_after_next
+            holding = max(wait, sell)
+
+            ready_after_next = ready_next
+            ready_next = ready
+            holding_next = holding
+
+        return ready_next
+
+
+class SolutionRecursive:
     # Recursive: O(2^n) time and O(n) call-stack space.
     def maxProfitRecursive(self, prices: list[int]) -> int:
         def recurse(i: int, holding: bool) -> int:
@@ -40,23 +82,6 @@ class Solution:
                 return max(wait, buy)
 
         return recurse(0, False)
-
-    # Bottom-up DP: O(n) time and O(n) space.
-    def maxProfit(self, prices: list[int]) -> int:
-        n = len(prices)
-        dp_ready = [0] * (n + 2)
-        dp_holding = [0] * (n + 2)
-
-        for i in range(n - 1, -1, -1):
-            wait = dp_ready[i + 1]
-            buy = -prices[i] + dp_holding[i + 1]
-            dp_ready[i] = max(wait, buy)
-
-            wait = dp_holding[i + 1]
-            sell = prices[i] + dp_ready[i + 2]
-            dp_holding[i] = max(wait, sell)
-
-        return dp_ready[0]
 
 
 if __name__ == "__main__":

@@ -1,14 +1,5 @@
 # Problem: https://leetcode.com/problems/climbing-stairs/
 class Solution:
-    # RECURSIVE
-    # def climbStairs(self, n: int) -> int:
-    #     if n == 0:
-    #         return 1
-    #     if n < 0:
-    #         return 0
-
-    #     return self.climbStairs(n - 1) + self.climbStairs(n-2)
-
     # DP
     def climbStairs(self, n: int) -> int:
         if n == 0:
@@ -23,8 +14,10 @@ class Solution:
 
         return dp[n]
 
+
+class SolutionOptimal:
     # Keep only the previous two values. Time: O(n), space: O(1).
-    def climbStairsOptimized(self, n: int) -> int:
+    def climbStairs(self, n: int) -> int:
         prev2 = 1
         prev1 = 1
 
@@ -34,6 +27,16 @@ class Solution:
             prev1 = current
 
         return prev1
+
+
+class SolutionRecursive:
+    def climbStairs(self, n: int) -> int:
+        if n == 0:
+            return 1
+        if n < 0:
+            return 0
+
+        return self.climbStairs(n - 1) + self.climbStairs(n - 2)
 
 
 if __name__ == "__main__":

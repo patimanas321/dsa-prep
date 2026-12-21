@@ -18,6 +18,20 @@ class Solution:
         return dp[0]
 
 
+class SolutionOptimal:
+    # Keep only the answers for the next two houses. Time: O(n), space: O(1).
+    def rob(self, nums: list[int]) -> int:
+        next_one = 0
+        next_two = 0
+
+        for i in range(len(nums) - 1, -1, -1):
+            skip = next_one
+            take = nums[i] + next_two
+            current = max(skip, take)
+            next_two = next_one
+            next_one = current
+
+        return next_one
 
 if __name__ == "__main__":
     examples = (

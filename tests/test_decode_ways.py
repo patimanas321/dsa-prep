@@ -1,6 +1,6 @@
 import unittest
 
-from practice.decode_ways import Solution
+from practice.decode_ways import Solution, SolutionOptimal, SolutionRecursive
 
 
 class DecodeWaysTests(unittest.TestCase):
@@ -16,6 +16,7 @@ class DecodeWaysTests(unittest.TestCase):
     def test_decodings(self) -> None:
         solution = Solution()
         cases = (
+            ("", 1),
             ("12", 2),
             ("226", 3),
             ("06", 0),
@@ -31,6 +32,8 @@ class DecodeWaysTests(unittest.TestCase):
         for s, expected in cases:
             with self.subTest(s=s):
                 self.assertEqual(solution.numDecodings(s), expected)
+                self.assertEqual(SolutionOptimal().numDecodings(s), expected)
+                self.assertEqual(SolutionRecursive().numDecodings(s), expected)
 
 
 if __name__ == "__main__":

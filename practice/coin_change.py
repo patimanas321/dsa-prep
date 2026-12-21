@@ -4,24 +4,6 @@ from math import inf
 
 
 class Solution:
-    # Recursive version
-    # def coinChange(self, coins: list[int], amount: int) -> int:
-    #     n = len(coins)
-
-    #     @lru_cache(maxsize=None)
-    #     def recurse(i: int, remaining: int) -> float:
-    #         if remaining == 0:
-    #             return 0
-    #         if remaining < 0 or i == n:
-    #             return inf
-
-    #         skip_coin = recurse(i + 1, remaining)
-    #         use_coin = 1 + recurse(i, remaining - coins[i])
-    #         return min(skip_coin, use_coin)
-
-    #     result = recurse(0, amount)
-    #     return -1 if result == inf else int(result)
-
     # Bottom-up DP with one dimension
     def coinChange(self, coins: list[int], amount: int) -> int:
         # dp[amt] is the fewest coins needed; infinity means not yet reachable.
@@ -59,6 +41,25 @@ class Solution2D:
                 dp[i][amt] = min(skip, take)
 
         return -1 if dp[n][amount] == inf else int(dp[n][amount])
+
+
+class SolutionRecursive:
+    def coinChange(self, coins: list[int], amount: int) -> int:
+        n = len(coins)
+
+        @lru_cache(maxsize=None)
+        def recurse(i: int, remaining: int) -> float:
+            if remaining == 0:
+                return 0
+            if remaining < 0 or i == n:
+                return inf
+
+            skip_coin = recurse(i + 1, remaining)
+            use_coin = 1 + recurse(i, remaining - coins[i])
+            return min(skip_coin, use_coin)
+
+        result = recurse(0, amount)
+        return -1 if result == inf else int(result)
 
 
 if __name__ == "__main__":

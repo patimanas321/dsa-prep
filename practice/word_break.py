@@ -1,20 +1,5 @@
 # Problem: https://leetcode.com/problems/word-break/
 class Solution:
-    # RECURSIVE SOLUTION
-    # def wordBreak(self, s: str, wordDict: list[str]) -> bool:
-    #     n = len(s)
-    #     def recurse(i: int) -> bool:
-    #         if i == n:
-    #             return True
-
-    #         for word in wordDict:
-    #             if s.startswith(word, i) and recurse(i + len(word)):
-    #                 return True
-
-    #         return False
-
-    #     return recurse(0)
-
     # DP Solution
     def wordBreak(self, s: str, wordDict: list[str]) -> bool:
         n = len(s)
@@ -29,6 +14,24 @@ class Solution:
                     break
 
         return dp[0]
+
+
+class SolutionRecursive:
+    def wordBreak(self, s: str, wordDict: list[str]) -> bool:
+        n = len(s)
+
+        def recurse(i: int) -> bool:
+            if i == n:
+                return True
+
+            for word in wordDict:
+                if s.startswith(word, i) and recurse(i + len(word)):
+                    return True
+
+            return False
+
+        return recurse(0)
+
 
 def main() -> None:
     s = "leetcode"
