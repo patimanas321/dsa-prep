@@ -95,8 +95,6 @@ def climbStairs(self, n: int) -> int:
 
 Build each answer from later positions that have already been calculated.
 
-- Video: [House Robber](https://www.youtube.com/watch?v=73r3KWiEvyk) — NeetCode
-
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [House Robber](https://leetcode.com/problems/house-robber/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=73r3KWiEvyk) | [Code](../practice/house_robber.py) |
@@ -120,8 +118,6 @@ item and the total. The local solutions put 1D in `Solution` and 2D in
 
 For 0/1 choices, iterate totals downward so each input item is used at most
 once.
-
-- Video: [0/1 Knapsack: Top-Down DP](https://www.youtube.com/watch?v=ntCGbPMeqgg) — Aditya Verma
 
 For example, the 1D Subset Sum implementation explicitly chooses whether to
 take or skip each number:
@@ -173,8 +169,6 @@ Use one state per cell. Each cell's value is combined from its allowed
 predecessor cells; process rows and columns in dependency order.
 The local grid solutions use 2D tables. A rolling array can reduce space;
 use the shorter grid dimension when the recurrence allows it.
-
-- Video: [Unique Paths](https://www.youtube.com/watch?v=IlEsdxuD4lY) — NeetCode
 
 The local Unique Paths implementation uses a padded grid:
 
