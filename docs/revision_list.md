@@ -1,5 +1,9 @@
 # High-Priority Interview Revision List
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 6 | 37 | 4 |
+
 This is a selective, cross-category checklist for commonly asked problems
 that look similar by wording or input but need different approaches. This
 checklist is separate from the numbered master list. Read the cue, then open

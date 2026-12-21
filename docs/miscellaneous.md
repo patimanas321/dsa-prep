@@ -1,5 +1,12 @@
 # Miscellaneous Patterns and Topics
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 3 | 9 | 2 |
+
+Counts cover this guide's primary-category questions, excluding related
+questions linked from other categories.
+
 This guide groups standalone topics that do not fit under the other categories:
 tries, union-find, and math/geometry, alongside advanced and design-oriented
 problems. Treat Median of Two Sorted Arrays as an optional stretch problem.

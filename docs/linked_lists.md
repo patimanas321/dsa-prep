@@ -1,5 +1,9 @@
 # Linked Lists
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 4 | 7 | 0 |
+
 A linked list stores values in nodes connected by pointers. Most linked-list
 patterns are about changing links safely while keeping track of node identity.
 Time bounds include work to produce results; extra-space bounds exclude

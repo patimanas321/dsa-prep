@@ -1,5 +1,9 @@
 # Greedy Algorithms
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 1 | 6 | 0 |
+
 Greedy algorithms make a locally optimal choice and rely on a proof that this
 choice can be part of a global optimum. Time bounds include work to produce
 results; extra-space bounds exclude returned output.

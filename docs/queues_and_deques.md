@@ -1,5 +1,9 @@
 # Queues and Deques
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 1 | 3 | 2 |
+
 A queue is first-in, first-out (FIFO). A deque supports adding and removing
 items at both ends. In Python, `collections.deque` provides O(1) end operations.
 Time bounds include work to produce results; extra-space bounds exclude

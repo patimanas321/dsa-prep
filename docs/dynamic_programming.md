@@ -1,5 +1,9 @@
 # Dynamic Programming
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 2 | 17 | 0 |
+
 DP is a technique, not a data structure. Define a state for a smaller
 subproblem, write how it depends on earlier states, and store results so each
 state is solved once. Time bounds include work to produce results; extra-space

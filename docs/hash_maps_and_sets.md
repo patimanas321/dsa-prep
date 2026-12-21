@@ -1,5 +1,9 @@
 # Hash Maps and Sets
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 3 | 5 | 0 |
+
 A hash map stores key-value pairs; a set stores unique keys. Membership and
 lookup are O(1) on average, with O(n) worst cases. Time bounds include work to
 produce results; extra-space bounds exclude returned output.

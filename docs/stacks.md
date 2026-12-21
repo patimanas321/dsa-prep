@@ -1,5 +1,9 @@
 # Stacks
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 4 | 11 | 3 |
+
 A stack is last-in, first-out (LIFO). Stack problems often involve nested
 structure, remembering unresolved values, or processing items in reverse order.
 

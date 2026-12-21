@@ -1,5 +1,9 @@
 # Graphs
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 0 | 14 | 1 |
+
 Represent a graph with an adjacency list, then choose traversal based on the
 question: DFS/BFS for reachability, topological order for dependencies, and
 Dijkstra for nonnegative weighted shortest paths. Let V be vertices and E be

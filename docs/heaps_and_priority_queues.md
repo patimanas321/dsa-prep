@@ -1,5 +1,9 @@
 # Heaps and Priority Queues
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 2 | 5 | 2 |
+
 A heap keeps the smallest (or largest, using negated values) item available at
 its root. It is useful when repeatedly selecting the next highest- or
 lowest-priority item. Time bounds include work to produce results; extra-space

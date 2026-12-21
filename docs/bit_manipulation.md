@@ -1,5 +1,9 @@
 # Bit Manipulation
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 4 | 1 | 0 |
+
 Bit operations process an integer's binary representation directly. They are
 useful for parity, masks, and fixed-width integer tasks. Time bounds include
 work to produce results; extra-space bounds exclude returned output.

@@ -1,5 +1,9 @@
 # Trees and Binary Search Trees
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 7 | 8 | 1 |
+
 Tree algorithms usually combine results from child subtrees (DFS) or process
 nodes level by level (BFS). A BST adds an ordering rule: left values are smaller
 and right values are larger. Let n and m be input tree sizes and h their height.

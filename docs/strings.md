@@ -1,5 +1,9 @@
 # Strings
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 5 | 7 | 1 |
+
 Many string problems use the same patterns as arrays, with character counts,
 indices, and substrings as the data.
 

@@ -1,5 +1,9 @@
 # Backtracking
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 0 | 9 | 0 |
+
 Backtracking explores choices depth-first, undoing each choice before trying
 the next. It is useful for generating combinations and searching constrained
 paths. Time bounds include work to generate results; extra-space bounds

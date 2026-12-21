@@ -1,5 +1,9 @@
 # Arrays
 
+| Easy | Medium | Hard |
+| ---: | ---: | ---: |
+| 6 | 22 | 2 |
+
 These are core interview patterns, ordered from fundamentals to more specialized
 problems. The practice lists are suggestions, not a requirement to solve them
 all at once.
