@@ -23,6 +23,18 @@ class Solution:
 
         return dp[n]
 
+    # Keep only the previous two values. Time: O(n), space: O(1).
+    def climbStairsOptimized(self, n: int) -> int:
+        prev2 = 1
+        prev1 = 1
+
+        for i in range(2, n + 1):
+            current = prev1 + prev2
+            prev2 = prev1
+            prev1 = current
+
+        return prev1
+
 
 if __name__ == "__main__":
     # Expected output:
