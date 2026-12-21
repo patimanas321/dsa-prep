@@ -69,7 +69,7 @@ Logger Rate Limiter.
 | --- | --- |
 | [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) (Easy) | Count calls in a rolling time window using a queue. |
 | [Design Hit Counter](https://leetcode.com/problems/design-hit-counter/) (Medium) | Count hits in a fixed recent-time window; see [local implementation](../practice/hit_counter.py). |
-| [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) (Easy) | A related FIFO data-structure exercise, not a rate limiter; see [guide and code](stacks.md#6-implementing-one-structure-using-another). |
+| [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) (Easy) | A related FIFO data-structure exercise, not a rate limiter; see [guide and code](stacks.md#3-stack-design). |
 
 ## 4. Insert, exact search, and prefix search
 

@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 18 | 76 | 27 |
+| 18 | 76 | 26 |
 
 These exercises are outside the core list. They include similar variants,
 specialized techniques, and harder follow-ups. The split is a study-priority
@@ -53,7 +53,6 @@ its video explains the related unbounded-array search.
 | --- | --- | --- | --- |
 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | [NeetCode](https://www.youtube.com/watch?v=qYlHrAKJfyA) |  |
 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | [take U forward](https://www.youtube.com/watch?v=7PrncD7v9YQ) |  |
-| [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) (NC150) | Hard | [Maximum Area Histogram](https://www.youtube.com/watch?v=J2X70jj_I1o)<br>[NeetCode](https://www.youtube.com/watch?v=zx5Sw9130L0) |  |
 | [Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums/) | Medium | [NeetCode](https://www.youtube.com/watch?v=aX1F2-DrBkQ) |  |
 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Hard | [take U forward](https://www.youtube.com/watch?v=ttVu6G7Ayik) |  |
 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Hard | [Cracking FAANG](https://www.youtube.com/watch?v=zsJ-J08Qgdk) |  |
