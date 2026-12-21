@@ -2,7 +2,11 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 6 | 22 | 2 |
+| 4 | 19 | 1 |
+
+Counts and tables cover core practice; related variants and advanced exercises
+are in [optional practice](optional_practice.md).
+The core Hard question has [interview-frequency evidence](../README.md#hard-question-evidence).
 
 These are core interview patterns, ordered from fundamentals to more specialized
 problems. The practice lists are suggestions, not a requirement to solve them
@@ -108,8 +112,11 @@ template needs a condition that makes expanding and shrinking safe.
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Max Sum Subarray of Size K (GFG)](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Easy | O(n) | O(1) | [ShashCode](https://www.youtube.com/watch?v=rGl2Z6fuAas) |  |
-| [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | O(n) | O(1) | [Greg Hogg](https://www.youtube.com/watch?v=UdUUnoiLkPg) |  |
 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=aYqYMIqZx5s) |  |
+
+For the optional longest-subarray-with-sum-K variant, prefix-sum indices also
+handle negative values; its sliding-window explanation assumes nonnegative
+values.
 
 ## 4. Prefix and suffix accumulations
 
@@ -145,13 +152,12 @@ for value in nums:
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) (NC150) | Medium | O(n) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=bNvIQI2wAjk) | [Code](../practice/product_of_array_except_self.py) |
-| [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | O(n) expected | O(min(n, k)) | [NeetCodeIO](https://www.youtube.com/watch?v=bcXy-T4Sc3E) |  |
 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) (NC150) | Hard | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=ZI2z5pq0TqA) | [Code](../practice/trapping_rain_water.py) |
 
 For the prefix-frequency solution to target-sum subarrays, see
 [Hash Maps and Sets](hash_maps_and_sets.md).
 
-The local solution uses two pointers and O(1) extra space.
+The Trapping Rain Water local solution uses two pointers and O(1) extra space.
 
 ## 5. Kadane's algorithm
 
@@ -175,8 +181,6 @@ for value in nums[1:]:
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) (NC150) | Medium | O(n) | O(1) | [Maximum Subarray](https://www.youtube.com/watch?v=5WZl3MMT0Eg) | [Code](../practice/maximum_subarray.py) |
-| [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | O(n) | O(1) | [NeetCodeIO](https://www.youtube.com/watch?v=fxT9KjakYPM) |  |
-| [Maximum Subarray Sum with One Deletion](https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/) | Medium | O(n) | O(1) | [Cracking FAANG](https://www.youtube.com/watch?v=fTkkeDvqeIo) |  |
 
 ## 6. Binary search
 
@@ -211,10 +215,10 @@ return -1
 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=U8XENwh8Oy8) | [Code](../practice/search_in_rotated_sorted_array.py) |
 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=nIVW4P8b1VA) |  |
 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) (NC150) | Medium | O(n log M) | O(1) | [NeetCode](https://www.youtube.com/watch?v=U2SozAs9RzA) |  |
-| [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) (NC150) | Medium | O(log n) per get | O(n) stored values | [NeetCode](https://www.youtube.com/watch?v=fu2cD_6E8Hw) |  |
+| [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | O(log n) | O(1) | [Aditya Verma](https://www.youtube.com/watch?v=zr_AoTxzn0Y) |  |
+| [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | O(log n) | O(1) | [Aditya Verma](https://www.youtube.com/watch?v=OINnBJTRrMU) |  |
 
-For Time Based Key-Value Store, each `set` is O(1) amortized; the stated O(log n)
-is for `get`, which binary-searches that key's sorted timestamps.
+For Koko, `M` is the largest pile size.
 
 ## 7. Sorting and intervals
 
@@ -317,8 +321,6 @@ while i < len(nums):
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Missing Number](https://leetcode.com/problems/missing-number/) (NC150) | Easy | O(n) | O(1) | [Missing Number](https://www.youtube.com/watch?v=WnPLSRLSANE) |  |
-| [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | O(n) | O(1), modifying input | [NeetCode](https://www.youtube.com/watch?v=8i-f24YFWC4) |  |
-| [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | O(n) | O(1), modifying input | [NeetCode](https://www.youtube.com/watch?v=8g78yfzMlao) |  |
 
 ## 10. In-place permutation
 
@@ -349,6 +351,4 @@ while left < right:
 If the input is already the greatest permutation, the entire array is reversed
 to its smallest permutation.
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | O(n) | O(1), modifying input | [take U forward](https://www.youtube.com/watch?v=JDOXKqF60RQ) | [Code](../practice/next_permutation.py) |
+Additional exercises for this pattern are in [optional practice](optional_practice.md).

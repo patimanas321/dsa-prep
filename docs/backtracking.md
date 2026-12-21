@@ -4,6 +4,9 @@
 | ---: | ---: | ---: |
 | 0 | 9 | 0 |
 
+Counts and tables cover core practice; related variants and advanced exercises
+are in [optional practice](optional_practice.md).
+
 Backtracking explores choices depth-first, undoing each choice before trying
 the next. It is useful for generating combinations and searching constrained
 paths. Time bounds include work to generate results; extra-space bounds
@@ -40,7 +43,7 @@ reuse or skip the current candidate according to the problem's rules.
 | [Subsets](https://leetcode.com/problems/subsets/) (NC150) | Medium | O(n * 2^n) | O(n) | [Subsets: Backtracking](https://www.youtube.com/watch?v=REOH22Xwdkk) | [Code](../practice/subsets.py) |
 | [Subsets II](https://leetcode.com/problems/subsets-ii/) (NC150) | Medium | O(n * 2^n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=Vn2v6ajA7U0) |  |
 | [Combination Sum](https://leetcode.com/problems/combination-sum/) (NC150) | Medium | O(candidates^(target / minimum candidate)) worst case | O(target / minimum candidate) | [NeetCode](https://www.youtube.com/watch?v=GBKI9VSKdGg) |  |
-| [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) (NC150) | Medium | O(2^n) worst case | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=FOyRpNUSFeA) |  |
+| [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) (NC150) | Medium | O(n * 2^n) including output | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=FOyRpNUSFeA) |  |
 
 ## 2. Permutations and constrained construction
 

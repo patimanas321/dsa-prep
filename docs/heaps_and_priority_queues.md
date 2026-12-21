@@ -2,7 +2,11 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 2 | 5 | 2 |
+| 1 | 4 | 1 |
+
+Counts and tables cover core practice; related variants and advanced exercises
+are in [optional practice](optional_practice.md).
+The core Hard question has [interview-frequency evidence](../README.md#hard-question-evidence).
 
 A heap keeps the smallest (or largest, using negated values) item available at
 its root. It is useful when repeatedly selecting the next highest- or
@@ -35,15 +39,10 @@ for value in values:
 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) (NC150) | Medium | O(n + u log k) with a heap | O(u) | [Top K Frequent Elements](https://www.youtube.com/watch?v=YPTqKIgVk-k) |  |
 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) (NC150) | Medium | O(n log k) | O(k) | [NeetCode](https://www.youtube.com/watch?v=rI2EBUEMfTk) |  |
 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) (NC150) | Easy | O(log k) per add | O(k) | [NeetCode](https://www.youtube.com/watch?v=hOjcdrqMoQ8) |  |
-| [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) (NC150) | Easy | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=B-QCq79-Vfw) |  |
-| [Task Scheduler](https://leetcode.com/problems/task-scheduler/) (NC150) | Medium | O(n log c) with a heap | O(c) | [NeetCode](https://www.youtube.com/watch?v=s8p8ukTyA2I) |  |
-| [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | O(n + u + k log u) | O(u) | [Cracking FAANG](https://www.youtube.com/watch?v=x9MGKyY7GqU) | [Code](../practice/top_k_frequent_words.py) |
 
-Here, `u` is the number of distinct values or words and `k` is the requested
-result count. Top K Frequent Words must order ties lexicographically. Some
-problems have other approaches with different time/space tradeoffs; for
-example, bucket selection can solve Top K Frequent Elements in O(n) time and
-O(n) space. For Task Scheduler, `c` is the number of distinct task types.
+Here, `u` is the number of distinct values and `k` is the requested result
+count. Bucket selection can also solve Top K Frequent Elements in O(n) time
+and O(n) space.
 
 ## 2. Two heaps for a changing median
 
@@ -67,9 +66,7 @@ if len(upper) > len(lower):
     heapq.heappush(lower, -heapq.heappop(upper))
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) (NC150) | Hard | O(log n) per add; O(1) per median | O(n) | [Find Median from Data Stream](https://www.youtube.com/watch?v=itmhHWaHupI) | [Code](../practice/median_finder.py) |
+Additional exercises for this pattern are in [optional practice](optional_practice.md).
 
 ## 3. K-way merge
 
@@ -104,3 +101,14 @@ while heap:
 | [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) (NC150) | Hard | O(N log k) | O(k) | [Merge K Sorted Lists](https://www.youtube.com/watch?v=q5a5OiGbT6Q) |  |
 
 Here, `N` is the total number of nodes and `k` is the number of lists.
+
+## 4. Priority-based scheduling
+
+**Use it when:** A schedule repeatedly selects among available tasks by
+priority while respecting a cooldown.
+
+| Practice problem | Difficulty | Heap-approach time | Heap extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Task Scheduler](https://leetcode.com/problems/task-scheduler/) (NC150) | Medium | O(n log c) with a heap | O(c) | [NeetCode](https://www.youtube.com/watch?v=s8p8ukTyA2I) |  |
+
+`c` is the number of distinct task types.

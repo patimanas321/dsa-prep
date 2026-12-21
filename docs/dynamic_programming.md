@@ -2,7 +2,10 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 2 | 17 | 0 |
+| 2 | 16 | 0 |
+
+Counts and tables cover core practice; related variants and advanced exercises
+are in [optional practice](optional_practice.md).
 
 DP is a technique, not a data structure. Define a state for a smaller
 subproblem, write how it depends on earlier states, and store results so each
@@ -34,8 +37,8 @@ those values determine the DP dimensions.
 
 ## 2. One-dimensional DP
 
-**Use it when:** The answer at each position depends on a small number of
-previous positions, such as counting ways or minimizing cost.
+**Use it when:** One index describes the subproblem, such as a position,
+amount, or day. A transition may consider several earlier states.
 
 Use one index when the subproblem is determined by one position. If the current
 state depends only on a few previous states, keep just those values.
@@ -56,10 +59,13 @@ for value in values:
 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=ktmzAZWkEZ0) |  |
 | [House Robber](https://leetcode.com/problems/house-robber/) (NC150) | Medium | O(n) | O(1) | [House Robber](https://www.youtube.com/watch?v=73r3KWiEvyk) |  |
 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=rWAJCfYYOvM) |  |
-| [Coin Change](https://leetcode.com/problems/coin-change/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [NeetCode](https://www.youtube.com/watch?v=H9bfqozjoqs) | [Code](../practice/coin_change.py) |
 | [Decode Ways](https://leetcode.com/problems/decode-ways/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=6aEyTjOwlJU) | [Code](../practice/decode_ways.py) |
 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=lXVy6YWFcRM) |  |
 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) (NC150) | Medium | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=cjWnW0hdF1Y) | [Code](../practice/longest_increasing_subsequence.py) |
+| [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=I7j0F7AHpb8) |  |
+
+The standard O(n^2) LIS DP has one state per position but considers every
+earlier position, so it uses nested loops despite its one-dimensional array.
 
 ## 3. Grid DP
 
@@ -88,10 +94,8 @@ for row in range(rows):
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Unique Paths](https://leetcode.com/problems/unique-paths/) (NC150) | Medium | O(rows * cols) | O(min(rows, cols)) | [Unique Paths](https://www.youtube.com/watch?v=IlEsdxuD4lY) |  |
-| [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | O(rows * cols) | O(min(rows, cols)) | [NeetCodeIO](https://www.youtube.com/watch?v=d3UOz7zdE4I) |  |
-| [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | O(rows * cols) | O(min(rows, cols)) | [NeetCode](https://www.youtube.com/watch?v=pGMsrvt0fpk) |  |
 
-## 4. Knapsack and subset-sum DP
+## 4. Knapsack, subset sum, and coin change
 
 **Use it when:** You choose items to reach a target or stay within a capacity,
 and choices have limits on how often they can be used.
@@ -111,7 +115,17 @@ for value in values:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
+| [0/1 Knapsack](https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1) | Medium | O(n * capacity) with DP | O(capacity) | [Aditya Verma](https://www.youtube.com/watch?v=ntCGbPMeqgg) |  |
+| [Subset Sum](https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1) | Medium | O(n * target) with DP | O(target) | [Aditya Verma](https://www.youtube.com/watch?v=_gPcYovP7wc) |  |
 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) (NC150) | Medium | O(n * target) | O(target) | [NeetCode](https://www.youtube.com/watch?v=IsvocB5BJhw) |  |
+| [Coin Change](https://leetcode.com/problems/coin-change/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [NeetCode](https://www.youtube.com/watch?v=H9bfqozjoqs) | [Code](../practice/coin_change.py) |
+| [Coin Change II](https://leetcode.com/problems/coin-change-ii/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [Destination Engineer (Formally Destination FAANG)](https://www.youtube.com/watch?v=khIBdTrRggk) |  |
+| [Target Sum](https://leetcode.com/problems/target-sum/) (NC150) | Medium | O(n * sum) | O(sum) | [NeetCode](https://www.youtube.com/watch?v=g0npyaQtAQM) |  |
+
+`n` is the number of items; `capacity` and `target` are integer
+bounds. For knapsack, maximize value rather than just tracking reachability.
+For Coin Change II, coin types may be reused; processing coin types in the
+outer loop counts combinations rather than orders.
 
 ## 5. DP on strings and subsequences
 
@@ -136,9 +150,47 @@ else:
 | [Word Break](https://leetcode.com/problems/word-break/) (NC150) | Medium | O(n * L + S) with a trie | O(n + S) with a trie | [NeetCode](https://www.youtube.com/watch?v=Sx9NNgInc3A) | [Code](../practice/word_break.py) |
 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) (NC150) | Medium | O(n * m) | O(min(n, m)) | [Longest Common Subsequence](https://www.youtube.com/watch?v=Ua0GhsJSlWM)<br>[LCS Top-Down DP](https://www.youtube.com/watch?v=hR3s9rGlMTU) |  |
 | [Edit Distance](https://leetcode.com/problems/edit-distance/) (NC150) | Medium | O(n * m) | O(min(n, m)) | [NeetCode](https://www.youtube.com/watch?v=XYi2-LPrwm4) |  |
-| [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=I7j0F7AHpb8) |  |
-| [Coin Change II](https://leetcode.com/problems/coin-change-ii/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [Destination Engineer (Formally Destination FAANG)](https://www.youtube.com/watch?v=khIBdTrRggk) |  |
-| [Target Sum](https://leetcode.com/problems/target-sum/) (NC150) | Medium | O(n * sum) | O(sum) | [NeetCode](https://www.youtube.com/watch?v=g0npyaQtAQM) |  |
-| [Interleaving String](https://leetcode.com/problems/interleaving-string/) (NC150) | Medium | O(n * m) | O(min(n, m)) | [Tushar Roy - Coding Made Simple](https://www.youtube.com/watch?v=ih2OZ9-M3OM) |  |
 
 The Word Break dictionary-scan DP takes O(n * N * L) time and O(n) DP space.
+For string rows, `n` and `m` are the input string lengths; the space-optimized
+rows use rolling DP where possible.
+
+## 6. Interval DP and split points
+
+**Use it when:** A solution for a range can be built by splitting it into
+smaller ranges and combining their costs.
+
+For matrix chain multiplication, try every split between the first and last
+matrix. Add the optimal costs of the two subchains and the cost of multiplying
+their resulting matrices.
+
+Additional exercises for this pattern are in [optional practice](optional_practice.md).
+
+`n` is the number of matrices.
+
+## 7. Minimax decision DP
+
+**Use it when:** Each choice has multiple possible outcomes and you want to
+minimize the worst-case cost.
+
+For egg dropping, a drop either breaks the egg or leaves it intact. The
+worst-case recurrence takes the larger number of remaining trials, then
+chooses the floor that minimizes it. A moves-based DP offers another approach:
+track how many floors can be tested with a given number of eggs and moves.
+
+Additional exercises for this pattern are in [optional practice](optional_practice.md).
+
+`k` is the number of eggs and `m` is the answer in moves; the linked video
+uses the alternative floor-based recurrence.
+
+## 8. Tree DP
+
+**Use it when:** A result for each subtree can be summarized and combined at
+its parent to form a larger path or subtree result.
+
+For a maximum leaf-to-leaf path, return the best downward path from each node
+and update a separate best answer when both child subtrees contribute leaves.
+
+Additional exercises for this pattern are in [optional practice](optional_practice.md).
+
+`n` is the number of tree nodes and `h` is the tree height.

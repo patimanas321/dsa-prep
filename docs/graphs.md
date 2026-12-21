@@ -2,7 +2,10 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 0 | 14 | 1 |
+| 1 | 8 | 0 |
+
+Counts and tables cover core practice; related variants and advanced exercises
+are in [optional practice](optional_practice.md).
 
 Represent a graph with an adjacency list, then choose traversal based on the
 question: DFS/BFS for reachability, topological order for dependencies, and
@@ -39,20 +42,14 @@ while stack:
 
 Use a queue instead of a stack for BFS and shortest paths in unweighted graphs.
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [Number of Islands](https://leetcode.com/problems/number-of-islands/) (NC150) | Medium | O(rows * cols) | O(rows * cols) | [Number of Islands](https://www.youtube.com/watch?v=pV2kpPD66nE) | [Code](../practice/number_of_islands.py) |
-| [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) (NC150) | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=iJGr1OtmH0c) |  |
-| [Clone Graph](https://leetcode.com/problems/clone-graph/) (NC150) | Medium | O(V + E) | O(V) | [NeetCode](https://www.youtube.com/watch?v=mQeF6bN8hMk) |  |
-| [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) (NC150) | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=e69C6xhiSQE) |  |
-| [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) (NC150) | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=y704fEOx0s0) | [Code](../practice/rotting_oranges.py) |
-| [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) (NC150) | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=s-VkcjHqkGI) |  |
-| [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) (NC150) | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=9z2BunfoZ5Y) |  |
-| [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) (NC150) | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=8f1XPm4WOUc) |  |
-| [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) (NC150) | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=bXsUuownnoQ) |  |
-| [Word Ladder](https://leetcode.com/problems/word-ladder/) (NC150) | Hard | O(N * L^2) | O(N * L^2) | [NeetCode](https://www.youtube.com/watch?v=h9iTnkgv05E) |  |
-
-For Word Ladder, `N` is the number of words and `L` is their length.
+| Practice problem | What it asks | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | --- | ---: | ---: | --- | --- |
+| [Number of Islands](https://leetcode.com/problems/number-of-islands/) (NC150) | Count four-directionally connected land regions. | Medium | O(rows * cols) | O(rows * cols) | [Number of Islands](https://www.youtube.com/watch?v=pV2kpPD66nE) | [Code](../practice/number_of_islands.py) |
+| [Clone Graph](https://leetcode.com/problems/clone-graph/) (NC150) | Deep-copy all nodes and edges of a connected graph. | Medium | O(V + E) | O(V) | [NeetCode](https://www.youtube.com/watch?v=mQeF6bN8hMk) |  |
+| [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) (NC150) | Find the minutes for simultaneous rot to reach every fresh orange. | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=y704fEOx0s0) | [Code](../practice/rotting_oranges.py) |
+| [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) (NC150) | Count connected components in an undirected graph. | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=8f1XPm4WOUc) |  |
+| [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) (NC150) | Check whether the graph is connected and acyclic. | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=bXsUuownnoQ) |  |
+| [Flood Fill](https://leetcode.com/problems/flood-fill/) | Recolor the four-directionally connected region from a starting pixel. | Easy | O(rows * cols) | O(rows * cols) | [Aditya Verma](https://www.youtube.com/watch?v=rIxAWaNZ9bo) |  |
 
 ## 2. Topological ordering with Kahn's algorithm
 
@@ -78,10 +75,10 @@ while queue:
             queue.append(neighbor)
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [Course Schedule](https://leetcode.com/problems/course-schedule/) (NC150) | Medium | O(V + E) | O(V + E) | [Course Schedule](https://www.youtube.com/watch?v=EgI5nU9etnU) |  |
-| [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) (NC150) | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=Akt3glAwyfY) | [Code](../practice/topological_sort.py) |
+| Practice problem | What it asks | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | --- | ---: | ---: | --- | --- |
+| [Course Schedule](https://leetcode.com/problems/course-schedule/) (NC150) | Decide whether all courses can be finished. | Medium | O(V + E) | O(V + E) | [Course Schedule](https://www.youtube.com/watch?v=EgI5nU9etnU) |  |
+| [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) (NC150) | Return a valid ordering of courses or an empty list if impossible. | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=Akt3glAwyfY) | [Code](../practice/topological_sort.py) |
 
 ## 3. Dijkstra's algorithm
 
@@ -110,10 +107,9 @@ while heap:
             heapq.heappush(heap, (candidate, neighbor))
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [Network Delay Time](https://leetcode.com/problems/network-delay-time/) (NC150) | Medium | O((V + E) log V) | O(V + E) | [Network Delay Time](https://www.youtube.com/watch?v=EaphyqKU4PQ) |  |
-| [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | O(RC log(RC)) | O(RC) | [NeetCodeIO](https://www.youtube.com/watch?v=XQlxCCx2vI4) |  |
+| Practice problem | What it asks | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | --- | ---: | ---: | --- | --- |
+| [Network Delay Time](https://leetcode.com/problems/network-delay-time/) (NC150) | Find the latest shortest-path arrival time from a source. | Medium | O((V + E) log V) | O(V + E) | [Network Delay Time](https://www.youtube.com/watch?v=EaphyqKU4PQ) |  |
 
 Do not use Dijkstra when edges can have negative weights.
 
@@ -141,6 +137,18 @@ for _ in range(max_stops + 1):
     distance = next_distance
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) (NC150) | Medium | O((k + 1) * (V + E)) | O(V) | [Cheapest Flights Within K Stops](https://www.youtube.com/watch?v=5eIK3zUdYmE) |  |
+Additional exercises for this pattern are in [optional practice](optional_practice.md).
+
+## 5. Cycle detection with DFS state
+
+**Use it when:** You need to detect cycles in directed or undirected graphs,
+or measure cycle length in a graph where each node has at most one outgoing
+edge.
+
+In an undirected graph, track each node's parent while traversing; a visited
+neighbor other than the parent indicates a cycle. In a directed graph, use
+active-stack state to distinguish a back edge from an already completed path.
+For a functional graph, timestamp the current traversal to measure any cycle
+that it closes.
+
+Additional exercises for this pattern are in [optional practice](optional_practice.md).

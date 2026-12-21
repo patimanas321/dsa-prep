@@ -2,7 +2,10 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 1 | 6 | 0 |
+| 1 | 4 | 0 |
+
+Counts and tables cover core practice; related variants and advanced exercises
+are in [optional practice](optional_practice.md).
 
 Greedy algorithms make a locally optimal choice and rely on a proof that this
 choice can be part of a global optimum. Time bounds include work to produce
@@ -86,9 +89,7 @@ return start if total >= 0 else -1
 | --- | --- | ---: | ---: | --- | --- |
 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=1pkOgXD63yU) |  |
 | [Gas Station](https://leetcode.com/problems/gas-station/) (NC150) | Medium | O(n) | O(1) | [Gas Station](https://www.youtube.com/watch?v=lJwbPZGo05A) |  |
-| [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=kShkQLQZ9K4) |  |
 | [Partition Labels](https://leetcode.com/problems/partition-labels/) (NC150) | Medium | O(n) | O(min(n, Sigma)) | [NeetCode](https://www.youtube.com/watch?v=B7m8UmZE-vw) |  |
-| [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=QhPdNS143Qg) |  |
 
 The [Maximum Subarray](arrays.md) problem is also part of the selected
 NeetCode list and is practiced with Kadane's algorithm in the Arrays guide.

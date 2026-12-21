@@ -2,7 +2,10 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 4 | 7 | 0 |
+| 3 | 7 | 0 |
+
+Counts and tables cover core practice; related variants and advanced exercises
+are in [optional practice](optional_practice.md).
 
 A linked list stores values in nodes connected by pointers. Most linked-list
 patterns are about changing links safely while keeping track of node identity.
@@ -56,7 +59,6 @@ while fast and fast.next:
 | --- | --- | ---: | ---: | --- | --- |
 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) (NC150) | Easy | O(n) | O(1) | [Linked List Cycle](https://www.youtube.com/watch?v=gBTe7lFR3vc) |  |
 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | O(n) | O(1) | [Xavier Elon](https://www.youtube.com/watch?v=pfA0VuvwpVg) |  |
-| [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | O(n) | O(1) | [NeetCodeIO](https://www.youtube.com/watch?v=A2_ldqM4QcY) |  |
 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=wjYnzkAhcNk) |  |
 
 For Find the Duplicate Number, treat each array value as the next index in an

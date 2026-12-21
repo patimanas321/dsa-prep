@@ -2,7 +2,10 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 3 | 5 | 0 |
+| 2 | 5 | 0 |
+
+Counts and tables cover core practice; related variants and advanced exercises
+are in [optional practice](optional_practice.md).
 
 A hash map stores key-value pairs; a set stores unique keys. Membership and
 lookup are O(1) on average, with O(n) worst cases. Time bounds include work to
@@ -50,9 +53,7 @@ for value in values:
     counts[value] = counts.get(value, 0) + 1
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | O(n + m) | O(1) for a fixed alphabet | [Greg Hogg](https://www.youtube.com/watch?v=i3bvxJyUB40) |  |
+Additional exercises for this pattern are in [optional practice](optional_practice.md).
 
 String anagram practice is in [Strings](strings.md); heap-based top-K practice
 is in [Heaps and Priority Queues](heaps_and_priority_queues.md).

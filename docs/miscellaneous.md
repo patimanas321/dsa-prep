@@ -2,7 +2,10 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 3 | 9 | 2 |
+| 3 | 4 | 0 |
+
+Counts and tables cover core practice; related variants and advanced exercises
+are in [optional practice](optional_practice.md).
 
 Counts cover this guide's primary-category questions, excluding related
 questions linked from other categories.
@@ -24,9 +27,7 @@ the matching partition in the other array so the left side contains half the
 values; adjust until both left-side maxima are no greater than the right-side
 minima.
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) (NC150, optional) | Hard | O(log(min(m, n))) | O(1) | [NeetCode](https://www.youtube.com/watch?v=q6IEA26hvXc) |  |
+Additional exercises for this pattern are in [optional practice](optional_practice.md).
 
 `m` and `n` are the lengths of the two arrays.
 
@@ -40,14 +41,12 @@ least-to-most-recently-used ordered collection for each frequency. Track the
 minimum frequency so eviction removes the least-recently-used key among those
 used least often.
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | O(1) expected per operation | O(capacity) | [NeetCodeIO](https://www.youtube.com/watch?v=bLEIHn-DgoA) | [Code](../practice/lfu_cache.py) |
+Additional exercises for this pattern are in [optional practice](optional_practice.md).
 
 ## 3. Rate limiting and time-window questions
 
-These approaches solve related but different problems. The examples below are
-supplemental practice, not additions to the numbered problem list.
+These approaches solve related but different problems. Logger Rate Limiter is
+the primary practice question here; the other examples are supplemental.
 
 | Approach | How it works | Best fit | Local example |
 | --- | --- | --- | --- |
@@ -60,11 +59,14 @@ bucket uses constant state and allows a different traffic pattern. They are
 not interchangeable. `u` is the number of distinct messages tracked by the
 Logger Rate Limiter.
 
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) | Easy | O(1) expected per call | O(u) | [Cracking FAANG](https://www.youtube.com/watch?v=A31NcxUuuU4) | [Code](../practice/logger_rate_limiter.py) |
+
 ### Related interview questions
 
 | Problem | Connection |
 | --- | --- |
-| [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) (Easy) | Per-message cooldown using last-accepted timestamps; see [local solution](../practice/logger_rate_limiter.py). |
 | [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) (Easy) | Count calls in a rolling time window using a queue. |
 | [Design Hit Counter](https://leetcode.com/problems/design-hit-counter/) (Medium) | Count hits in a fixed recent-time window; see [local implementation](../practice/hit_counter.py). |
 | [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) (Easy) | A related FIFO data-structure exercise, not a rate limiter; see [guide and code](stacks.md#6-implementing-one-structure-using-another). |
@@ -122,9 +124,7 @@ def search(node, pattern, index):
                for child in node.children.values())
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) (NC150) | Medium | O(26^L) worst-case search | O(S) | [Design Add and Search Words with Trie DFS](https://www.youtube.com/watch?v=BTf05gs_8iU) | [Code](../practice/design_add_and_search_words_data_structure.py) |
+Additional exercises for this pattern are in [optional practice](optional_practice.md).
 
 ## 6. Connectivity and component merging
 
@@ -158,10 +158,7 @@ def union(a, b):
     return True
 ```
 
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | O(n^2 * alpha(n)) | O(n) | [take U forward](https://www.youtube.com/watch?v=ACzkVtewUYA) |  |
-| [Accounts Merge](https://leetcode.com/problems/accounts-merge/) | Medium | O(E * alpha(E) + E log E) | O(E) | [NeetCodeIO](https://www.youtube.com/watch?v=6st4IxEF-90) |  |
+Additional exercises for this pattern are in [optional practice](optional_practice.md).
 
 `E` is the total number of email entries.
 
@@ -211,7 +208,6 @@ while True:
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Happy Number](https://leetcode.com/problems/happy-number/) (NC150) | Easy | O(log n) | O(1) | [Happy Number](https://www.youtube.com/watch?v=ljz85bxOYJ0) |  |
-| [Reverse Integer](https://leetcode.com/problems/reverse-integer/) (NC150) | Medium | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=HAgLH58IgJQ) |  |
 
 ```python
 sign = -1 if value < 0 else 1
@@ -275,10 +271,21 @@ while exponent:
 | --- | --- | ---: | ---: | --- | --- |
 | [Plus One](https://leetcode.com/problems/plus-one/) (NC150) | Easy | O(n) | O(1), modifying input | [NeetCode](https://www.youtube.com/watch?v=jIaA8boiG1s) |  |
 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) (NC150) | Medium | O(log abs(n)) | O(1) | [Pow(x, n)](https://www.youtube.com/watch?v=g9YQyYi4IQQ) |  |
-| [Multiply Strings](https://leetcode.com/problems/multiply-strings/) (NC150) | Medium | O(n * m) | O(n + m) for the temporary digit buffer | [NeetCode](https://www.youtube.com/watch?v=1vZswirL8Y8) |  |
 
 `n` and `m` are the lengths of the input strings.
 
 The matrix geometry problems [Rotate Image](arrays.md),
 [Spiral Matrix](arrays.md), and [Set Matrix Zeroes](arrays.md) remain in the
 Arrays guide to avoid listing those questions twice.
+
+## 10. Recursive reductions
+
+**Use it when:** A problem can be reduced to the same task on a smaller input,
+with a base case and a rule that reconstructs the answer.
+
+Additional exercises for this pattern are in [optional practice](optional_practice.md).
+
+The circular game is a Josephus problem. Tower of Hanoi's minimum move count
+is `2^n - 1`; enumerating the moves takes exponential time.
+For another recursion exercise, see
+[sorting an array recursively](https://www.youtube.com/watch?v=AZ4jEY_JAVc).
