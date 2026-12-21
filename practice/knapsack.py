@@ -17,6 +17,20 @@ class Solution:
         
         return dp[n][W]
 
+    def knapsack1D(self, W: int, val: list[int], wt: list[int]) -> int:
+        dp = [0] * (W + 1)
+
+        for i in range(len(wt)):
+            weight = wt[i]
+            value = val[i]
+            # Go backwards so this item cannot be used more than once.
+            for w in range(W, weight - 1, -1):
+                skip = dp[w]
+                take = value + dp[w - weight]
+                dp[w] = max(take, skip)
+
+        return dp[W]
+
 
 if __name__ == "__main__":
     examples = (

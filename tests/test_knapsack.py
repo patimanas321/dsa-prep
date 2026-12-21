@@ -21,6 +21,21 @@ class KnapsackTests(unittest.TestCase):
     def test_selects_best_combination(self) -> None:
         self.assertEqual(Solution().knapsack(7, [16, 19, 23], [2, 3, 4]), 42)
 
+    def test_1d_solution(self) -> None:
+        solution = Solution()
+        cases = (
+            (4, [1, 2, 3], [4, 5, 1], 3),
+            (3, [1, 2, 3], [4, 5, 6], 0),
+            (5, [10, 40, 30, 50], [5, 4, 2, 3], 80),
+            (0, [10], [2], 0),
+            (5, [], [], 0),
+            (4, [6], [2], 6),
+            (7, [16, 19, 23], [2, 3, 4], 42),
+        )
+        for capacity, values, weights, expected in cases:
+            with self.subTest(capacity=capacity, values=values, weights=weights):
+                self.assertEqual(solution.knapsack1D(capacity, values, weights), expected)
+
 
 if __name__ == "__main__":
     unittest.main()

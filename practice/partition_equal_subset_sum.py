@@ -10,22 +10,17 @@ class Solution:
         return self.targetSum(nums, total // 2)
 
     def targetSum(self, nums: list[int], target: int) -> bool:
-        n = len(nums)
-        dp = [[False] * (target + 1) for _ in range(n + 1)]
-        for i in range(n + 1):
-            dp[i][0] = True
+        dp = [False] * (target + 1)
+        dp[0] = True
 
-        for i in range(1, n + 1):
-            num = nums[i - 1]
-            for t in range(1, target + 1):
-                skip = dp[i - 1][t]
-                take = False
-                if num <= t:
-                    take = dp[i - 1][t - num]
+        for num in nums:
+            # Go backwards so this number cannot be used more than once.
+            for t in range(target, num - 1, -1):
+                skip = dp[t]
+                take = dp[t - num]
+                dp[t] = take or skip
 
-                dp[i][t] = take or skip
-
-        return dp[n][target]
+        return dp[target]
 
 
 if __name__ == "__main__":

@@ -18,6 +18,19 @@ class Solution:
 
         return dp[n][target]
 
+    def isSubsetSum1D(self, arr: list[int], target: int) -> bool:
+        dp = [False] * (target + 1)
+        dp[0] = True
+
+        for num in arr:
+            # Go backwards so this number cannot be used more than once.
+            for t in range(target, num - 1, -1):
+                skip = dp[t]
+                take = dp[t - num]
+                dp[t] = take or skip
+
+        return dp[target]
+
 
 if __name__ == "__main__":
     examples = (
