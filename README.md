@@ -130,7 +130,7 @@ review. The three core Hard questions are reviewed against
 | 90 | [Graphs](docs/graphs.md) | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) (NC150) | Medium | [Network Delay Time](https://www.youtube.com/watch?v=EaphyqKU4PQ) |  |
 | 91 | [Dynamic Programming](docs/dynamic_programming.md) | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=Y0lT9Fck7qI) | [Code](practice/climbing_stairs.py) |
 | 92 | [Dynamic Programming](docs/dynamic_programming.md) | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=ktmzAZWkEZ0) |  |
-| 93 | [Dynamic Programming](docs/dynamic_programming.md) | [House Robber](https://leetcode.com/problems/house-robber/) (NC150) | Medium | [House Robber](https://www.youtube.com/watch?v=73r3KWiEvyk) |  |
+| 93 | [Dynamic Programming](docs/dynamic_programming.md) | [House Robber](https://leetcode.com/problems/house-robber/) (NC150) | Medium | [House Robber](https://www.youtube.com/watch?v=73r3KWiEvyk) | [Playground](practice/house_robber.py) |
 | 94 | [Dynamic Programming](docs/dynamic_programming.md) | [House Robber II](https://leetcode.com/problems/house-robber-ii/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=rWAJCfYYOvM) |  |
 | 95 | [Dynamic Programming](docs/dynamic_programming.md) | [Decode Ways](https://leetcode.com/problems/decode-ways/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=6aEyTjOwlJU) | [Code](practice/decode_ways.py) |
 | 96 | [Dynamic Programming](docs/dynamic_programming.md) | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=lXVy6YWFcRM) |  |
@@ -224,7 +224,7 @@ The Meeting Rooms II template is intentionally incomplete. Run its isolated
 tests with:
 
 ```bash
-python3 -m unittest discover -s practice/tests -t . -p 'test_meeting_rooms_ii.py' -v
+python3 -m unittest discover -s tests -p 'test_meeting_rooms_ii.py' -v
 ```
 
 The Subsets playground is intentionally incomplete. Run it with:
@@ -240,4 +240,10 @@ python3 -m practice.merge_two_sorted_lists
 ```
 
 All problem files, including completed solutions and unfinished playgrounds, are in `practice/`.
-Tests are in `tests/` and `practice/tests/`.
+Tests are in `tests/`.
+
+The House Robber playground is unfinished. Check your solution with:
+
+```bash
+python3 -m unittest tests.test_house_robber -v
+```
