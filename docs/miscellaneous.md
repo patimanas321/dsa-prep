@@ -28,13 +28,14 @@ minima.
 **Use it when:** A cache must evict the least-frequently used key and break
 frequency ties by recency, with fast get and put operations.
 
-LFU eviction needs both a key-to-node map and frequency-to-recency lists.
-Track the minimum frequency so eviction removes the least-recently-used key
-among those used least often.
+LFU eviction needs key-to-value and key-to-frequency maps, plus a
+least-to-most-recently-used ordered collection for each frequency. Track the
+minimum frequency so eviction removes the least-recently-used key among those
+used least often.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | O(1) expected per operation | O(capacity) | [NeetCodeIO](https://www.youtube.com/watch?v=bLEIHn-DgoA) |  |
+| [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | O(1) expected per operation | O(capacity) | [NeetCodeIO](https://www.youtube.com/watch?v=bLEIHn-DgoA) | [Code](../practice/lfu_cache.py) |
 
 ## 3. Rate limiting and time-window questions
 

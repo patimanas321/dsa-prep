@@ -20,13 +20,15 @@ but may skip elements. A subset has no order; a permutation's order matters.
 | --- | --- | --- | --- | --- |
 | Medium | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Input order is irrelevant; use a set and start a run only when its predecessor is absent. | [Video](https://www.youtube.com/watch?v=P6RZZMu_maU) | [Open](../practice/longest_consecutive_sequence.py) |
 | Medium | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Preserve input order, but values may have gaps; use subsequence DP or the O(n log n) tails approach. | [Video](https://www.youtube.com/watch?v=cjWnW0hdF1Y) | [Open](../practice/longest_increasing_subsequence.py) |
+| Medium | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Find the longest sequence shared by two strings, preserving order in each but allowing gaps. | [Video](https://www.youtube.com/watch?v=Ua0GhsJSlWM) | — |
 
-### String-window variants
+### Substring variants
 
 | Difficulty | Question | Recall cue | YouTube | Local file |
 | --- | --- | --- | --- | --- |
 | Medium | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Maintain a valid window of unique characters; move the left edge past a repeated character. | [Video](https://www.youtube.com/watch?v=wiGpQwVHdE0) | [Open](../practice/longest_substring_without_repeating_characters.py) |
 | Medium | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | A window is valid when its length minus its most frequent character count is at most `k`. | [Video](https://www.youtube.com/watch?v=gqXU1UyA8pk) | — |
+| Medium | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Find the longest contiguous palindrome by expanding around each possible center. | [Video](https://www.youtube.com/watch?v=XYQecbcd6_c) | — |
 
 ## 2. Contiguous subarrays
 
@@ -114,14 +116,20 @@ but may skip elements. A subset has no order; a permutation's order matters.
 | Medium | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Treat each reachable range like a BFS level and count when extending to the next range. | [Video](https://www.youtube.com/watch?v=dJ7sWiOoK7g) | — |
 | Medium | [Gas Station](https://leetcode.com/problems/gas-station/) | A route exists if total gas covers total cost; reset the candidate start when the running fuel goes negative. Unlike Jump Game, use net fuel and a reset invariant. | [Video](https://www.youtube.com/watch?v=lJwbPZGo05A) | — |
 
-## 12. Heaps and data-structure design
+## 12. Heaps
 
 | Difficulty | Question | Recall cue | YouTube | Local file |
 | --- | --- | --- | --- | --- |
 | Medium | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Keep a min-heap of size `k`; its root is the kth largest retained value. | [Video](https://www.youtube.com/watch?v=XEmy13g1Qxc) | [Open](../practice/kth_largest_element.py) |
 | Medium | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Count words, then order by descending frequency and lexicographically for ties. | [Video](https://www.youtube.com/watch?v=x9MGKyY7GqU) | [Open](../practice/top_k_frequent_words.py) |
+
+## 13. Cache and data-structure design
+
+| Difficulty | Question | Recall cue | YouTube | Local file |
+| --- | --- | --- | --- | --- |
 | Medium | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Combine a key map with a doubly linked list for O(1) lookup, recency updates, and eviction. | [Video](https://www.youtube.com/watch?v=7ABFKPK2hD4) | [Open](../practice/lru_cache.py) |
-| Hard | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Track frequency buckets and recency within each bucket; eviction is by frequency first, unlike LRU. | [Video](https://www.youtube.com/watch?v=bLEIHn-DgoA) | — |
+| Hard | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Track frequency buckets and recency within each bucket; eviction is by frequency first, unlike LRU. | [Video](https://www.youtube.com/watch?v=bLEIHn-DgoA) | [Open](../practice/lfu_cache.py) |
+| Easy | [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Transfer items to the output stack only when it is empty; each item moves at most once in each direction. | [Video](https://www.youtube.com/watch?v=eanwa3ht3YQ) | [Open](../practice/implement_queue_using_stacks.py) |
 
 ## Category coverage
 
@@ -133,9 +141,9 @@ omitted rather than padded with unrelated questions.
 | --- | --- |
 | Arrays | 1, 2, 3, 9, 11 |
 | Strings | 1 |
-| Stacks | 5 |
-| Hash Maps and Sets | 1, 2, 3, 12 |
-| Queues and Deques | 5 |
+| Stacks | 5, 13 |
+| Hash Maps and Sets | 1, 2, 3, 13 |
+| Queues and Deques | 5, 13 |
 | Linked Lists | 7 |
 | Trees and BSTs | 8 |
 | Heaps and Priority Queues | 12 |
@@ -144,4 +152,4 @@ omitted rather than padded with unrelated questions.
 | Backtracking | 4 |
 | Greedy Algorithms | 6, 11 |
 | Bit Manipulation | Considered; no high-priority look-alike pair selected |
-| Miscellaneous | Considered; lower priority after trimming |
+| Miscellaneous | 13 (LFU); other problems considered lower priority after trimming |
