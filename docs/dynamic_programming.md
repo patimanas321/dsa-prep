@@ -146,9 +146,12 @@ def isSubsetSum(self, arr: list[int], target: int) -> bool:
 | [0/1 Knapsack](https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1) | Medium | O(n * capacity) with DP | O(capacity) | [Aditya Verma](https://www.youtube.com/watch?v=ntCGbPMeqgg) | [Code](../practice/knapsack.py) |
 | [Subset Sum](https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1) | Medium | O(n * target) with DP | O(target) | [Aditya Verma](https://www.youtube.com/watch?v=_gPcYovP7wc) | [Code](../practice/subset_sum.py) |
 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) (NC150) | Medium | O(n * target) | O(target) | [NeetCode](https://www.youtube.com/watch?v=IsvocB5BJhw) | [Code](../practice/partition_equal_subset_sum.py) |
+| [Target Sum](https://leetcode.com/problems/target-sum/) (NC150) | Medium | O(n * sum) | O(sum) | [NeetCode](https://www.youtube.com/watch?v=g0npyaQtAQM) | [Code](../practice/target_sum.py) |
 
 `n` is the number of items; `capacity` and `target` are integer
 bounds. For knapsack, maximize value rather than just tracking reachability.
+Target Sum can be transformed into a subset-counting problem; zeros double the
+number of ways because `+0` and `-0` are distinct choices.
 
 #### Forward by total: allow reuse
 
@@ -160,12 +163,6 @@ coin types first to count combinations rather than orders.
 | --- | --- | ---: | ---: | --- | --- |
 | [Coin Change](https://leetcode.com/problems/coin-change/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [NeetCode](https://www.youtube.com/watch?v=H9bfqozjoqs) | [Code](../practice/coin_change.py) |
 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [Destination Engineer (Formally Destination FAANG)](https://www.youtube.com/watch?v=khIBdTrRggk) | [Code](../practice/coin_change_ii.py) |
-
-#### Related practice
-
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [Target Sum](https://leetcode.com/problems/target-sum/) (NC150) | Medium | O(n * sum) | O(sum) | [NeetCode](https://www.youtube.com/watch?v=g0npyaQtAQM) |  |
 
 ## 3. Grid DP
 
