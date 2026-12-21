@@ -15,9 +15,8 @@ Each pattern has a base template; adapt its conditions and updates to the
 specific problem.
 
 Time bounds include work to produce results; extra-space bounds exclude
-returned output. Let n and m be input string lengths, N the number of words, K
-their average length, and Sigma the alphabet size. Trie space includes stored
-dictionary characters.
+returned output. Let n and m be input string lengths and Sigma the alphabet
+size.
 
 ## 1. Character counts and signatures
 
@@ -183,72 +182,7 @@ return -1
 | --- | --- | ---: | ---: | --- | --- |
 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | O(n + m) | O(m) | [NeetCode](https://www.youtube.com/watch?v=JoF0Z7nVSrA) |  |
 
-## 6. Tries and prefixes
-
-**Use it when:** Many words share prefixes and operations include prefix
-queries, dictionary lookup, or incremental word insertion.
-
-A trie shares common prefixes between words and supports efficient prefix
-searches.
-
-- Video: [Implement Trie: Insert, Search, StartsWith](https://www.youtube.com/watch?v=oobqoCJlHA0) — NeetCode
-
-Basic trie insertion:
-
-```python
-node = root
-for ch in word:
-    if ch not in node.children:
-        node.children[ch] = TrieNode()
-    node = node.children[ch]
-node.is_word = True
-```
-
-Start with `root = TrieNode()`. Search follows the same child links; exact-word
-search also checks `is_word`.
-
-For trie operations and wildcard search, see
-[Miscellaneous: Tries](miscellaneous.md#5-insert-exact-search-and-prefix-search).
-Grid backtracking practice is in [Backtracking](backtracking.md).
-
-## 7. Dynamic programming on strings
-
-**Use it when:** A string task asks whether a string can be segmented, or asks
-for an optimal/counting result over subsequences or edits.
-
-Define states over one or two string positions to solve segmentation,
-subsequence, or edit problems.
-
-- Video: [Longest Common Subsequence](https://www.youtube.com/watch?v=Ua0GhsJSlWM) — NeetCode
-
-For Word Break, let `dp[i]` mean `s[i:]` can be segmented:
-
-```python
-dp = [False] * (len(s) + 1)
-dp[len(s)] = True
-for i in range(len(s) - 1, -1, -1):
-    for word in words:
-        end = i + len(word)
-        if s.startswith(word, i) and dp[end]:
-            dp[i] = True
-            break
-```
-
-For two-string subsequence DP such as LCS, the state uses both string indices:
-
-```text
-dp[0][j] = dp[i][0] = 0
-if first[i - 1] == second[j - 1]:
-    dp[i][j] = dp[i - 1][j - 1] + 1
-else:
-    dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])
-```
-
-For string segmentation, subsequence, and edit-distance DP practice (including
-the local Word Break solution), see
-[Dynamic Programming](dynamic_programming.md).
-
-## 8. Length-prefixed encoding
+## 6. Length-prefixed encoding
 
 **Use it when:** You must serialize multiple arbitrary strings unambiguously,
 even when the strings contain delimiter characters.

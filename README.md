@@ -12,7 +12,7 @@ explanations whose exercises are optional.
 | Category | Patterns | Practice questions |
 |---|---:|---:|
 | [Arrays](docs/arrays.md) | 10 | 29 |
-| [Strings](docs/strings.md) | 8 | 13 |
+| [Strings](docs/strings.md) | 6 | 13 |
 | [Stacks](docs/stacks.md) | 7 | 9 |
 | [Hash Maps and Sets](docs/hash_maps_and_sets.md) | 5 | 7 |
 | [Queues and Deques](docs/queues_and_deques.md) | 2 | 1 |
@@ -25,7 +25,7 @@ explanations whose exercises are optional.
 | [Greedy Algorithms](docs/greedy.md) | 2 | 5 |
 | [Bit Manipulation](docs/bit_manipulation.md) | 2 | 3 |
 | [Miscellaneous](docs/miscellaneous.md) | 10 | 7 |
-| **Total (14 guides)** | **74** | **142** |
+| **Total (14 guides)** | **72** | **142** |
 
 ## Core practice list
 
