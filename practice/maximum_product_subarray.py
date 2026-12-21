@@ -1,4 +1,8 @@
 # Problem: https://leetcode.com/problems/maximum-product-subarray/
+#
+# Track the maximum and minimum products ending at each position. A negative
+# number can turn the minimum into the maximum. At each position, either start
+# a new subarray or extend one of the previous products; keep the best overall.
 class Solution:
     # Keep only the previous products. Time: O(n), space: O(1).
     def maxProduct(self, nums: list[int]) -> int:
