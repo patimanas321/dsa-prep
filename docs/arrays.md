@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 4 | 19 | 1 |
+| 5 | 23 | 1 |
 
 Counts and tables cover core practice; related variants and advanced exercises
 are in [optional practice](optional_practice.md).
@@ -151,11 +151,14 @@ for value in nums:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
+| [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=u89i60lYx8U) |  |
 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) (NC150) | Medium | O(n) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=bNvIQI2wAjk) | [Code](../practice/product_of_array_except_self.py) |
+| [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | O(n) expected | O(min(n, k)) | [NeetCode](https://www.youtube.com/watch?v=bcXy-T4Sc3E) |  |
 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) (NC150) | Hard | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=ZI2z5pq0TqA) | [Code](../practice/trapping_rain_water.py) |
 
 For the prefix-frequency solution to target-sum subarrays, see
 [Hash Maps and Sets](hash_maps_and_sets.md).
+For divisibility, count earlier prefix sums by remainder modulo `k`.
 
 The Trapping Rain Water local solution uses two pointers and O(1) extra space.
 
@@ -181,6 +184,14 @@ for value in nums[1:]:
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=5WZl3MMT0Eg) | [Code](../practice/maximum_subarray.py) |
+| [Maximum Absolute Sum of Any Subarray](https://leetcode.com/problems/maximum-absolute-sum-of-any-subarray/) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=y1VEygeHpGU) |  |
+| [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=fxT9KjakYPM) |  |
+| [Maximum Subarray Sum with One Deletion](https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/) | Medium | O(n) | O(1) | [Cracking FAANG](https://www.youtube.com/watch?v=fTkkeDvqeIo) |  |
+
+For absolute sums, track both maximum and minimum subarray sums. For circular
+sums, compare the ordinary maximum with the total minus the minimum subarray,
+while handling an all-negative array. For one deletion, track the best sum
+with and without a deletion.
 
 ## 6. Binary search
 

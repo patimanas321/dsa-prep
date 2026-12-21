@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 18 | 80 | 27 |
+| 18 | 76 | 27 |
 
 These exercises are outside the core list. They include similar variants,
 specialized techniques, and harder follow-ups. The split is a study-priority
@@ -14,9 +14,6 @@ Prioritize the core list and [revision checklist](revision_list.md) first.
 | Question | Difficulty | Solution video | Local file |
 | --- | --- | --- | --- |
 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [Greg Hogg](https://www.youtube.com/watch?v=UdUUnoiLkPg) |  |
-| [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | [NeetCode](https://www.youtube.com/watch?v=bcXy-T4Sc3E) |  |
-| [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | [NeetCode](https://www.youtube.com/watch?v=fxT9KjakYPM) |  |
-| [Maximum Subarray Sum with One Deletion](https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/) | Medium | [Cracking FAANG](https://www.youtube.com/watch?v=fTkkeDvqeIo) |  |
 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=fu2cD_6E8Hw) |  |
 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | [NeetCode](https://www.youtube.com/watch?v=8i-f24YFWC4) |  |
 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | [NeetCode](https://www.youtube.com/watch?v=8g78yfzMlao) |  |
