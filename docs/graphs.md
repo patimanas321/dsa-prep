@@ -13,6 +13,9 @@ Dijkstra for nonnegative weighted shortest paths. Let V be vertices and E be
 edges. Time bounds include work to produce results; extra-space bounds exclude
 returned output.
 
+Practice tables follow a suggested learning progression, starting with a
+foundational problem. Difficulty within a pattern can be subjective.
+
 ## 1. Adjacency lists with DFS or BFS
 
 **Use it when:** The input is a network and you need to explore reachability,
@@ -21,9 +24,6 @@ connected components, or shortest paths in an unweighted graph.
 Store neighbors for each node. Mark nodes visited when adding them to a stack
 or queue so they are not processed repeatedly.
 For an undirected graph, add each edge in both directions.
-
-- Videos: [Number of Islands](https://www.youtube.com/watch?v=pV2kpPD66nE) — NeetCode;
-  [Breadth First Search](https://www.youtube.com/watch?v=PV_1eeXr9Bw) — Aditya Verma
 
 ```python
 graph = [[] for _ in range(node_count)]
@@ -44,12 +44,12 @@ Use a queue instead of a stack for BFS and shortest paths in unweighted graphs.
 
 | Practice problem | What it asks | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | --- | ---: | ---: | --- | --- |
+| [Flood Fill](https://leetcode.com/problems/flood-fill/) | Recolor the four-directionally connected region from a starting pixel. | Easy | O(rows * cols) | O(rows * cols) | [Aditya Verma](https://www.youtube.com/watch?v=rIxAWaNZ9bo)<br>[Aditya Verma (BFS)](https://www.youtube.com/watch?v=PV_1eeXr9Bw) |  |
 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) (NC150) | Count four-directionally connected land regions. | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=pV2kpPD66nE) | [Code](../practice/number_of_islands.py) |
-| [Clone Graph](https://leetcode.com/problems/clone-graph/) (NC150) | Deep-copy all nodes and edges of a connected graph. | Medium | O(V + E) | O(V) | [NeetCode](https://www.youtube.com/watch?v=mQeF6bN8hMk) |  |
-| [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) (NC150) | Find the minutes for simultaneous rot to reach every fresh orange. | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=y704fEOx0s0) | [Code](../practice/rotting_oranges.py) |
 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) (NC150) | Count connected components in an undirected graph. | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=8f1XPm4WOUc) |  |
 | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) (NC150) | Check whether the graph is connected and acyclic. | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=bXsUuownnoQ) |  |
-| [Flood Fill](https://leetcode.com/problems/flood-fill/) | Recolor the four-directionally connected region from a starting pixel. | Easy | O(rows * cols) | O(rows * cols) | [Aditya Verma](https://www.youtube.com/watch?v=rIxAWaNZ9bo) |  |
+| [Clone Graph](https://leetcode.com/problems/clone-graph/) (NC150) | Deep-copy all nodes and edges of a connected graph. | Medium | O(V + E) | O(V) | [NeetCode](https://www.youtube.com/watch?v=mQeF6bN8hMk) |  |
+| [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) (NC150) | Find the minutes for simultaneous rot to reach every fresh orange. | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=y704fEOx0s0) | [Code](../practice/rotting_oranges.py) |
 
 ## 2. Topological ordering with Kahn's algorithm
 
@@ -58,8 +58,6 @@ execution order or to detect circular dependencies.
 
 For a directed acyclic graph, repeatedly take nodes with indegree zero and
 remove their outgoing edges. If not all nodes are processed, a cycle exists.
-
-- Video: [Course Schedule](https://www.youtube.com/watch?v=EgI5nU9etnU) — NeetCode
 
 ```python
 from collections import deque
@@ -93,8 +91,6 @@ nonnegative.
 
 For nonnegative edge weights, use a min-heap to process the unvisited node
 with the smallest known distance.
-
-- Video: [Network Delay Time](https://www.youtube.com/watch?v=EaphyqKU4PQ) — NeetCode
 
 ```python
 import heapq
@@ -131,8 +127,6 @@ on the number of edges or stops in a path.
 
 When a path may use at most a fixed number of edges, relax all edges once per
 round using a snapshot of the previous distances.
-
-- Video: [Cheapest Flights Within K Stops](https://www.youtube.com/watch?v=5eIK3zUdYmE) — NeetCode
 
 ```python
 distance = [float("inf")] * node_count
