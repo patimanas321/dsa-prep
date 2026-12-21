@@ -20,12 +20,12 @@ explanations whose exercises are optional.
 | [Trees and BSTs](docs/trees_and_bsts.md) | 3 | 11 |
 | [Heaps and Priority Queues](docs/heaps_and_priority_queues.md) | 4 | 6 |
 | [Graphs](docs/graphs.md) | 5 | 9 |
-| [Dynamic Programming](docs/dynamic_programming.md) | 8 | 18 |
+| [Dynamic Programming](docs/dynamic_programming.md) | 8 | 20 |
 | [Backtracking](docs/backtracking.md) | 3 | 9 |
 | [Greedy Algorithms](docs/greedy.md) | 2 | 5 |
 | [Bit Manipulation](docs/bit_manipulation.md) | 2 | 3 |
 | [Miscellaneous](docs/miscellaneous.md) | 10 | 7 |
-| **Total (14 guides)** | **74** | **132** |
+| **Total (14 guides)** | **74** | **134** |
 
 ## Core practice list
 
@@ -137,39 +137,41 @@ review. The three core Hard questions are reviewed against
 | 97 | [Dynamic Programming](docs/dynamic_programming.md) | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=cjWnW0hdF1Y) | [Code](practice/longest_increasing_subsequence.py) |
 | 98 | [Dynamic Programming](docs/dynamic_programming.md) | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=I7j0F7AHpb8) | [Code](practice/best_time_to_buy_and_sell_stock_with_cooldown.py) |
 | 99 | [Dynamic Programming](docs/dynamic_programming.md) | [Unique Paths](https://leetcode.com/problems/unique-paths/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=IlEsdxuD4lY) | [Code](practice/unique_paths.py) |
-| 100 | [Dynamic Programming](docs/dynamic_programming.md) | [0/1 Knapsack](https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=ntCGbPMeqgg) |  |
-| 101 | [Dynamic Programming](docs/dynamic_programming.md) | [Subset Sum](https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=_gPcYovP7wc) |  |
-| 102 | [Dynamic Programming](docs/dynamic_programming.md) | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=IsvocB5BJhw) |  |
-| 103 | [Dynamic Programming](docs/dynamic_programming.md) | [Coin Change](https://leetcode.com/problems/coin-change/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=H9bfqozjoqs) | [Code](practice/coin_change.py) |
-| 104 | [Dynamic Programming](docs/dynamic_programming.md) | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) (NC150) | Medium | [Destination Engineer (Formally Destination FAANG)](https://www.youtube.com/watch?v=khIBdTrRggk) |  |
-| 105 | [Dynamic Programming](docs/dynamic_programming.md) | [Target Sum](https://leetcode.com/problems/target-sum/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=g0npyaQtAQM) |  |
-| 106 | [Dynamic Programming](docs/dynamic_programming.md) | [Word Break](https://leetcode.com/problems/word-break/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=Sx9NNgInc3A) | [Code](practice/word_break.py) |
-| 107 | [Dynamic Programming](docs/dynamic_programming.md) | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=Ua0GhsJSlWM)<br>[LCS Top-Down DP](https://www.youtube.com/watch?v=hR3s9rGlMTU) |  |
-| 108 | [Dynamic Programming](docs/dynamic_programming.md) | [Edit Distance](https://leetcode.com/problems/edit-distance/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=XYi2-LPrwm4) |  |
-| 109 | [Backtracking](docs/backtracking.md) | [Subsets](https://leetcode.com/problems/subsets/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=REOH22Xwdkk) | [Code](practice/subsets.py) |
-| 110 | [Backtracking](docs/backtracking.md) | [Subsets II](https://leetcode.com/problems/subsets-ii/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=Vn2v6ajA7U0) |  |
-| 111 | [Backtracking](docs/backtracking.md) | [Combination Sum](https://leetcode.com/problems/combination-sum/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=GBKI9VSKdGg) |  |
-| 112 | [Backtracking](docs/backtracking.md) | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=FOyRpNUSFeA) |  |
-| 113 | [Backtracking](docs/backtracking.md) | [Permutations](https://leetcode.com/problems/permutations/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=FZe0UqISmUw) | [Code](practice/permutations.py) |
-| 114 | [Backtracking](docs/backtracking.md) | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=s9fokUqJ76A) |  |
-| 115 | [Backtracking](docs/backtracking.md) | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=0snEunUacZY) |  |
-| 116 | [Backtracking](docs/backtracking.md) | [Word Search](https://leetcode.com/problems/word-search/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=pfiQ_PS1g8E) | [Code](practice/word_search.py) |
-| 117 | [Backtracking](docs/backtracking.md) | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=3jvWodd7ht0) |  |
-| 118 | [Greedy Algorithms](docs/greedy.md) | [Jump Game](https://leetcode.com/problems/jump-game/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=Yan0cv2cLy8) |  |
-| 119 | [Greedy Algorithms](docs/greedy.md) | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=dJ7sWiOoK7g) |  |
-| 120 | [Greedy Algorithms](docs/greedy.md) | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=1pkOgXD63yU) |  |
-| 121 | [Greedy Algorithms](docs/greedy.md) | [Gas Station](https://leetcode.com/problems/gas-station/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=lJwbPZGo05A) |  |
-| 122 | [Greedy Algorithms](docs/greedy.md) | [Partition Labels](https://leetcode.com/problems/partition-labels/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=B7m8UmZE-vw) |  |
-| 123 | [Bit Manipulation](docs/bit_manipulation.md) | [Single Number](https://leetcode.com/problems/single-number/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=qMPX1AOa83k) |  |
-| 124 | [Bit Manipulation](docs/bit_manipulation.md) | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=5Km3utixwZs) |  |
-| 125 | [Bit Manipulation](docs/bit_manipulation.md) | [Counting Bits](https://leetcode.com/problems/counting-bits/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=RyBM56RIWrM) |  |
-| 126 | [Miscellaneous](docs/miscellaneous.md) | [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) | Easy | [Cracking FAANG](https://www.youtube.com/watch?v=A31NcxUuuU4) | [Code](practice/logger_rate_limiter.py) |
-| 127 | [Miscellaneous](docs/miscellaneous.md) | [Implement Trie](https://leetcode.com/problems/implement-trie-prefix-tree/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=oobqoCJlHA0) |  |
-| 128 | [Miscellaneous](docs/miscellaneous.md) | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=1lNK80tOTfc) |  |
-| 129 | [Miscellaneous](docs/miscellaneous.md) | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=f7JOBJIC-NA) |  |
-| 130 | [Miscellaneous](docs/miscellaneous.md) | [Happy Number](https://leetcode.com/problems/happy-number/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=ljz85bxOYJ0) |  |
-| 131 | [Miscellaneous](docs/miscellaneous.md) | [Plus One](https://leetcode.com/problems/plus-one/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=jIaA8boiG1s) |  |
-| 132 | [Miscellaneous](docs/miscellaneous.md) | [Pow(x, n)](https://leetcode.com/problems/powx-n/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=g9YQyYi4IQQ) |  |
+| 100 | [Dynamic Programming](docs/dynamic_programming.md) | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | [NeetCode](https://www.youtube.com/watch?v=d3UOz7zdE4I) | [Code](practice/unique_paths_ii.py) |
+| 101 | [Dynamic Programming](docs/dynamic_programming.md) | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | [NeetCode](https://www.youtube.com/watch?v=pGMsrvt0fpk) | [Code](practice/minimum_path_sum.py) |
+| 102 | [Dynamic Programming](docs/dynamic_programming.md) | [0/1 Knapsack](https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=ntCGbPMeqgg) |  |
+| 103 | [Dynamic Programming](docs/dynamic_programming.md) | [Subset Sum](https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=_gPcYovP7wc) |  |
+| 104 | [Dynamic Programming](docs/dynamic_programming.md) | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=IsvocB5BJhw) |  |
+| 105 | [Dynamic Programming](docs/dynamic_programming.md) | [Coin Change](https://leetcode.com/problems/coin-change/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=H9bfqozjoqs) | [Code](practice/coin_change.py) |
+| 106 | [Dynamic Programming](docs/dynamic_programming.md) | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) (NC150) | Medium | [Destination Engineer (Formally Destination FAANG)](https://www.youtube.com/watch?v=khIBdTrRggk) |  |
+| 107 | [Dynamic Programming](docs/dynamic_programming.md) | [Target Sum](https://leetcode.com/problems/target-sum/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=g0npyaQtAQM) |  |
+| 108 | [Dynamic Programming](docs/dynamic_programming.md) | [Word Break](https://leetcode.com/problems/word-break/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=Sx9NNgInc3A) | [Code](practice/word_break.py) |
+| 109 | [Dynamic Programming](docs/dynamic_programming.md) | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=Ua0GhsJSlWM)<br>[LCS Top-Down DP](https://www.youtube.com/watch?v=hR3s9rGlMTU) |  |
+| 110 | [Dynamic Programming](docs/dynamic_programming.md) | [Edit Distance](https://leetcode.com/problems/edit-distance/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=XYi2-LPrwm4) |  |
+| 111 | [Backtracking](docs/backtracking.md) | [Subsets](https://leetcode.com/problems/subsets/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=REOH22Xwdkk) | [Code](practice/subsets.py) |
+| 112 | [Backtracking](docs/backtracking.md) | [Subsets II](https://leetcode.com/problems/subsets-ii/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=Vn2v6ajA7U0) |  |
+| 113 | [Backtracking](docs/backtracking.md) | [Combination Sum](https://leetcode.com/problems/combination-sum/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=GBKI9VSKdGg) |  |
+| 114 | [Backtracking](docs/backtracking.md) | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=FOyRpNUSFeA) |  |
+| 115 | [Backtracking](docs/backtracking.md) | [Permutations](https://leetcode.com/problems/permutations/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=FZe0UqISmUw) | [Code](practice/permutations.py) |
+| 116 | [Backtracking](docs/backtracking.md) | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=s9fokUqJ76A) |  |
+| 117 | [Backtracking](docs/backtracking.md) | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=0snEunUacZY) |  |
+| 118 | [Backtracking](docs/backtracking.md) | [Word Search](https://leetcode.com/problems/word-search/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=pfiQ_PS1g8E) | [Code](practice/word_search.py) |
+| 119 | [Backtracking](docs/backtracking.md) | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=3jvWodd7ht0) |  |
+| 120 | [Greedy Algorithms](docs/greedy.md) | [Jump Game](https://leetcode.com/problems/jump-game/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=Yan0cv2cLy8) |  |
+| 121 | [Greedy Algorithms](docs/greedy.md) | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=dJ7sWiOoK7g) |  |
+| 122 | [Greedy Algorithms](docs/greedy.md) | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=1pkOgXD63yU) |  |
+| 123 | [Greedy Algorithms](docs/greedy.md) | [Gas Station](https://leetcode.com/problems/gas-station/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=lJwbPZGo05A) |  |
+| 124 | [Greedy Algorithms](docs/greedy.md) | [Partition Labels](https://leetcode.com/problems/partition-labels/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=B7m8UmZE-vw) |  |
+| 125 | [Bit Manipulation](docs/bit_manipulation.md) | [Single Number](https://leetcode.com/problems/single-number/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=qMPX1AOa83k) |  |
+| 126 | [Bit Manipulation](docs/bit_manipulation.md) | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=5Km3utixwZs) |  |
+| 127 | [Bit Manipulation](docs/bit_manipulation.md) | [Counting Bits](https://leetcode.com/problems/counting-bits/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=RyBM56RIWrM) |  |
+| 128 | [Miscellaneous](docs/miscellaneous.md) | [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) | Easy | [Cracking FAANG](https://www.youtube.com/watch?v=A31NcxUuuU4) | [Code](practice/logger_rate_limiter.py) |
+| 129 | [Miscellaneous](docs/miscellaneous.md) | [Implement Trie](https://leetcode.com/problems/implement-trie-prefix-tree/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=oobqoCJlHA0) |  |
+| 130 | [Miscellaneous](docs/miscellaneous.md) | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=1lNK80tOTfc) |  |
+| 131 | [Miscellaneous](docs/miscellaneous.md) | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=f7JOBJIC-NA) |  |
+| 132 | [Miscellaneous](docs/miscellaneous.md) | [Happy Number](https://leetcode.com/problems/happy-number/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=ljz85bxOYJ0) |  |
+| 133 | [Miscellaneous](docs/miscellaneous.md) | [Plus One](https://leetcode.com/problems/plus-one/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=jIaA8boiG1s) |  |
+| 134 | [Miscellaneous](docs/miscellaneous.md) | [Pow(x, n)](https://leetcode.com/problems/powx-n/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=g9YQyYi4IQQ) |  |
 
 ## Notes
 

@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 18 | 82 | 27 |
+| 18 | 80 | 27 |
 
 These exercises are outside the core list. They include similar variants,
 specialized techniques, and harder follow-ups. The split is a study-priority
@@ -145,8 +145,6 @@ its video explains the related unbounded-array search.
 
 | Question | Difficulty | Solution video | Local file |
 | --- | --- | --- | --- |
-| [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | [NeetCode](https://www.youtube.com/watch?v=d3UOz7zdE4I) |  |
-| [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | [NeetCode](https://www.youtube.com/watch?v=pGMsrvt0fpk) |  |
 | [Interleaving String](https://leetcode.com/problems/interleaving-string/) (NC150) | Medium | [Tushar Roy - Coding Made Simple](https://www.youtube.com/watch?v=ih2OZ9-M3OM) |  |
 | [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=wuOOOATz_IA) |  |
 | [Matrix Chain Multiplication](https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1) | Hard | [Aditya Verma](https://www.youtube.com/watch?v=9uUVFNOT3_Y) |  |

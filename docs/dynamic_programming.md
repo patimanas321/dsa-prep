@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 2 | 16 | 0 |
+| 2 | 18 | 0 |
 
 Counts and tables cover core practice; related variants and advanced exercises
 are in [optional practice](optional_practice.md).
@@ -94,6 +94,8 @@ for row in range(rows):
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Unique Paths](https://leetcode.com/problems/unique-paths/) (NC150) | Medium | O(rows * cols) | O(min(rows, cols)) | [NeetCode](https://www.youtube.com/watch?v=IlEsdxuD4lY) | [Code](../practice/unique_paths.py) |
+| [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | O(rows * cols) | O(min(rows, cols)) | [NeetCode](https://www.youtube.com/watch?v=d3UOz7zdE4I) | [Code](../practice/unique_paths_ii.py) |
+| [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | O(rows * cols) | O(min(rows, cols)) | [NeetCode](https://www.youtube.com/watch?v=pGMsrvt0fpk) | [Code](../practice/minimum_path_sum.py) |
 
 ## 4. Knapsack, subset sum, and coin change
 
