@@ -93,7 +93,7 @@ for row in range(rows):
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Unique Paths](https://leetcode.com/problems/unique-paths/) (NC150) | Medium | O(rows * cols) | O(min(rows, cols)) | [NeetCode](https://www.youtube.com/watch?v=IlEsdxuD4lY) |  |
+| [Unique Paths](https://leetcode.com/problems/unique-paths/) (NC150) | Medium | O(rows * cols) | O(min(rows, cols)) | [NeetCode](https://www.youtube.com/watch?v=IlEsdxuD4lY) | [Code](../practice/unique_paths.py) |
 
 ## 4. Knapsack, subset sum, and coin change
 
