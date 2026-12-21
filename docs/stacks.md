@@ -44,8 +44,8 @@ return not stack
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) (NC150) | Easy | O(n) | O(n) | [Valid Parentheses](https://www.youtube.com/watch?v=WTzjTskDFMg) | [Code](../practice/valid_parentheses.py) |
-| [Minimum Remove to Make Valid Parentheses](https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/) | Medium | O(n) | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=mgQ4O9iUEbg) |  |
+| [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) (NC150) | Easy | O(n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=WTzjTskDFMg) | [Code](../practice/valid_parentheses.py) |
+| [Minimum Remove to Make Valid Parentheses](https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/) | Medium | O(n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=mgQ4O9iUEbg) |  |
 | [Decode String](https://leetcode.com/problems/decode-string/) | Medium | O(n + L) | O(n + L) | [NeetCode](https://www.youtube.com/watch?v=qB0zZpBJlh8) |  |
 
 For Decode String, `n` is the encoded length and `L` is the decoded output
@@ -77,7 +77,7 @@ Reverse the comparison for next-smaller problems.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) (NC150) | Medium | O(n) | O(n) | [Daily Temperatures](https://www.youtube.com/watch?v=cTBiBSnjO3c) |  |
+| [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) (NC150) | Medium | O(n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=cTBiBSnjO3c) |  |
 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | O(n + m) | O(n) | [NeetCode](https://www.youtube.com/watch?v=68a1Dc_qVq4) |  |
 | [Car Fleet](https://leetcode.com/problems/car-fleet/) (NC150) | Medium | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=Pr6T-3yB9RM) |  |
 
@@ -137,7 +137,7 @@ answer = stack[-1]
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) (NC150) | Medium | O(n) | O(n) | [Evaluate Reverse Polish Notation](https://www.youtube.com/watch?v=iu0082c4HDE) |  |
+| [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) (NC150) | Medium | O(n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=iu0082c4HDE) |  |
 
 ## 5. Stack with auxiliary state
 
@@ -164,7 +164,7 @@ def get_min():
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Min Stack](https://leetcode.com/problems/min-stack/) (NC150) | Medium | O(1) per operation | O(n) | [Design Min Stack](https://www.youtube.com/watch?v=qkLl7nAwDPo) |  |
+| [Min Stack](https://leetcode.com/problems/min-stack/) (NC150) | Medium | O(1) per operation | O(n) | [NeetCode](https://www.youtube.com/watch?v=qkLl7nAwDPo) |  |
 
 ## 6. Implementing one structure using another
 
@@ -197,7 +197,7 @@ implementation has amortized O(1) operations.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | O(1) amortized per operation | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=eanwa3ht3YQ) | [Code](../practice/implement_queue_using_stacks.py) |
+| [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | O(1) amortized per operation | O(n) | [NeetCode](https://www.youtube.com/watch?v=eanwa3ht3YQ) | [Code](../practice/implement_queue_using_stacks.py) |
 
 ## 7. Recursive stack operations
 

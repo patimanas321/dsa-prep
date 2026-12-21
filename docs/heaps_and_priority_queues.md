@@ -36,7 +36,7 @@ for value in values:
 | Practice problem | Difficulty | Heap-approach time | Heap extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) (NC150) | Medium | O(n log k) | O(k) | [NeetCode](https://www.youtube.com/watch?v=XEmy13g1Qxc) | [Code](../practice/kth_largest_element.py) |
-| [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) (NC150) | Medium | O(n + u log k) with a heap | O(u) | [Top K Frequent Elements](https://www.youtube.com/watch?v=YPTqKIgVk-k) |  |
+| [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) (NC150) | Medium | O(n + u log k) with a heap | O(u) | [NeetCode](https://www.youtube.com/watch?v=YPTqKIgVk-k) |  |
 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) (NC150) | Medium | O(n log k) | O(k) | [NeetCode](https://www.youtube.com/watch?v=rI2EBUEMfTk) |  |
 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) (NC150) | Easy | O(log k) per add | O(k) | [NeetCode](https://www.youtube.com/watch?v=hOjcdrqMoQ8) |  |
 
@@ -98,7 +98,7 @@ while heap:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) (NC150) | Hard | O(N log k) | O(k) | [Merge K Sorted Lists](https://www.youtube.com/watch?v=q5a5OiGbT6Q) |  |
+| [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) (NC150) | Hard | O(N log k) | O(k) | [NeetCode](https://www.youtube.com/watch?v=q5a5OiGbT6Q) |  |
 
 Here, `N` is the total number of nodes and `k` is the number of lists.
 

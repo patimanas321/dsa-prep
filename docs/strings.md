@@ -40,7 +40,7 @@ key = tuple(counts)
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Valid Anagram](https://leetcode.com/problems/valid-anagram/) (NC150) | Easy | O(n) | O(1) for a fixed alphabet | [Valid Anagram](https://www.youtube.com/watch?v=9UtInBqnCgA) |  |
+| [Valid Anagram](https://leetcode.com/problems/valid-anagram/) (NC150) | Easy | O(n) | O(1) for a fixed alphabet | [NeetCode](https://www.youtube.com/watch?v=9UtInBqnCgA) |  |
 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | O(n + m) | O(1) for a fixed alphabet | [NeetCode](https://www.youtube.com/watch?v=G8xtZy0fDKg) |  |
 
 For grouping strings by a canonical character-count key, see the
@@ -73,7 +73,7 @@ or `right - 1`.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) (NC150) | Easy | O(n) | O(1) | [Valid Palindrome](https://www.youtube.com/watch?v=jJXJ16kPFWg) |  |
+| [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=jJXJ16kPFWg) |  |
 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=JrxRYBwG6EI) |  |
 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | O(n + m) | O(1) | [Aditya Verma](https://www.youtube.com/watch?v=QVntmksK2es) |  |
 
@@ -106,7 +106,7 @@ The window state and invalidity condition depend on the problem.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) (NC150) | Medium | O(n) expected | O(min(n, Sigma)) | [Longest Substring Without Repeating Characters](https://www.youtube.com/watch?v=wiGpQwVHdE0) | [Code](../practice/longest_substring_without_repeating_characters.py) |
+| [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) (NC150) | Medium | O(n) expected | O(min(n, Sigma)) | [NeetCode](https://www.youtube.com/watch?v=wiGpQwVHdE0) | [Code](../practice/longest_substring_without_repeating_characters.py) |
 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) (NC150) | Medium | O(n) | O(1) for uppercase English letters | [NeetCode](https://www.youtube.com/watch?v=gqXU1UyA8pk) |  |
 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) (NC150) | Hard | O(n + m) | O(Sigma) | [NeetCode](https://www.youtube.com/watch?v=jSto0O4AJbM) |  |
 | [Longest K Unique Characters Substring](https://www.geeksforgeeks.org/problems/longest-k-unique-characters-substring0853/1) | Medium | O(n) expected | O(min(n, Sigma)) | [Aditya Verma](https://www.youtube.com/watch?v=Lav6St0W_pQ) |  |
@@ -137,7 +137,7 @@ for center in range(len(s)):
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) (NC150) | Medium | O(n^2) | O(1), excluding output | [Longest Palindromic Substring](https://www.youtube.com/watch?v=XYQecbcd6_c) |  |
+| [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) (NC150) | Medium | O(n^2) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=XYQecbcd6_c) |  |
 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) (NC150) | Medium | O(n^2) | O(1) | [NeetCode](https://www.youtube.com/watch?v=4RACzI5-du8) |  |
 
 ## 5. String matching and KMP
@@ -181,7 +181,7 @@ return -1
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | O(n + m) | O(m) | [KMP: Find the First Occurrence in a String](https://www.youtube.com/watch?v=JoF0Z7nVSrA) |  |
+| [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | O(n + m) | O(m) | [NeetCode](https://www.youtube.com/watch?v=JoF0Z7nVSrA) |  |
 
 ## 6. Tries and prefixes
 
@@ -273,6 +273,6 @@ while index < len(encoded):
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) (NC150) | Medium | O(S) | O(N) temporary references, excluding output | [Encode and Decode Strings](https://www.youtube.com/watch?v=B1k_sxOSgv8) |  |
+| [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) (NC150) | Medium | O(S) | O(N) temporary references, excluding output | [NeetCode](https://www.youtube.com/watch?v=B1k_sxOSgv8) |  |
 
 `S` is the total number of characters and `N` is the number of strings.

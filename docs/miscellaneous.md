@@ -99,7 +99,7 @@ node.is_word = True
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Implement Trie](https://leetcode.com/problems/implement-trie-prefix-tree/) (NC150) | Medium | O(L) per operation | O(S) | [Implement Trie: Insert, Search, StartsWith](https://www.youtube.com/watch?v=oobqoCJlHA0) |  |
+| [Implement Trie](https://leetcode.com/problems/implement-trie-prefix-tree/) (NC150) | Medium | O(L) per operation | O(S) | [NeetCode](https://www.youtube.com/watch?v=oobqoCJlHA0) |  |
 
 `S` is the total number of characters inserted; `L` is the query length.
 
@@ -183,7 +183,7 @@ The tree is complete after accepting `n - 1` edges.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Redundant Connection](https://leetcode.com/problems/redundant-connection/) (NC150) | Medium | O(n * alpha(n)) | O(n) | [NeetCodeIO](https://www.youtube.com/watch?v=1lNK80tOTfc) |  |
+| [Redundant Connection](https://leetcode.com/problems/redundant-connection/) (NC150) | Medium | O(n * alpha(n)) | O(n) | [NeetCode](https://www.youtube.com/watch?v=1lNK80tOTfc) |  |
 | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) (NC150) | Medium | O(n^2) with Prim; O(n^2 log n) with Kruskal | O(n) with Prim; O(n^2) with Kruskal | [NeetCode](https://www.youtube.com/watch?v=f7JOBJIC-NA) |  |
 
 ## 8. Number properties and cycles
@@ -207,7 +207,7 @@ while True:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Happy Number](https://leetcode.com/problems/happy-number/) (NC150) | Easy | O(log n) | O(1) | [Happy Number](https://www.youtube.com/watch?v=ljz85bxOYJ0) |  |
+| [Happy Number](https://leetcode.com/problems/happy-number/) (NC150) | Easy | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=ljz85bxOYJ0) |  |
 
 ```python
 sign = -1 if value < 0 else 1
@@ -270,7 +270,7 @@ while exponent:
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Plus One](https://leetcode.com/problems/plus-one/) (NC150) | Easy | O(n) | O(1), modifying input | [NeetCode](https://www.youtube.com/watch?v=jIaA8boiG1s) |  |
-| [Pow(x, n)](https://leetcode.com/problems/powx-n/) (NC150) | Medium | O(log abs(n)) | O(1) | [Pow(x, n)](https://www.youtube.com/watch?v=g9YQyYi4IQQ) |  |
+| [Pow(x, n)](https://leetcode.com/problems/powx-n/) (NC150) | Medium | O(log abs(n)) | O(1) | [NeetCode](https://www.youtube.com/watch?v=g9YQyYi4IQQ) |  |
 
 `n` and `m` are the lengths of the input strings.
 

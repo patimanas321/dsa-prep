@@ -44,7 +44,7 @@ Use a queue instead of a stack for BFS and shortest paths in unweighted graphs.
 
 | Practice problem | What it asks | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | --- | ---: | ---: | --- | --- |
-| [Number of Islands](https://leetcode.com/problems/number-of-islands/) (NC150) | Count four-directionally connected land regions. | Medium | O(rows * cols) | O(rows * cols) | [Number of Islands](https://www.youtube.com/watch?v=pV2kpPD66nE) | [Code](../practice/number_of_islands.py) |
+| [Number of Islands](https://leetcode.com/problems/number-of-islands/) (NC150) | Count four-directionally connected land regions. | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=pV2kpPD66nE) | [Code](../practice/number_of_islands.py) |
 | [Clone Graph](https://leetcode.com/problems/clone-graph/) (NC150) | Deep-copy all nodes and edges of a connected graph. | Medium | O(V + E) | O(V) | [NeetCode](https://www.youtube.com/watch?v=mQeF6bN8hMk) |  |
 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) (NC150) | Find the minutes for simultaneous rot to reach every fresh orange. | Medium | O(rows * cols) | O(rows * cols) | [NeetCode](https://www.youtube.com/watch?v=y704fEOx0s0) | [Code](../practice/rotting_oranges.py) |
 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) (NC150) | Count connected components in an undirected graph. | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=8f1XPm4WOUc) |  |
@@ -77,7 +77,7 @@ while queue:
 
 | Practice problem | What it asks | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | --- | ---: | ---: | --- | --- |
-| [Course Schedule](https://leetcode.com/problems/course-schedule/) (NC150) | Decide whether all courses can be finished. | Medium | O(V + E) | O(V + E) | [Course Schedule](https://www.youtube.com/watch?v=EgI5nU9etnU) |  |
+| [Course Schedule](https://leetcode.com/problems/course-schedule/) (NC150) | Decide whether all courses can be finished. | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=EgI5nU9etnU) |  |
 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) (NC150) | Return a valid ordering of courses or an empty list if impossible. | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=Akt3glAwyfY) | [Code](../practice/topological_sort.py) |
 
 ## 3. Dijkstra's algorithm
@@ -109,7 +109,7 @@ while heap:
 
 | Practice problem | What it asks | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | --- | ---: | ---: | --- | --- |
-| [Network Delay Time](https://leetcode.com/problems/network-delay-time/) (NC150) | Find the latest shortest-path arrival time from a source. | Medium | O((V + E) log V) | O(V + E) | [Network Delay Time](https://www.youtube.com/watch?v=EaphyqKU4PQ) |  |
+| [Network Delay Time](https://leetcode.com/problems/network-delay-time/) (NC150) | Find the latest shortest-path arrival time from a source. | Medium | O((V + E) log V) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=EaphyqKU4PQ) |  |
 
 Do not use Dijkstra when edges can have negative weights.
 

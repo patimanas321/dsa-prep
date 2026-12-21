@@ -29,7 +29,7 @@ for value in nums:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Single Number](https://leetcode.com/problems/single-number/) (NC150) | Easy | O(n) | O(1) | [Single Number](https://www.youtube.com/watch?v=qMPX1AOa83k) |  |
+| [Single Number](https://leetcode.com/problems/single-number/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=qMPX1AOa83k) |  |
 
 ## 2. Read and transform bits
 
@@ -67,7 +67,7 @@ for value in range(1, n + 1):
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) (NC150) | Easy | O(w) | O(1) | [Number of 1 Bits](https://www.youtube.com/watch?v=5Km3utixwZs) |  |
+| [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) (NC150) | Easy | O(w) | O(1) | [NeetCode](https://www.youtube.com/watch?v=5Km3utixwZs) |  |
 | [Counting Bits](https://leetcode.com/problems/counting-bits/) (NC150) | Easy | O(n) | O(1), excluding the result | [NeetCode](https://www.youtube.com/watch?v=RyBM56RIWrM) |  |
 
 For addition without `+`, XOR gives the partial sum and AND shifted left gives

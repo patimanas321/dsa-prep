@@ -69,7 +69,7 @@ For other problems, change the condition that decides which pointer moves.
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=cQ1Oz4ckceM) | [Code](../practice/two_sum_ii.py) |
-| [3Sum](https://leetcode.com/problems/3sum/) (NC150) | Medium | O(n^2) | O(1), excluding sort workspace | [3Sum](https://www.youtube.com/watch?v=jzZsG8n2R9A) | [Code](../practice/three_sum.py) |
+| [3Sum](https://leetcode.com/problems/3sum/) (NC150) | Medium | O(n^2) | O(1), excluding sort workspace | [NeetCode](https://www.youtube.com/watch?v=jzZsG8n2R9A) | [Code](../practice/three_sum.py) |
 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=UuiTKBwPgAo) | [Code](../practice/container_with_most_water.py) |
 
 ## 3. Sliding window
@@ -180,7 +180,7 @@ for value in nums[1:]:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) (NC150) | Medium | O(n) | O(1) | [Maximum Subarray](https://www.youtube.com/watch?v=5WZl3MMT0Eg) | [Code](../practice/maximum_subarray.py) |
+| [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=5WZl3MMT0Eg) | [Code](../practice/maximum_subarray.py) |
 
 ## 6. Binary search
 
@@ -210,7 +210,7 @@ return -1
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Binary Search](https://leetcode.com/problems/binary-search/) (NC150) | Easy | O(log n) | O(1) | [Binary Search](https://www.youtube.com/watch?v=s4DPM8ct1pI) |  |
+| [Binary Search](https://leetcode.com/problems/binary-search/) (NC150) | Easy | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=s4DPM8ct1pI) |  |
 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) (NC150) | Medium | O(log(rows * cols)) | O(1) | [NeetCode](https://www.youtube.com/watch?v=Ber2pi2C0j0) |  |
 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=U8XENwh8Oy8) | [Code](../practice/search_in_rotated_sorted_array.py) |
 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=nIVW4P8b1VA) |  |
@@ -243,7 +243,7 @@ for start, end in sorted(intervals):
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Merge Intervals](https://leetcode.com/problems/merge-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace | [Merge Intervals](https://www.youtube.com/watch?v=44H3cEC2fFM) |  |
+| [Merge Intervals](https://leetcode.com/problems/merge-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=44H3cEC2fFM) |  |
 | [Insert Interval](https://leetcode.com/problems/insert-interval/) (NC150) | Medium | O(n) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=A8NUOmlwOlM) |  |
 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=nONCGxWoUfM) |  |
 | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) (NC150) | Easy | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=PaJxqZVPhbg) |  |
@@ -292,7 +292,7 @@ def spiral_order(matrix):
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) (NC150) | Medium | O(rows * cols) | O(1), excluding output | [Spiral Matrix](https://www.youtube.com/watch?v=BJnMZNwUk1M) | [Code](../practice/spiral_matrix.py) |
+| [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) (NC150) | Medium | O(rows * cols) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=BJnMZNwUk1M) | [Code](../practice/spiral_matrix.py) |
 | [Rotate Image](https://leetcode.com/problems/rotate-image/) (NC150) | Medium | O(n^2) | O(1) | [NeetCode](https://www.youtube.com/watch?v=fMSJSS7eO1w) |  |
 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) (NC150) | Medium | O(rows * cols) | O(1) | [NeetCode](https://www.youtube.com/watch?v=T41rL0L3Pnw) |  |
 
@@ -320,7 +320,7 @@ while i < len(nums):
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Missing Number](https://leetcode.com/problems/missing-number/) (NC150) | Easy | O(n) | O(1) | [Missing Number](https://www.youtube.com/watch?v=WnPLSRLSANE) |  |
+| [Missing Number](https://leetcode.com/problems/missing-number/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=WnPLSRLSANE) |  |
 
 ## 10. In-place permutation
 

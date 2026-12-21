@@ -35,7 +35,7 @@ new_head = previous
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) (NC150) | Easy | O(n) | O(1) | [Reverse Linked List](https://www.youtube.com/watch?v=G0_I-ZF0S38) |  |
+| [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=G0_I-ZF0S38) |  |
 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=RF_M9tX4Eag) |  |
 
 ## 2. Fast and slow pointers
@@ -57,7 +57,7 @@ while fast and fast.next:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) (NC150) | Easy | O(n) | O(1) | [Linked List Cycle](https://www.youtube.com/watch?v=gBTe7lFR3vc) |  |
+| [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=gBTe7lFR3vc) |  |
 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | O(n) | O(1) | [Xavier Elon](https://www.youtube.com/watch?v=pfA0VuvwpVg) |  |
 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=wjYnzkAhcNk) |  |
 
@@ -88,7 +88,7 @@ return dummy.next
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) (NC150) | Easy | O(n + m) | O(1) | [Merge Two Sorted Lists](https://www.youtube.com/watch?v=XIdigk956u0) | [Code](../practice/merge_two_sorted_lists.py) |
+| [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) (NC150) | Easy | O(n + m) | O(1) | [NeetCode](https://www.youtube.com/watch?v=XIdigk956u0) | [Code](../practice/merge_two_sorted_lists.py) |
 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=XVuQxVej6y8) |  |
 | [Reorder List](https://leetcode.com/problems/reorder-list/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=S5bfdUTrKLM) |  |
 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) (NC150) | Medium | O(max(n, m)) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=wgFPrzTjm7s) |  |
@@ -113,7 +113,7 @@ split the interleaved nodes into the original and copied lists
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) (NC150) | Medium | O(n) | O(1), excluding output | [Copy List with Random Pointer](https://www.youtube.com/watch?v=5Y2EiZST97Y) |  |
+| [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) (NC150) | Medium | O(n) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=5Y2EiZST97Y) |  |
 
 In the Add Two Numbers row above, `n` and `m` are the two list lengths.
 

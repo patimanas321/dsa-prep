@@ -45,7 +45,7 @@ return jumps
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Jump Game](https://leetcode.com/problems/jump-game/) (NC150) | Medium | O(n) | O(1) | [Jump Game](https://www.youtube.com/watch?v=Yan0cv2cLy8) |  |
+| [Jump Game](https://leetcode.com/problems/jump-game/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=Yan0cv2cLy8) |  |
 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=dJ7sWiOoK7g) |  |
 
 ## 2. Greedy choices with a scan
@@ -88,7 +88,7 @@ return start if total >= 0 else -1
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=1pkOgXD63yU) |  |
-| [Gas Station](https://leetcode.com/problems/gas-station/) (NC150) | Medium | O(n) | O(1) | [Gas Station](https://www.youtube.com/watch?v=lJwbPZGo05A) |  |
+| [Gas Station](https://leetcode.com/problems/gas-station/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=lJwbPZGo05A) |  |
 | [Partition Labels](https://leetcode.com/problems/partition-labels/) (NC150) | Medium | O(n) | O(min(n, Sigma)) | [NeetCode](https://www.youtube.com/watch?v=B7m8UmZE-vw) |  |
 
 The [Maximum Subarray](arrays.md) problem is also part of the selected

@@ -34,8 +34,8 @@ def dfs(node):
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) (NC150) | Easy | O(n) | O(h) | [Maximum Depth of Binary Tree](https://www.youtube.com/watch?v=hTM3phVI6YQ) |  |
-| [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) (NC150) | Easy | O(n) | O(h) | [NeetCodeIO](https://www.youtube.com/watch?v=K81C31ytOZE) | [Code](../practice/diameter_of_binary_tree.py) |
+| [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) (NC150) | Easy | O(n) | O(h) | [NeetCode](https://www.youtube.com/watch?v=hTM3phVI6YQ) |  |
+| [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) (NC150) | Easy | O(n) | O(h) | [NeetCode](https://www.youtube.com/watch?v=K81C31ytOZE) | [Code](../practice/diameter_of_binary_tree.py) |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) (NC150) | Easy | O(n) | O(h) | [NeetCode](https://www.youtube.com/watch?v=OnSn2XEQ4MY) |  |
 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) (NC150) | Easy | O(n) | O(h) | [NeetCode](https://www.youtube.com/watch?v=QfJsau0ItOY) |  |
 | [Same Tree](https://leetcode.com/problems/same-tree/) (NC150) | Easy | O(min(n, m)) | O(h) | [NeetCode](https://www.youtube.com/watch?v=vRbbcKXCxOw) |  |
@@ -67,7 +67,7 @@ while queue:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) (NC150) | Medium | O(n) | O(w), excluding output | [Binary Tree Level Order Traversal](https://www.youtube.com/watch?v=6ZnyEApgFYg) |  |
+| [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) (NC150) | Medium | O(n) | O(w), excluding output | [NeetCode](https://www.youtube.com/watch?v=6ZnyEApgFYg) |  |
 
 ## 3. Use BST ordering
 
@@ -91,6 +91,6 @@ while node:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) (NC150) | Medium | O(n) | O(h) | [Validate Binary Search Tree](https://www.youtube.com/watch?v=s6ATEkipzow) | [Code](../practice/validate_binary_search_tree.py) |
+| [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) (NC150) | Medium | O(n) | O(h) | [NeetCode](https://www.youtube.com/watch?v=s6ATEkipzow) | [Code](../practice/validate_binary_search_tree.py) |
 | [Lowest Common Ancestor of a BST](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) (NC150) | Medium | O(h) | O(1) | [NeetCode](https://www.youtube.com/watch?v=gs2LMfuOR9k) |  |
 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) (NC150) | Medium | O(h + k) | O(h) | [NeetCode](https://www.youtube.com/watch?v=5LUXSvjmGCw) |  |

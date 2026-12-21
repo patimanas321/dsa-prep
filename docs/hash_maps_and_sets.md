@@ -32,7 +32,7 @@ For pair-sum problems, look up the complement before storing the current value.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Two Sum](https://leetcode.com/problems/two-sum/) (NC150) | Easy | O(n) expected | O(n) | [Two Sum](https://www.youtube.com/watch?v=KLlXCFG5TnA) | [Code](../practice/two_sum.py) |
+| [Two Sum](https://leetcode.com/problems/two-sum/) (NC150) | Easy | O(n) expected | O(n) | [NeetCode](https://www.youtube.com/watch?v=KLlXCFG5TnA) | [Code](../practice/two_sum.py) |
 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) (NC150) | Easy | O(n) expected | O(n) | [NeetCode](https://www.youtube.com/watch?v=3OamzN90kPg) |  |
 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) (NC150) | Medium | O(n) expected | O(n) | [NeetCode](https://www.youtube.com/watch?v=P6RZZMu_maU) | [Code](../practice/longest_consecutive_sequence.py) |
 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) (NC150) | Medium | O(1) for the fixed 9x9 board | O(1) | [NeetCode](https://www.youtube.com/watch?v=TjFXEUCMqI8) |  |
@@ -78,7 +78,7 @@ for word in words:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Group Anagrams](https://leetcode.com/problems/group-anagrams/) (NC150) | Medium | O(N * K) | O(N) signature metadata | [Group Anagrams](https://www.youtube.com/watch?v=vzdNOK2oB2E) | [Code](../practice/group_anagrams.py) |
+| [Group Anagrams](https://leetcode.com/problems/group-anagrams/) (NC150) | Medium | O(N * K) | O(N) signature metadata | [NeetCode](https://www.youtube.com/watch?v=vzdNOK2oB2E) | [Code](../practice/group_anagrams.py) |
 
 ## 4. Prefix-sum frequencies
 
@@ -101,7 +101,7 @@ for value in nums:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | O(n) expected | O(n) | [Subarray Sum Equals K](https://www.youtube.com/watch?v=fFVZt-6sgyo) |  |
+| [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | O(n) expected | O(n) | [NeetCode](https://www.youtube.com/watch?v=fFVZt-6sgyo) |  |
 
 ## 5. Hash map plus linked list
 
@@ -124,4 +124,4 @@ capacity is exceeded, remove the node before the tail and delete its map entry.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [LRU Cache](https://leetcode.com/problems/lru-cache/) (NC150) | Medium | O(1) expected per operation | O(capacity) | [LRU Cache](https://www.youtube.com/watch?v=7ABFKPK2hD4) | [Code](../practice/lru_cache.py) |
+| [LRU Cache](https://leetcode.com/problems/lru-cache/) (NC150) | Medium | O(1) expected per operation | O(capacity) | [NeetCode](https://www.youtube.com/watch?v=7ABFKPK2hD4) | [Code](../practice/lru_cache.py) |

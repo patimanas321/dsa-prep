@@ -14,8 +14,8 @@ Prioritize the core list and [revision checklist](revision_list.md) first.
 | Question | Difficulty | Solution video | Local file |
 | --- | --- | --- | --- |
 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [Greg Hogg](https://www.youtube.com/watch?v=UdUUnoiLkPg) |  |
-| [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | [NeetCodeIO](https://www.youtube.com/watch?v=bcXy-T4Sc3E) |  |
-| [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | [NeetCodeIO](https://www.youtube.com/watch?v=fxT9KjakYPM) |  |
+| [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | [NeetCode](https://www.youtube.com/watch?v=bcXy-T4Sc3E) |  |
+| [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | [NeetCode](https://www.youtube.com/watch?v=fxT9KjakYPM) |  |
 | [Maximum Subarray Sum with One Deletion](https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/) | Medium | [Cracking FAANG](https://www.youtube.com/watch?v=fTkkeDvqeIo) |  |
 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=fu2cD_6E8Hw) |  |
 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | [NeetCode](https://www.youtube.com/watch?v=8i-f24YFWC4) |  |
@@ -56,13 +56,13 @@ its video explains the related unbounded-array search.
 | --- | --- | --- | --- |
 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | [NeetCode](https://www.youtube.com/watch?v=qYlHrAKJfyA) |  |
 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | [take U forward](https://www.youtube.com/watch?v=7PrncD7v9YQ) |  |
-| [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) (NC150) | Hard | [Maximum Area Histogram](https://www.youtube.com/watch?v=J2X70jj_I1o)<br>[Largest Rectangle in Histogram](https://www.youtube.com/watch?v=zx5Sw9130L0) |  |
-| [Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums/) | Medium | [NeetCodeIO](https://www.youtube.com/watch?v=aX1F2-DrBkQ) |  |
+| [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) (NC150) | Hard | [Maximum Area Histogram](https://www.youtube.com/watch?v=J2X70jj_I1o)<br>[NeetCode](https://www.youtube.com/watch?v=zx5Sw9130L0) |  |
+| [Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums/) | Medium | [NeetCode](https://www.youtube.com/watch?v=aX1F2-DrBkQ) |  |
 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Hard | [take U forward](https://www.youtube.com/watch?v=ttVu6G7Ayik) |  |
 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Hard | [Cracking FAANG](https://www.youtube.com/watch?v=zsJ-J08Qgdk) |  |
 | [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | Medium | [Cracking FAANG](https://www.youtube.com/watch?v=W3Rg4HVSZ9k) |  |
 | [Design a Stack With Increment Operation](https://leetcode.com/problems/design-a-stack-with-increment-operation/) | Medium | [NeetCoders](https://www.youtube.com/watch?v=riiRy5YdjVA) |  |
-| [Implement Stack Using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | [Implement Stack Using Queues](https://www.youtube.com/watch?v=rW4vm0-DLYc) |  |
+| [Implement Stack Using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | [NeetCode](https://www.youtube.com/watch?v=rW4vm0-DLYc) |  |
 | [Next Smaller Element](https://www.geeksforgeeks.org/problems/immediate-smaller-element1142/1) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=nc1AYFyvOR4) |  |
 | [Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=p9T-fE1g1pU) |  |
 | [Sort a Stack](https://www.geeksforgeeks.org/problems/sort-a-stack/1) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=MOGBRkkOhkY) |  |
@@ -82,14 +82,14 @@ its video explains the related unbounded-array search.
 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) (NC150) | Hard | [Maximum of All Subarrays of Size K](https://www.youtube.com/watch?v=xFJXtB5vSmM) |  |
 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | [NeetCode](https://www.youtube.com/watch?v=aBbsfn863oA) |  |
 | [Design Hit Counter](https://leetcode.com/problems/design-hit-counter/) | Medium | [Cracking FAANG](https://www.youtube.com/watch?v=MKihMUdG3O8) | [Code](../practice/hit_counter.py) |
-| [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium | [NeetCodeIO](https://www.youtube.com/watch?v=V-ecDfY5xEw) |  |
-| [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard | [NeetCodeIO](https://www.youtube.com/watch?v=5AY70aAHZiQ) |  |
+| [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium | [NeetCode](https://www.youtube.com/watch?v=V-ecDfY5xEw) |  |
+| [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard | [NeetCode](https://www.youtube.com/watch?v=5AY70aAHZiQ) |  |
 
 ## Linked Lists
 
 | Question | Difficulty | Solution video | Local file |
 | --- | --- | --- | --- |
-| [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | [NeetCodeIO](https://www.youtube.com/watch?v=A2_ldqM4QcY) |  |
+| [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | [NeetCode](https://www.youtube.com/watch?v=A2_ldqM4QcY) |  |
 
 ## Trees and BSTs
 
@@ -107,7 +107,7 @@ its video explains the related unbounded-array search.
 | --- | --- | --- | --- |
 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=B-QCq79-Vfw) |  |
 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | [Cracking FAANG](https://www.youtube.com/watch?v=x9MGKyY7GqU) | [Code](../practice/top_k_frequent_words.py) |
-| [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) (NC150) | Hard | [Find Median from Data Stream](https://www.youtube.com/watch?v=itmhHWaHupI) | [Code](../practice/median_finder.py) |
+| [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) (NC150) | Hard | [NeetCode](https://www.youtube.com/watch?v=itmhHWaHupI) | [Code](../practice/median_finder.py) |
 | [Kth Smallest Element](https://www.geeksforgeeks.org/problems/kth-smallest-element5635/1) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=4BfL2Hjvh8g) |  |
 | [K Largest Elements](https://www.geeksforgeeks.org/problems/k-largest-elements3736/1) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=3DdP6Ef8YZM) |  |
 | [Find K Closest Elements](https://leetcode.com/problems/find-k-closest-elements/) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=J8yLD-x7fBI) |  |
@@ -125,8 +125,8 @@ its video explains the related unbounded-array search.
 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=s-VkcjHqkGI) |  |
 | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=9z2BunfoZ5Y) |  |
 | [Word Ladder](https://leetcode.com/problems/word-ladder/) (NC150) | Hard | [NeetCode](https://www.youtube.com/watch?v=h9iTnkgv05E) |  |
-| [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | [NeetCodeIO](https://www.youtube.com/watch?v=XQlxCCx2vI4) |  |
-| [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) (NC150) | Medium | [Cheapest Flights Within K Stops](https://www.youtube.com/watch?v=5eIK3zUdYmE) |  |
+| [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | [NeetCode](https://www.youtube.com/watch?v=XQlxCCx2vI4) |  |
+| [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=5eIK3zUdYmE) |  |
 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | [Aditya Verma](https://www.youtube.com/watch?v=fYJFjbNhTZg) |  |
 | [Steps by Knight](https://practice.geeksforgeeks.org/problems/steps-by-knight5927/1) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=aS4DwjqfMfI) |  |
 | [Reorder Routes to Make All Paths Lead to the City Zero](https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=Y2xJne8gnIk) |  |
@@ -145,7 +145,7 @@ its video explains the related unbounded-array search.
 
 | Question | Difficulty | Solution video | Local file |
 | --- | --- | --- | --- |
-| [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | [NeetCodeIO](https://www.youtube.com/watch?v=d3UOz7zdE4I) |  |
+| [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | [NeetCode](https://www.youtube.com/watch?v=d3UOz7zdE4I) |  |
 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | [NeetCode](https://www.youtube.com/watch?v=pGMsrvt0fpk) |  |
 | [Interleaving String](https://leetcode.com/problems/interleaving-string/) (NC150) | Medium | [Tushar Roy - Coding Made Simple](https://www.youtube.com/watch?v=ih2OZ9-M3OM) |  |
 | [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=wuOOOATz_IA) |  |
@@ -208,10 +208,10 @@ segmentation is possible.
 | Question | Difficulty | Solution video | Local file |
 | --- | --- | --- | --- |
 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) (NC150) | Hard | [NeetCode](https://www.youtube.com/watch?v=q6IEA26hvXc) |  |
-| [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | [NeetCodeIO](https://www.youtube.com/watch?v=bLEIHn-DgoA) | [Code](../practice/lfu_cache.py) |
-| [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) (NC150) | Medium | [Design Add and Search Words with Trie DFS](https://www.youtube.com/watch?v=BTf05gs_8iU) | [Code](../practice/design_add_and_search_words_data_structure.py) |
+| [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | [NeetCode](https://www.youtube.com/watch?v=bLEIHn-DgoA) | [Code](../practice/lfu_cache.py) |
+| [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=BTf05gs_8iU) | [Code](../practice/design_add_and_search_words_data_structure.py) |
 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | [take U forward](https://www.youtube.com/watch?v=ACzkVtewUYA) |  |
-| [Accounts Merge](https://leetcode.com/problems/accounts-merge/) | Medium | [NeetCodeIO](https://www.youtube.com/watch?v=6st4IxEF-90) |  |
+| [Accounts Merge](https://leetcode.com/problems/accounts-merge/) | Medium | [NeetCode](https://www.youtube.com/watch?v=6st4IxEF-90) |  |
 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=HAgLH58IgJQ) |  |
 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=1vZswirL8Y8) |  |
 | [K-th Symbol in Grammar](https://leetcode.com/problems/kth-symbol-in-grammar/) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=5P84A0YCo_Y) |  |
