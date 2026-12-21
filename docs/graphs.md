@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 1 | 8 | 0 |
+| 1 | 9 | 0 |
 
 Counts and tables cover core practice; related variants and advanced exercises
 are in [optional practice](optional_practice.md).
@@ -79,6 +79,12 @@ while queue:
 | --- | --- | --- | ---: | ---: | --- | --- |
 | [Course Schedule](https://leetcode.com/problems/course-schedule/) (NC150) | Decide whether all courses can be finished. | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=EgI5nU9etnU) |  |
 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) (NC150) | Return a valid ordering of courses or an empty list if impossible. | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=Akt3glAwyfY) | [Code](../practice/topological_sort.py) |
+| [Find All Possible Recipes from Given Supplies](https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies/) | Find recipes that can be made from available supplies and other recipes. | Medium | O(V + E) | O(V + E) | [NeetCode](https://www.youtube.com/watch?v=AQrsAc3EcyQ) |  |
+
+For Recipes, begin with available supplies rather than every zero-indegree
+ingredient: an ingredient with no source is not necessarily available.
+Here, V counts distinct names and E counts ingredient relationships, assuming
+constant-time hashing of names.
 
 ## 3. Dijkstra's algorithm
 
