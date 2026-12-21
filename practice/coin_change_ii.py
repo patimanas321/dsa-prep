@@ -12,8 +12,9 @@ class Solution:
 
         return dp[amount]
 
-    # Bottom-up DP with coin types and amounts
-    def change2D(self, amount: int, coins: list[int]) -> int:
+
+class Solution2D:
+    def change(self, amount: int, coins: list[int]) -> int:
         n = len(coins)
         dp = [[0] * (amount + 1) for _ in range(n + 1)]
         for i in range(n + 1):

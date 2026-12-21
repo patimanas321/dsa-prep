@@ -1,6 +1,6 @@
 import unittest
 
-from practice.coin_change import Solution
+from practice.coin_change import Solution, Solution2D
 
 
 class CoinChangeTests(unittest.TestCase):
@@ -14,7 +14,7 @@ class CoinChangeTests(unittest.TestCase):
         self.assertEqual(Solution().coinChange([1], 10_000), 10_000)
 
     def test_2d_solution(self) -> None:
-        solution = Solution()
+        solution = Solution2D()
         cases = (
             ([1, 2, 5], 11, 3),
             ([2], 3, -1),
@@ -24,7 +24,7 @@ class CoinChangeTests(unittest.TestCase):
         )
         for coins, amount, expected in cases:
             with self.subTest(coins=coins, amount=amount):
-                self.assertEqual(solution.coinChange2D(coins, amount), expected)
+                self.assertEqual(solution.coinChange(coins, amount), expected)
 
 
 if __name__ == "__main__":

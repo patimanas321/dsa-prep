@@ -1,6 +1,6 @@
 import unittest
 
-from practice.subset_sum import Solution
+from practice.subset_sum import Solution, Solution2D
 
 
 class SubsetSumTests(unittest.TestCase):
@@ -25,8 +25,8 @@ class SubsetSumTests(unittest.TestCase):
         self.assertIs(solution.isSubsetSum([7], 7), True)
         self.assertIs(solution.isSubsetSum([2, 4, 6], 5), False)
 
-    def test_1d_solution(self) -> None:
-        solution = Solution()
+    def test_2d_solution(self) -> None:
+        solution = Solution2D()
         cases = (
             ([3, 34, 4, 12, 5, 2], 9, True),
             ([3, 34, 4, 12, 5, 2], 30, False),
@@ -40,7 +40,7 @@ class SubsetSumTests(unittest.TestCase):
         )
         for nums, target, expected in cases:
             with self.subTest(nums=nums, target=target):
-                self.assertIs(solution.isSubsetSum1D(nums, target), expected)
+                self.assertIs(solution.isSubsetSum(nums, target), expected)
 
 
 if __name__ == "__main__":

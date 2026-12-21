@@ -38,7 +38,8 @@ those values determine the DP dimensions.
 ## 2. One-dimensional DP
 
 **Use it when:** One index describes the subproblem, such as a position,
-amount, or day. A transition may consider several earlier states.
+amount, or day, or when a larger DP table can be compressed to one dimension.
+A transition may consider several earlier states.
 
 Use one index when the subproblem is determined by one position. If the current
 state depends only on a few previous states, keep just those values.
@@ -66,6 +67,40 @@ for value in values:
 
 The standard O(n^2) LIS DP has one state per position but considers every
 earlier position, so it uses nested loops despite its one-dimensional array.
+
+### Knapsack, subset sum, and coin change
+
+**Use it when:** You choose items to reach a target or stay within a capacity,
+and choices have limits on how often they can be used.
+
+These problems can use a 1D array even though the 2D state tracks both the
+item and the total. The local solutions put 1D in `Solution` and 2D in
+`Solution2D`. For 0/1 choices, iterate totals downward so each input item is
+used at most once.
+
+- Video: [0/1 Knapsack: Top-Down DP](https://www.youtube.com/watch?v=ntCGbPMeqgg) — Aditya Verma
+
+```python
+possible = [False] * (target + 1)
+possible[0] = True
+for value in values:
+    for total in range(target, value - 1, -1):
+        possible[total] |= possible[total - value]
+```
+
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [0/1 Knapsack](https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1) | Medium | O(n * capacity) with DP | O(capacity) | [Aditya Verma](https://www.youtube.com/watch?v=ntCGbPMeqgg) | [Code](../practice/knapsack.py) |
+| [Subset Sum](https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1) | Medium | O(n * target) with DP | O(target) | [Aditya Verma](https://www.youtube.com/watch?v=_gPcYovP7wc) | [Code](../practice/subset_sum.py) |
+| [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) (NC150) | Medium | O(n * target) | O(target) | [NeetCode](https://www.youtube.com/watch?v=IsvocB5BJhw) | [Code](../practice/partition_equal_subset_sum.py) |
+| [Coin Change](https://leetcode.com/problems/coin-change/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [NeetCode](https://www.youtube.com/watch?v=H9bfqozjoqs) | [Code](../practice/coin_change.py) |
+| [Coin Change II](https://leetcode.com/problems/coin-change-ii/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [Destination Engineer (Formally Destination FAANG)](https://www.youtube.com/watch?v=khIBdTrRggk) | [Code](../practice/coin_change_ii.py) |
+| [Target Sum](https://leetcode.com/problems/target-sum/) (NC150) | Medium | O(n * sum) | O(sum) | [NeetCode](https://www.youtube.com/watch?v=g0npyaQtAQM) |  |
+
+`n` is the number of items; `capacity` and `target` are integer
+bounds. For knapsack, maximize value rather than just tracking reachability.
+For Coin Change II, coin types may be reused; processing coin types in the
+outer loop counts combinations rather than orders.
 
 ## 3. Grid DP
 
@@ -97,39 +132,7 @@ for row in range(rows):
 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | O(rows * cols) | O(min(rows, cols)) | [NeetCode](https://www.youtube.com/watch?v=d3UOz7zdE4I) | [Code](../practice/unique_paths_ii.py) |
 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | O(rows * cols) | O(min(rows, cols)) | [NeetCode](https://www.youtube.com/watch?v=pGMsrvt0fpk) | [Code](../practice/minimum_path_sum.py) |
 
-## 4. Knapsack, subset sum, and coin change
-
-**Use it when:** You choose items to reach a target or stay within a capacity,
-and choices have limits on how often they can be used.
-
-Track which totals are achievable. For 0/1 choices, iterate totals downward so
-each input item is used at most once.
-
-- Video: [0/1 Knapsack: Top-Down DP](https://www.youtube.com/watch?v=ntCGbPMeqgg) — Aditya Verma
-
-```python
-possible = [False] * (target + 1)
-possible[0] = True
-for value in values:
-    for total in range(target, value - 1, -1):
-        possible[total] |= possible[total - value]
-```
-
-| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
-| --- | --- | ---: | ---: | --- | --- |
-| [0/1 Knapsack](https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1) | Medium | O(n * capacity) with DP | O(capacity) | [Aditya Verma](https://www.youtube.com/watch?v=ntCGbPMeqgg) | [Code](../practice/knapsack.py) |
-| [Subset Sum](https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1) | Medium | O(n * target) with DP | O(target) | [Aditya Verma](https://www.youtube.com/watch?v=_gPcYovP7wc) | [Code](../practice/subset_sum.py) |
-| [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) (NC150) | Medium | O(n * target) | O(target) | [NeetCode](https://www.youtube.com/watch?v=IsvocB5BJhw) | [Code](../practice/partition_equal_subset_sum.py) |
-| [Coin Change](https://leetcode.com/problems/coin-change/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [NeetCode](https://www.youtube.com/watch?v=H9bfqozjoqs) | [Code](../practice/coin_change.py) |
-| [Coin Change II](https://leetcode.com/problems/coin-change-ii/) (NC150) | Medium | O(amount * number of coins) | O(amount) | [Destination Engineer (Formally Destination FAANG)](https://www.youtube.com/watch?v=khIBdTrRggk) | [Code](../practice/coin_change_ii.py) |
-| [Target Sum](https://leetcode.com/problems/target-sum/) (NC150) | Medium | O(n * sum) | O(sum) | [NeetCode](https://www.youtube.com/watch?v=g0npyaQtAQM) |  |
-
-`n` is the number of items; `capacity` and `target` are integer
-bounds. For knapsack, maximize value rather than just tracking reachability.
-For Coin Change II, coin types may be reused; processing coin types in the
-outer loop counts combinations rather than orders.
-
-## 5. DP on strings and subsequences
+## 4. DP on strings and subsequences
 
 **Use it when:** A string problem asks about segmentation, subsequences, edits,
 or matches whose answers depend on positions in one or two strings.
@@ -157,7 +160,7 @@ The Word Break dictionary-scan DP takes O(n * N * L) time and O(n) DP space.
 For string rows, `n` and `m` are the input string lengths; the space-optimized
 rows use rolling DP where possible.
 
-## 6. Interval DP and split points
+## 5. Interval DP and split points
 
 **Use it when:** A solution for a range can be built by splitting it into
 smaller ranges and combining their costs.
@@ -170,7 +173,7 @@ Additional exercises for this pattern are in [optional practice](optional_practi
 
 `n` is the number of matrices.
 
-## 7. Minimax decision DP
+## 6. Minimax decision DP
 
 **Use it when:** Each choice has multiple possible outcomes and you want to
 minimize the worst-case cost.
@@ -185,7 +188,7 @@ Additional exercises for this pattern are in [optional practice](optional_practi
 `k` is the number of eggs and `m` is the answer in moves; the linked video
 uses the alternative floor-based recurrence.
 
-## 8. Tree DP
+## 7. Tree DP
 
 **Use it when:** A result for each subtree can be summarized and combined at
 its parent to form a larger path or subtree result.

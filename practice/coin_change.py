@@ -40,8 +40,9 @@ class Solution:
 
         return -1 if dp[amount] == inf else int(dp[amount])
 
-    # Bottom-up DP with coin types and amounts
-    def coinChange2D(self, coins: list[int], amount: int) -> int:
+
+class Solution2D:
+    def coinChange(self, coins: list[int], amount: int) -> int:
         n = len(coins)
         dp = [[inf] * (amount + 1) for _ in range(n + 1)]
         for i in range(n + 1):

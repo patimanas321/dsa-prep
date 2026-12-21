@@ -1,6 +1,21 @@
 # Problem: https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1
 class Solution:
     def isSubsetSum(self, arr: list[int], target: int) -> bool:
+        dp = [False] * (target + 1)
+        dp[0] = True
+
+        for num in arr:
+            # Go backwards so this number cannot be used more than once.
+            for t in range(target, num - 1, -1):
+                skip = dp[t]
+                take = dp[t - num]
+                dp[t] = take or skip
+
+        return dp[target]
+
+
+class Solution2D:
+    def isSubsetSum(self, arr: list[int], target: int) -> bool:
         n = len(arr)
         dp = [[False] * (target + 1) for _ in range(n + 1)]
         for i in range(n + 1):
@@ -17,19 +32,6 @@ class Solution:
                 dp[i][t] = take or skip
 
         return dp[n][target]
-
-    def isSubsetSum1D(self, arr: list[int], target: int) -> bool:
-        dp = [False] * (target + 1)
-        dp[0] = True
-
-        for num in arr:
-            # Go backwards so this number cannot be used more than once.
-            for t in range(target, num - 1, -1):
-                skip = dp[t]
-                take = dp[t - num]
-                dp[t] = take or skip
-
-        return dp[target]
 
 
 if __name__ == "__main__":

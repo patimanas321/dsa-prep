@@ -1,23 +1,6 @@
 # Problem: https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1
 class Solution:
     def knapsack(self, W: int, val: list[int], wt: list[int]) -> int:
-        n = len(wt)
-        dp = [[0] * (W + 1) for _ in range(n + 1)]
-
-        for i in range(1, n + 1):
-            weight = wt[i -1]
-            value = val[i -1]
-            for w in range(1, W + 1):
-                skip = dp[i-1][w]
-                take = 0
-                if weight <= w:
-                    take = value + dp[i -1][w-weight]
-                
-                dp[i][w] = max(take, skip)
-        
-        return dp[n][W]
-
-    def knapsack1D(self, W: int, val: list[int], wt: list[int]) -> int:
         dp = [0] * (W + 1)
 
         for i in range(len(wt)):
@@ -30,6 +13,25 @@ class Solution:
                 dp[w] = max(take, skip)
 
         return dp[W]
+
+
+class Solution2D:
+    def knapsack(self, W: int, val: list[int], wt: list[int]) -> int:
+        n = len(wt)
+        dp = [[0] * (W + 1) for _ in range(n + 1)]
+
+        for i in range(1, n + 1):
+            weight = wt[i - 1]
+            value = val[i - 1]
+            for w in range(1, W + 1):
+                skip = dp[i - 1][w]
+                take = 0
+                if weight <= w:
+                    take = value + dp[i - 1][w - weight]
+
+                dp[i][w] = max(take, skip)
+
+        return dp[n][W]
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 import unittest
 
-from practice.knapsack import Solution
+from practice.knapsack import Solution, Solution2D
 
 
 class KnapsackTests(unittest.TestCase):
@@ -21,8 +21,8 @@ class KnapsackTests(unittest.TestCase):
     def test_selects_best_combination(self) -> None:
         self.assertEqual(Solution().knapsack(7, [16, 19, 23], [2, 3, 4]), 42)
 
-    def test_1d_solution(self) -> None:
-        solution = Solution()
+    def test_2d_solution(self) -> None:
+        solution = Solution2D()
         cases = (
             (4, [1, 2, 3], [4, 5, 1], 3),
             (3, [1, 2, 3], [4, 5, 6], 0),
@@ -34,7 +34,7 @@ class KnapsackTests(unittest.TestCase):
         )
         for capacity, values, weights, expected in cases:
             with self.subTest(capacity=capacity, values=values, weights=weights):
-                self.assertEqual(solution.knapsack1D(capacity, values, weights), expected)
+                self.assertEqual(solution.knapsack(capacity, values, weights), expected)
 
 
 if __name__ == "__main__":
