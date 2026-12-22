@@ -1,4 +1,5 @@
-# Problem: https://leetcode.com/problems/meeting-rooms-ii/
+# Problem: https://neetcode.io/problems/meeting-schedule-ii/question?list=neetcode150
+# This solution uses lists of [start, end] rather than NeetCode's Interval objects.
 class Solution:
     def minMeetingRooms(self, intervals: list[list[int]]) -> int:
         startTimes = []

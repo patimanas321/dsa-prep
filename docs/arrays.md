@@ -242,10 +242,10 @@ for start, end in sorted(intervals):
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=44H3cEC2fFM) | [Code](../practice/merge_intervals.py) |
-| [Insert Interval](https://leetcode.com/problems/insert-interval/) (NC150) | Medium | O(n) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=A8NUOmlwOlM) |  |
-| [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=nONCGxWoUfM) |  |
-| [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) (NC150) | Easy | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=PaJxqZVPhbg) |  |
-| [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) (NC150) | Medium | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=FdzJmTCVyJU) | [Code](../practice/meeting_rooms_ii.py) |
+| [Insert Interval](https://leetcode.com/problems/insert-interval/) (NC150) | Medium | O(n) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=A8NUOmlwOlM) | [Code](../practice/insert_interval.py) |
+| [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=nONCGxWoUfM) | [Code](../practice/non_overlapping_intervals.py) |
+| [Meeting Rooms](https://neetcode.io/problems/meeting-schedule/question) (NC150) | Easy | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=PaJxqZVPhbg) | [Code](../practice/meeting_rooms.py) |
+| [Meeting Rooms II](https://neetcode.io/problems/meeting-schedule-ii/question?list=neetcode150) (NC150) | Medium | O(n log n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=FdzJmTCVyJU) | [Code](../practice/meeting_rooms_ii.py) |
 
 ## 8. Matrix traversal
 
