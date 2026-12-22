@@ -210,8 +210,8 @@ return -1
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Binary Search](https://leetcode.com/problems/binary-search/) (NC150) | Easy | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=s4DPM8ct1pI) |  |
-| [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) (NC150) | Medium | O(log(rows * cols)) | O(1) | [NeetCode](https://www.youtube.com/watch?v=Ber2pi2C0j0) |  |
+| [Binary Search](https://leetcode.com/problems/binary-search/) (NC150) | Easy | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=s4DPM8ct1pI) | [Code](../practice/binary_search.py) |
+| [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) (NC150) | Medium | O(log(rows * cols)) | O(1) | [NeetCode](https://www.youtube.com/watch?v=Ber2pi2C0j0) | [Code](../practice/search_a_2d_matrix.py) |
 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=U8XENwh8Oy8) | [Code](../practice/search_in_rotated_sorted_array.py) |
 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=nIVW4P8b1VA) |  |
 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) (NC150) | Medium | O(n log M) | O(1) | [NeetCode](https://www.youtube.com/watch?v=U2SozAs9RzA) |  |

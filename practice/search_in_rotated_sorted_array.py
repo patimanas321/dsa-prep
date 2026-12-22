@@ -16,7 +16,7 @@ class Solution:
             if nums[mid] == target:
                 return mid
 
-            # Record the sorted interval and the other interval as inclusive bounds.
+            # Identify the sorted part
             if nums[left] <= nums[mid]:
                 sorted_half = (left, mid)
                 other_half = (mid + 1, right)
@@ -24,7 +24,7 @@ class Solution:
                 sorted_half = (mid, right)
                 other_half = (left, mid - 1)
 
-            # if target falls in sorted range - binary search and find it
+            # if target falls in sorted part - binary search and find it
             sorted_start, sorted_end = sorted_half
             if nums[sorted_start] <= target <= nums[sorted_end]:
                 return self._binary_search(
