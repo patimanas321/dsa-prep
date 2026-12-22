@@ -37,8 +37,8 @@ key = tuple(counts)
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Valid Anagram](https://leetcode.com/problems/valid-anagram/) (NC150) | Easy | O(n) | O(1) for a fixed alphabet | [NeetCode](https://www.youtube.com/watch?v=9UtInBqnCgA) |  |
-| [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | O(n + m) | O(1) for a fixed alphabet | [NeetCode](https://www.youtube.com/watch?v=G8xtZy0fDKg) |  |
+| [Valid Anagram](https://leetcode.com/problems/valid-anagram/) (NC150) | Easy | O(n) | O(1) for a fixed alphabet | [NeetCode](https://www.youtube.com/watch?v=9UtInBqnCgA) | [Code](../practice/valid_anagram.py) |
+| [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | O(n + m) | O(1) for a fixed alphabet | [NeetCode](https://www.youtube.com/watch?v=G8xtZy0fDKg) | [Code](../practice/find_all_anagrams_in_a_string.py) |
 
 For grouping strings by a canonical character-count key, see the
 [Hash Maps and Sets](hash_maps_and_sets.md) guide.
@@ -68,7 +68,7 @@ or `right - 1`.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=jJXJ16kPFWg) |  |
+| [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=jJXJ16kPFWg) | [Code](../practice/valid_palindrome.py) |
 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=JrxRYBwG6EI) | [Code](../practice/valid_palindrome_ii.py) |
 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | O(n + m) | O(1) | [Aditya Verma](https://www.youtube.com/watch?v=QVntmksK2es) | [Code](../practice/is_subsequence.py) |
 
@@ -100,9 +100,9 @@ The window state and invalidity condition depend on the problem.
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) (NC150) | Medium | O(n) expected | O(min(n, Sigma)) | [NeetCode](https://www.youtube.com/watch?v=wiGpQwVHdE0) | [Code](../practice/longest_substring_without_repeating_characters.py) |
-| [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) (NC150) | Medium | O(n) | O(1) for uppercase English letters | [NeetCode](https://www.youtube.com/watch?v=gqXU1UyA8pk) |  |
-| [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) (NC150) | Hard | O(n + m) | O(Sigma) | [NeetCode](https://www.youtube.com/watch?v=jSto0O4AJbM) |  |
-| [Longest K Unique Characters Substring](https://www.geeksforgeeks.org/problems/longest-k-unique-characters-substring0853/1) | Medium | O(n) expected | O(min(n, Sigma)) | [Aditya Verma](https://www.youtube.com/watch?v=Lav6St0W_pQ) |  |
+| [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) (NC150) | Medium | O(n) | O(1) for uppercase English letters | [NeetCode](https://www.youtube.com/watch?v=gqXU1UyA8pk) | [Code](../practice/longest_repeating_character_replacement.py) |
+| [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) (NC150) | Hard | O(n + m) | O(Sigma) | [NeetCode](https://www.youtube.com/watch?v=jSto0O4AJbM) | [Code](../practice/minimum_window_substring.py) |
+| [Longest K Unique Characters Substring](https://www.geeksforgeeks.org/problems/longest-k-unique-characters-substring0853/1) | Medium | O(n) expected | O(min(n, Sigma)) | [Aditya Verma](https://www.youtube.com/watch?v=Lav6St0W_pQ) | [Code](../practice/longest_k_unique_characters_substring.py) |
 
 ## 4. Expand around center
 
