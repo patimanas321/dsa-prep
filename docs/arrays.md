@@ -214,9 +214,9 @@ return -1
 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) (NC150) | Medium | O(log(rows * cols)) | O(1) | [NeetCode](https://www.youtube.com/watch?v=Ber2pi2C0j0) | [Code](../practice/search_a_2d_matrix.py) |
 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=U8XENwh8Oy8) | [Code](../practice/search_in_rotated_sorted_array.py) |
 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) (NC150) | Medium | O(log n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=nIVW4P8b1VA) | [Code](../practice/find_minimum_in_rotated_sorted_array.py) |
-| [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) (NC150) | Medium | O(n log M) | O(1) | [NeetCode](https://www.youtube.com/watch?v=U2SozAs9RzA) |  |
-| [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | O(log n) | O(1) | [Aditya Verma](https://www.youtube.com/watch?v=zr_AoTxzn0Y) |  |
-| [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | O(log n) | O(1) | [Aditya Verma](https://www.youtube.com/watch?v=OINnBJTRrMU) |  |
+| [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) (NC150) | Medium | O(n log M) | O(1) | [NeetCode](https://www.youtube.com/watch?v=U2SozAs9RzA) | [Code](../practice/koko_eating_bananas.py) |
+| [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | O(log n) | O(1) | [Aditya Verma](https://www.youtube.com/watch?v=zr_AoTxzn0Y) | [Code](../practice/find_first_and_last_position.py) |
+| [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | O(log n) | O(1) | [Aditya Verma](https://www.youtube.com/watch?v=OINnBJTRrMU) | [Code](../practice/find_peak_element.py) |
 
 For Koko, `M` is the largest pile size.
 

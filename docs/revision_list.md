@@ -92,7 +92,7 @@ but may skip elements. A subset has no order; a permutation's order matters.
 | --- | --- | --- | --- | --- |
 | Medium | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Identify which half is sorted, then decide whether the target lies within it. | [NeetCode](https://www.youtube.com/watch?v=U8XENwh8Oy8) | [Code](../practice/search_in_rotated_sorted_array.py) |
 | Medium | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Compare the midpoint with the right boundary to keep the half containing the rotation point. | [NeetCode](https://www.youtube.com/watch?v=nIVW4P8b1VA) | [Code](../practice/find_minimum_in_rotated_sorted_array.py) |
-| Medium | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Binary-search the smallest speed whose total required hours fit the deadline. | [NeetCode](https://www.youtube.com/watch?v=U2SozAs9RzA) | — |
+| Medium | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Binary-search the smallest speed whose total required hours fit the deadline. | [NeetCode](https://www.youtube.com/watch?v=U2SozAs9RzA) | [Code](../practice/koko_eating_bananas.py) |
 
 ## 10. Dynamic-programming states
 
