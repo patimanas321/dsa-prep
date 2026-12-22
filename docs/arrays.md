@@ -156,7 +156,7 @@ for value in nums:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=u89i60lYx8U) |  |
+| [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=u89i60lYx8U) | [Code](../practice/find_pivot_index.py) |
 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) (NC150) | Medium | O(n) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=bNvIQI2wAjk) | [Code](../practice/product_of_array_except_self.py) |
 | [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | O(n) expected | O(min(n, k)) | [NeetCode](https://www.youtube.com/watch?v=bcXy-T4Sc3E) |  |
 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) (NC150) | Hard | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=ZI2z5pq0TqA) | [Code](../practice/trapping_rain_water.py) |
