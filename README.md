@@ -71,8 +71,8 @@ review. Three of the core Hard questions are reviewed against
 | 31 | [Strings](docs/strings.md) | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=9UtInBqnCgA) |  |
 | 32 | [Strings](docs/strings.md) | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | [NeetCode](https://www.youtube.com/watch?v=G8xtZy0fDKg) |  |
 | 33 | [Strings](docs/strings.md) | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=jJXJ16kPFWg) |  |
-| 34 | [Strings](docs/strings.md) | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | [NeetCode](https://www.youtube.com/watch?v=JrxRYBwG6EI) |  |
-| 35 | [Strings](docs/strings.md) | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | [Aditya Verma](https://www.youtube.com/watch?v=QVntmksK2es) |  |
+| 34 | [Strings](docs/strings.md) | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | [NeetCode](https://www.youtube.com/watch?v=JrxRYBwG6EI) | [Code](practice/valid_palindrome_ii.py) |
+| 35 | [Strings](docs/strings.md) | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | [Aditya Verma](https://www.youtube.com/watch?v=QVntmksK2es) | [Code](practice/is_subsequence.py) |
 | 36 | [Strings](docs/strings.md) | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=wiGpQwVHdE0) | [Code](practice/longest_substring_without_repeating_characters.py) |
 | 37 | [Strings](docs/strings.md) | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=gqXU1UyA8pk) |  |
 | 38 | [Strings](docs/strings.md) | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) (NC150) | Hard | [NeetCode](https://www.youtube.com/watch?v=jSto0O4AJbM) |  |

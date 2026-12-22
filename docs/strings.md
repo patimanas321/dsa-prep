@@ -69,8 +69,8 @@ or `right - 1`.
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) (NC150) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=jJXJ16kPFWg) |  |
-| [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=JrxRYBwG6EI) |  |
-| [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | O(n + m) | O(1) | [Aditya Verma](https://www.youtube.com/watch?v=QVntmksK2es) |  |
+| [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=JrxRYBwG6EI) | [Code](../practice/valid_palindrome_ii.py) |
+| [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | O(n + m) | O(1) | [Aditya Verma](https://www.youtube.com/watch?v=QVntmksK2es) | [Code](../practice/is_subsequence.py) |
 
 For Is Subsequence, scan both strings from left to right, advancing the
 subsequence pointer only when characters match.
