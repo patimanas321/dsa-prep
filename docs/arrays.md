@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 5 | 24 | 1 |
+| 5 | 22 | 1 |
 
 Counts and tables cover core practice; related variants and advanced exercises
 are in [optional practice](optional_practice.md).
@@ -27,8 +27,6 @@ searches, such as detecting duplicates or matching values.
 Use a set or dictionary to remember values or counts, often reducing repeated
 searches to one pass.
 
-- Video: [Two Sum](https://www.youtube.com/watch?v=KLlXCFG5TnA) — NeetCode
-
 Frequency-map template:
 
 ```python
@@ -47,8 +45,6 @@ other to find a pair, partition, or valid range.
 
 Move two indices through the array to find pairs or maintain a range. This is
 especially useful with sorted input.
-
-- Video: [3Sum](https://www.youtube.com/watch?v=jzZsG8n2R9A) — NeetCode
 
 Base algorithm for a sorted two-sum search:
 
@@ -80,9 +76,6 @@ be maintained as its endpoints move.
 Maintain a contiguous range. Use a fixed window for an exact size; use a
 variable window when the problem's conditions let you expand or shrink it
 safely.
-
-- Videos: [Fixed-size window](https://www.youtube.com/watch?v=KtpqeN0Goro) and
-  [variable-size window](https://www.youtube.com/watch?v=cyu_nuW5utA) — Aditya Verma
 
 Fixed-size window:
 
@@ -131,8 +124,6 @@ contributions from elements before or after that index.
 Precompute or maintain cumulative values to answer range questions or combine
 the contribution from each side of an index.
 
-- Video: [Subarray Sum Equals K](https://www.youtube.com/watch?v=fFVZt-6sgyo) — NeetCode
-
 Prefix array for range sums:
 
 ```python
@@ -175,8 +166,6 @@ and negative values mean a sliding window cannot be shrunk by a simple rule.
 Track the best-sum subarray ending at the current position; discard a negative
 running prefix when it cannot help a future subarray.
 
-- Video: [Maximum Subarray](https://www.youtube.com/watch?v=5WZl3MMT0Eg) — NeetCode
-
 Base algorithm:
 
 ```python
@@ -189,14 +178,10 @@ for value in nums[1:]:
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=5WZl3MMT0Eg) | [Code](../practice/maximum_subarray.py) |
-| [Maximum Absolute Sum of Any Subarray](https://leetcode.com/problems/maximum-absolute-sum-of-any-subarray/) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=y1VEygeHpGU) |  |
-| [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=fxT9KjakYPM) |  |
-| [Maximum Subarray Sum with One Deletion](https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/) | Medium | O(n) | O(1) | [Cracking FAANG](https://www.youtube.com/watch?v=fTkkeDvqeIo) |  |
+| [Maximum Absolute Sum of Any Subarray](https://leetcode.com/problems/maximum-absolute-sum-of-any-subarray/) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=y1VEygeHpGU) | [Code](../practice/maximum_absolute_sum_of_any_subarray.py) |
 
-For absolute sums, track both maximum and minimum subarray sums. For circular
-sums, compare the ordinary maximum with the total minus the minimum subarray,
-while handling an all-negative array. For one deletion, track the best sum
-with and without a deletion.
+For absolute sums, track both maximum and minimum subarray sums. Circular and
+one-deletion variants are in [optional practice](optional_practice.md).
 
 ## 6. Binary search
 
@@ -205,9 +190,6 @@ monotonically, so half the candidates can be discarded each step.
 
 Use the sorted order, or a monotonic yes/no condition, to discard half of the
 remaining search space at each step.
-
-- Video: [Binary Search](https://www.youtube.com/watch?v=s4DPM8ct1pI) — NeetCode
-- Video: [Binary Search on Answer](https://www.youtube.com/watch?v=IZP_8-JZqhM) — Aditya Verma
 
 Base algorithm for an exact match in a sorted array:
 
@@ -244,8 +226,6 @@ intervals, and sorting makes neighboring decisions sufficient.
 Sort intervals by their start or end, then scan once to merge overlaps or
 select non-overlapping ranges.
 
-- Video: [Merge Intervals](https://www.youtube.com/watch?v=44H3cEC2fFM) — NeetCode
-
 Base algorithm:
 
 ```python
@@ -272,8 +252,6 @@ such as by rows, diagonals, layers, or boundaries.
 
 Treat rows and columns as boundaries. Update those boundaries as you traverse
 or transform the matrix.
-
-- Video: [Spiral Matrix](https://www.youtube.com/watch?v=BJnMZNwUk1M) — NeetCode
 
 For spiral traversal, keep four boundaries and shrink each after visiting it:
 
@@ -319,8 +297,6 @@ you need missing or duplicate values with little extra space.
 
 When values are constrained to a range related to the array length, place each
 value at its matching index to find missing or duplicate values.
-
-- Video: [Missing Number](https://www.youtube.com/watch?v=WnPLSRLSANE) — NeetCode
 
 For values in `1..n`, place each value at index `value - 1`:
 
