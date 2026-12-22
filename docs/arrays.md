@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 5 | 23 | 1 |
+| 5 | 24 | 1 |
 
 Counts and tables cover core practice; related variants and advanced exercises
 are in [optional practice](optional_practice.md).
@@ -111,8 +111,13 @@ template needs a condition that makes expanding and shrinking safe.
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Max Sum Subarray of Size K (GFG)](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Easy | O(n) | O(1) | [ShashCode](https://www.youtube.com/watch?v=rGl2Z6fuAas) |  |
-| [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=aYqYMIqZx5s) |  |
+| [Max Sum Subarray of Size K (GFG)](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Easy | O(n) | O(1) | [Aditya Verma](https://www.youtube.com/watch?v=KtpqeN0Goro) | [Code](../practice/max_sum_subarray_of_size_k.py) |
+| [First Negative Integer in Every Window of Size K (GFG)](https://www.geeksforgeeks.org/problems/first-negative-integer-in-every-window-of-size-k3345/1) | Medium | O(n) | O(k) | [Aditya Verma](https://www.youtube.com/watch?v=uUXXEgK2Jh8) | [Code](../practice/first_negative_in_every_window.py) |
+| [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=aYqYMIqZx5s) | [Code](../practice/minimum_size_subarray_sum.py) |
+
+For the first-negative problem, keep a deque of negative indices and remove
+those outside the current window. The front is the first negative, or the
+answer is `0` if the deque is empty.
 
 For the optional longest-subarray-with-sum-K variant, prefix-sum indices also
 handle negative values; its sliding-window explanation assumes nonnegative

@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 18 | 76 | 26 |
+| 18 | 75 | 26 |
 
 These exercises are outside the core list. They include similar variants,
 specialized techniques, and harder follow-ups. The split is a study-priority
@@ -18,7 +18,6 @@ Prioritize the core list and [revision checklist](revision_list.md) first.
 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | [NeetCode](https://www.youtube.com/watch?v=8i-f24YFWC4) |  |
 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | [NeetCode](https://www.youtube.com/watch?v=8g78yfzMlao) |  |
 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | [take U forward](https://www.youtube.com/watch?v=JDOXKqF60RQ) | [Code](../practice/next_permutation.py) |
-| [First Negative Integer in Every Window of Size K](https://www.geeksforgeeks.org/problems/first-negative-integer-in-every-window-of-size-k3345/1) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=uUXXEgK2Jh8) |  |
 | [Longest Sub-Array with Sum K](https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=TfQPoaRDeMQ) |  |
 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | [Aditya Verma](https://www.youtube.com/watch?v=seOKHXB_w74) |  |
 | [Number of Occurrences](https://www.geeksforgeeks.org/problems/number-of-occurrence2259/1) | Easy | [Aditya Verma](https://www.youtube.com/watch?v=Ru_HhBFV3Xo) |  |

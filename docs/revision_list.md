@@ -35,7 +35,7 @@ but may skip elements. A subset has no order; a permutation's order matters.
 
 | Difficulty | Question | Recall cue | YouTube | Local file |
 | --- | --- | --- | --- | --- |
-| Easy | [Max Sum Subarray of Size K](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | The length is fixed; maintain one rolling sum and subtract the value leaving the window. | [Video](https://www.youtube.com/watch?v=rGl2Z6fuAas) | — |
+| Easy | [Max Sum Subarray of Size K](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | The length is fixed; maintain one rolling sum and subtract the value leaving the window. | [Aditya Verma](https://www.youtube.com/watch?v=KtpqeN0Goro) | [Code](../practice/max_sum_subarray_of_size_k.py) |
 | Medium | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Count earlier prefix sums equal to `current_prefix - k`; this works with negative values too. | [NeetCode](https://www.youtube.com/watch?v=fFVZt-6sgyo) | — |
 | Medium | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Kadane's transition: extend the current sum or start a new subarray at this value. | [NeetCode](https://www.youtube.com/watch?v=5WZl3MMT0Eg) | [Code](../practice/maximum_subarray.py) |
 
