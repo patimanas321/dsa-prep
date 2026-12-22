@@ -26,8 +26,6 @@ multiset, regardless of character order.
 Count characters or build a canonical key to group strings that have the same
 contents, such as anagrams.
 
-- Video: [Group Anagrams](https://www.youtube.com/watch?v=vzdNOK2oB2E) — NeetCode
-
 For lowercase English letters, use a fixed-size frequency signature:
 
 ```python
@@ -52,8 +50,6 @@ scan two strings together to check a subsequence.
 
 Compare characters from opposite ends, or skip characters according to the
 problem's rules.
-
-- Video: [Valid Palindrome](https://www.youtube.com/watch?v=jJXJ16kPFWg) — NeetCode
 
 Base palindrome check:
 
@@ -87,8 +83,6 @@ can be tracked with counts or membership as the window moves.
 Maintain a substring while tracking character counts or membership. Move the
 left edge when the current window violates the required condition.
 
-- Video: [Longest Substring Without Repeating Characters](https://www.youtube.com/watch?v=wiGpQwVHdE0) — NeetCode
-
 Variable-size window:
 
 ```python
@@ -118,8 +112,6 @@ or gap as a possible center.
 For palindrome substrings, expand outward from each character and each gap
 between characters.
 
-- Video: [Longest Palindromic Substring](https://www.youtube.com/watch?v=XYQecbcd6_c) — NeetCode
-
 Try both odd- and even-length centers:
 
 ```python
@@ -145,8 +137,6 @@ for center in range(len(s)):
 when partial matches can share reusable prefixes.
 
 Use a prefix table to avoid rechecking characters after a partial match fails.
-
-- Video: [KMP: Find the First Occurrence in a String](https://www.youtube.com/watch?v=JoF0Z7nVSrA) — NeetCode
 
 Build the longest-prefix-suffix table (`lps`) for a pattern:
 
@@ -189,8 +179,6 @@ even when the strings contain delimiter characters.
 
 Prefix each string with its length and a delimiter. Length prefixes allow the
 decoder to distinguish delimiters inside the original strings.
-
-- Video: [Encode and Decode Strings](https://www.youtube.com/watch?v=B1k_sxOSgv8) — NeetCode
 
 ```python
 encoded = "".join(f"{len(value)}#{value}" for value in values)
