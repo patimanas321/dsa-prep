@@ -289,7 +289,7 @@ def spiral_order(matrix):
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) (NC150) | Medium | O(rows * cols) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=BJnMZNwUk1M) | [Code](../practice/spiral_matrix.py) |
-| [Rotate Image](https://leetcode.com/problems/rotate-image/) (NC150) | Medium | O(n^2) | O(1) | [NeetCode](https://www.youtube.com/watch?v=fMSJSS7eO1w) |  |
+| [Rotate Image](https://leetcode.com/problems/rotate-image/) (NC150) | Medium | O(n^2) | O(1) | [NeetCode](https://www.youtube.com/watch?v=fMSJSS7eO1w) | [Code](../practice/rotate_image.py) |
 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) (NC150) | Medium | O(rows * cols) | O(1) | [NeetCode](https://www.youtube.com/watch?v=T41rL0L3Pnw) |  |
 
 ## 9. Cyclic sort and index placement

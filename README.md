@@ -64,7 +64,7 @@ review. Three of the core Hard questions are reviewed against
 | 24 | [Arrays](docs/arrays.md) | [Meeting Rooms](https://neetcode.io/problems/meeting-schedule/question) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=PaJxqZVPhbg) | [Code](practice/meeting_rooms.py) |
 | 25 | [Arrays](docs/arrays.md) | [Meeting Rooms II](https://neetcode.io/problems/meeting-schedule-ii/question?list=neetcode150) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=FdzJmTCVyJU) | [Code](practice/meeting_rooms_ii.py) |
 | 26 | [Arrays](docs/arrays.md) | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=BJnMZNwUk1M) | [Code](practice/spiral_matrix.py) |
-| 27 | [Arrays](docs/arrays.md) | [Rotate Image](https://leetcode.com/problems/rotate-image/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=fMSJSS7eO1w) |  |
+| 27 | [Arrays](docs/arrays.md) | [Rotate Image](https://leetcode.com/problems/rotate-image/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=fMSJSS7eO1w) | [Code](practice/rotate_image.py) |
 | 28 | [Arrays](docs/arrays.md) | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) (NC150) | Medium | [NeetCode](https://www.youtube.com/watch?v=T41rL0L3Pnw) |  |
 | 29 | [Arrays](docs/arrays.md) | [Missing Number](https://leetcode.com/problems/missing-number/) (NC150) | Easy | [NeetCode](https://www.youtube.com/watch?v=WnPLSRLSANE) |  |
 | 30 | [Arrays](docs/arrays.md) | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | [take U forward](https://www.youtube.com/watch?v=JDOXKqF60RQ) | [Code](practice/next_permutation.py) |
