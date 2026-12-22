@@ -66,7 +66,7 @@ but may skip elements. A subset has no order; a permutation's order matters.
 
 | Difficulty | Question | Recall cue | YouTube | Local file |
 | --- | --- | --- | --- | --- |
-| Medium | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Sort by start and combine every interval that overlaps the current merged range. | [NeetCode](https://www.youtube.com/watch?v=44H3cEC2fFM) | — |
+| Medium | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Sort by start and combine every interval that overlaps the current merged range. | [NeetCode](https://www.youtube.com/watch?v=44H3cEC2fFM) | [Code](../practice/merge_intervals.py) |
 | Medium | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Sort by end time and greedily keep the interval that leaves the most room. | [NeetCode](https://www.youtube.com/watch?v=nONCGxWoUfM) | — |
 
 ## 7. Linked-list pointers

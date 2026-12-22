@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 5 | 23 | 1 |
+| 5 | 24 | 1 |
 
 Counts and tables cover core practice; related variants and advanced exercises
 are in [optional practice](optional_practice.md).
@@ -241,7 +241,7 @@ for start, end in sorted(intervals):
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Merge Intervals](https://leetcode.com/problems/merge-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=44H3cEC2fFM) |  |
+| [Merge Intervals](https://leetcode.com/problems/merge-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=44H3cEC2fFM) | [Code](../practice/merge_intervals.py) |
 | [Insert Interval](https://leetcode.com/problems/insert-interval/) (NC150) | Medium | O(n) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=A8NUOmlwOlM) |  |
 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) (NC150) | Medium | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=nONCGxWoUfM) |  |
 | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) (NC150) | Easy | O(n log n) | O(n) for Python sort workspace | [NeetCode](https://www.youtube.com/watch?v=PaJxqZVPhbg) |  |
@@ -345,4 +345,6 @@ while left < right:
 If the input is already the greatest permutation, the entire array is reversed
 to its smallest permutation.
 
-Additional exercises for this pattern are in [optional practice](optional_practice.md).
+| Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
+| --- | --- | ---: | ---: | --- | --- |
+| [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | O(n) | O(1) | [take U forward](https://www.youtube.com/watch?v=JDOXKqF60RQ) | [Code](../practice/next_permutation.py) |
