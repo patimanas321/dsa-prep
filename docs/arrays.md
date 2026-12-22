@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 5 | 22 | 1 |
+| 5 | 23 | 1 |
 
 Counts and tables cover core practice; related variants and advanced exercises
 are in [optional practice](optional_practice.md).
@@ -179,9 +179,11 @@ for value in nums[1:]:
 | --- | --- | ---: | ---: | --- | --- |
 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) (NC150) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=5WZl3MMT0Eg) | [Code](../practice/maximum_subarray.py) |
 | [Maximum Absolute Sum of Any Subarray](https://leetcode.com/problems/maximum-absolute-sum-of-any-subarray/) | Medium | O(n) | O(1) | [NeetCode](https://www.youtube.com/watch?v=y1VEygeHpGU) | [Code](../practice/maximum_absolute_sum_of_any_subarray.py) |
+| [Maximum Subarray Sum with One Deletion](https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/) | Medium | O(n) | O(1) | [Cracking FAANG](https://www.youtube.com/watch?v=fTkkeDvqeIo) | [Code](../practice/maximum_subarray_sum_with_one_deletion.py) |
 
-For absolute sums, track both maximum and minimum subarray sums. Circular and
-one-deletion variants are in [optional practice](optional_practice.md).
+For absolute sums, track both maximum and minimum subarray sums. For one
+deletion, track the best sum with and without a deletion. A circular variant is
+in [optional practice](optional_practice.md).
 
 ## 6. Binary search
 
