@@ -1,6 +1,6 @@
 import unittest
 
-from practice.trapping_rain_water import Solution
+from practice.trapping_rain_water import Solution, SolutionPrefixSuffix
 
 
 class TrappingRainWaterTests(unittest.TestCase):
@@ -20,6 +20,21 @@ class TrappingRainWaterTests(unittest.TestCase):
         self.assertEqual(Solution().trap([1, 2, 3]), 0)
         self.assertEqual(Solution().trap([3, 2, 1]), 0)
         self.assertEqual(Solution().trap([2, 2, 2]), 0)
+
+    def test_prefix_suffix_solution(self) -> None:
+        cases = (
+            ([0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1], 6),
+            ([4, 2, 0, 3, 2, 5], 9),
+            ([], 0),
+            ([0], 0),
+            ([1, 2, 3], 0),
+            ([3, 2, 1], 0),
+            ([2, 2, 2], 0),
+            ([3, 0, 1, 3, 0, 5], 8),
+        )
+        for heights, expected in cases:
+            with self.subTest(heights=heights):
+                self.assertEqual(SolutionPrefixSuffix().trap(heights), expected)
 
 
 if __name__ == "__main__":
