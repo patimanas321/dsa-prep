@@ -67,7 +67,7 @@ while queue:
 
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
-| [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) (NC150) | Medium | O(n) | O(w), excluding output | [NeetCode](https://www.youtube.com/watch?v=6ZnyEApgFYg) |  |
+| [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) (NC150) | Medium | O(n) | O(w), excluding output | [NeetCode](https://www.youtube.com/watch?v=6ZnyEApgFYg) | [Code](../practice/binary_tree_level_order_traversal.py) |
 
 ## 3. Use BST ordering
 
@@ -93,4 +93,4 @@ while node:
 | --- | --- | ---: | ---: | --- | --- |
 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) (NC150) | Medium | O(n) | O(h) | [NeetCode](https://www.youtube.com/watch?v=s6ATEkipzow) | [Code](../practice/validate_binary_search_tree.py) |
 | [Lowest Common Ancestor of a BST](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) (NC150) | Medium | O(h) | O(1) | [NeetCode](https://www.youtube.com/watch?v=gs2LMfuOR9k) | [Code](../practice/lowest_common_ancestor_of_a_binary_search_tree.py) |
-| [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) (NC150) | Medium | O(h + k) | O(h) | [NeetCode](https://www.youtube.com/watch?v=5LUXSvjmGCw) |  |
+| [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) (NC150) | Medium | O(h + k) | O(h) | [NeetCode](https://www.youtube.com/watch?v=5LUXSvjmGCw) | [Code](../practice/kth_smallest_element_in_a_bst.py) |
