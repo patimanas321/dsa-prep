@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 5 | 32 | 1 |
+| 5 | 33 | 1 |
 
 This is a compact, cross-category checklist of core problems and contrasting
 approaches. It is a subset of the master list, not extra practice. Read the
@@ -83,6 +83,7 @@ but may skip elements. A subset has no order; a permutation's order matters.
 | --- | --- | --- | --- | --- |
 | Easy | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Return subtree height while separately updating the best path through each node. | [NeetCode](https://www.youtube.com/watch?v=K81C31ytOZE) | [Code](../practice/diameter_of_binary_tree.py) |
 | Medium | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Start DFS or BFS at each unvisited land cell; each traversal marks one connected component. | [NeetCode](https://www.youtube.com/watch?v=pV2kpPD66nE) | [Code](../practice/number_of_islands.py) |
+| Medium | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | Search by key; for two children, replace with the inorder successor and remove that successor from the right subtree. | [Video](https://www.youtube.com/watch?v=LFzAoJJt92M) | [Code](../practice/delete_node_in_a_bst.py) |
 | Medium | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Topologically sort prerequisite edges; a cycle means not all courses can be processed. | [NeetCode](https://www.youtube.com/watch?v=Akt3glAwyfY) | [Code](../practice/topological_sort.py) |
 | Medium | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Use Dijkstra with a min-heap for nonnegative edge weights. | [NeetCode](https://www.youtube.com/watch?v=EaphyqKU4PQ) | — |
 

@@ -2,7 +2,7 @@
 
 | Easy | Medium | Hard |
 | ---: | ---: | ---: |
-| 5 | 6 | 0 |
+| 5 | 7 | 0 |
 
 Counts and tables cover core practice; related variants and advanced exercises
 are in [optional practice](optional_practice.md).
@@ -77,6 +77,10 @@ entire subtree while searching or validating.
 Compare the target with the current value and continue into only the branch
 that can contain it.
 
+For deletion, return the node's only child when it has at most one child. If it
+has two children, replace its value with the inorder successor (the smallest
+value in its right subtree), then delete that successor from the right subtree.
+
 - Video: [Validate Binary Search Tree](https://www.youtube.com/watch?v=s6ATEkipzow) — NeetCode
 
 ```python
@@ -94,3 +98,4 @@ while node:
 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) (NC150) | Medium | O(n) | O(h) | [NeetCode](https://www.youtube.com/watch?v=s6ATEkipzow) | [Code](../practice/validate_binary_search_tree.py) |
 | [Lowest Common Ancestor of a BST](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) (NC150) | Medium | O(h) | O(1) | [NeetCode](https://www.youtube.com/watch?v=gs2LMfuOR9k) | [Code](../practice/lowest_common_ancestor_of_a_binary_search_tree.py) |
 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) (NC150) | Medium | O(h + k) | O(h) | [NeetCode](https://www.youtube.com/watch?v=5LUXSvjmGCw) | [Code](../practice/kth_smallest_element_in_a_bst.py) |
+| [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | Medium | O(h) | O(h) | [Video](https://www.youtube.com/watch?v=LFzAoJJt92M) | [Code](../practice/delete_node_in_a_bst.py) |
