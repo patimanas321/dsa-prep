@@ -9,6 +9,7 @@ class Solution:
         rows = len(grid)
         cols = len(grid[0])
 
+        # get unvisited valid adjecent nodes
         def getUnVistedAdjecentNodes(i, j):
             adjecents = []
 
@@ -21,12 +22,14 @@ class Solution:
 
             return adjecents
 
+        # mark all adjecent nodes as visited
         def dfs(i, j):
             visited.add((i, j))
             for a, b in getUnVistedAdjecentNodes(i, j):
                 if grid[a][b] == "1":
                     dfs(a, b)
 
+        # for every unvisited land, count and mark all adjecent visited, so that we dont double count
         for i in range(rows):
             for j in range(cols):
                 if grid[i][j] == "1" and (i, j) not in visited:
