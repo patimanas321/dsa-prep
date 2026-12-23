@@ -17,23 +17,24 @@ class TreeNode:
 class Solution:
     # Time: O(h); extra space: O(h) for the recursion stack.
     def deleteNode(self, root: TreeNode | None, key: int) -> TreeNode | None:
-        if root is None:
-            return None
+        if not root:
+            return root
 
-        if key < root.val:
-            root.left = self.deleteNode(root.left, key)
-        elif key > root.val:
+        if key > root.val:
             root.right = self.deleteNode(root.right, key)
-        elif root.left is None:
-            return root.right
-        elif root.right is None:
-            return root.left
+        elif key < root.val:
+            root.left = self.deleteNode(root.left, key)
         else:
-            successor = root.right
-            while successor.left is not None:
-                successor = successor.left
-            root.val = successor.val
-            root.right = self.deleteNode(root.right, successor.val)
+            if not root.left:
+                return root.right
+            elif not root.right:
+                return root.left
+
+            cur = root.right
+            while cur.left:
+                cur = cur.left
+            root.val = cur.val
+            root.right = self.deleteNode(root.right, root.val)
 
         return root
 
