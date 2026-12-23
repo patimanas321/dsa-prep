@@ -15,23 +15,23 @@ class TreeNode:
 
 
 class Solution:
+    # Time: O(n); extra space: O(h) for the recursion stack.
     def diameterOfBinaryTree(self, root: TreeNode | None) -> int:
-        max_diameter = 0
+        maxDiameter = 0
 
-        def height(node: TreeNode | None) -> int:
-            nonlocal max_diameter
-            if node is None:
+        def maxHeight(root: TreeNode | None) -> int:
+            nonlocal maxDiameter
+            if not root:
                 return 0
 
-            left_height = height(node.left)
-            right_height = height(node.right)
-            max_diameter = max(max_diameter, left_height + right_height)
-            return 1 + max(left_height, right_height)
+            leftSubtreeHeight = maxHeight(root.left)
+            rightSubtreeHeight = maxHeight(root.right)
 
-        height(root)
-        return max_diameter
+            maxDiameter = max(maxDiameter, leftSubtreeHeight + rightSubtreeHeight)
+            return 1 + max(leftSubtreeHeight, rightSubtreeHeight)
 
-
+        maxHeight(root)
+        return maxDiameter
 
 if __name__ == "__main__":
     examples = (

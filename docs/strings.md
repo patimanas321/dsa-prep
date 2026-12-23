@@ -129,7 +129,7 @@ for center in range(len(s)):
 | Practice problem | Difficulty | Optimal time | Optimal extra space | Solution video | Local file |
 | --- | --- | ---: | ---: | --- | --- |
 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) (NC150) | Medium | O(n^2) | O(1), excluding output | [NeetCode](https://www.youtube.com/watch?v=XYQecbcd6_c) |  |
-| [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) (NC150) | Medium | O(n^2) | O(1) | [NeetCode](https://www.youtube.com/watch?v=4RACzI5-du8) |  |
+| [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) (NC150) | Medium | O(n^2) | O(1) | [NeetCode](https://www.youtube.com/watch?v=4RACzI5-du8) | [Code](../practice/palindromic_substrings.py) |
 
 ## 5. String matching and KMP
 
