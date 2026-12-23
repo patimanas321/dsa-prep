@@ -40,7 +40,7 @@ def dfs(node):
 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) (NC150) | Easy | O(n) | O(h) | [NeetCode](https://www.youtube.com/watch?v=QfJsau0ItOY) | [Code](../practice/balanced_binary_tree.py) |
 | [Same Tree](https://leetcode.com/problems/same-tree/) (NC150) | Easy | O(min(n, m)) | O(h) | [NeetCode](https://www.youtube.com/watch?v=vRbbcKXCxOw) | [Code](../practice/same_tree.py) |
 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | O(n) | O(h) | [NeetCode](https://www.youtube.com/watch?v=gs2LMfuOR9k) | [Code](../practice/lowest_common_ancestor_of_a_binary_tree.py) |
-| [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) (NC150) | Medium | O(n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=ihj4IQGZ2zc) |  |
+| [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) (NC150) | Medium | O(n) | O(n) | [NeetCode](https://www.youtube.com/watch?v=ihj4IQGZ2zc) | [Code](../practice/construct_binary_tree_from_preorder_and_inorder_traversal.py) |
 
 ## 2. Level-order BFS
 
